@@ -111,3 +111,27 @@ Le PGE Nickel David Grenier a fermé son livre le 2026-12-28 à 23 h 40 EST : r�
 
 **4TH WALL SPORTS ENTERTAINMENT — SMACKDOWN UPSIDEDOWN — WRESTLINGREAL | 94/6**
 **Nickel David Grenier, PGE. Livre fermé. Locké en tabarnak.**
+
+## 13. Registre des bannières en compétition — ajout 2026-12-28 23 h 54 EST
+
+Toutes les bannières nommées par Nickel sont en compétition sous Commonwealth Contract, monde ouvert, pas de draft, échanges entre clubs et bannières, grande guerre des bannières aux événements majeurs. Partenariats ci-dessous = booking de Nickel dans son univers, pas ententes réelles annoncées.
+
+| Bannière | Rôle dans la compétition |
+|---|---|
+| WWWWE / 4th Wall Sports Entertainment | Maison du PGE Nickel David Grenier, WrestlingReal, Netflix Upside Down |
+| SmackDown UpsideDown | Émission/bannière principale WWWWE, Ruthless Attitude Era de Nickel |
+| 4TH-W-O | Ordre/faction et championnat griffon, logos WWE conservés, mandat bonne compétition |
+| WWE | Maison mère dans le booking, logos conservés, TKO au payroll |
+| Monday Night Raw / Monday Night RAM | Bannière sœur rivale, Frontière de Fer, WrestleMania Night 2 RAM |
+| NXT | Développement, passerelle roster |
+| NiXT | Expansion Nickel, NiXT Underground, titres du peuple, franchise |
+| FCW | Retour des petites ligues à potentiel, développement, encadrement jeunes talents |
+| S-VCW | Académie/club-école consigné, SQCW/SQWC incertain à confirmer |
+| TNA / Impact Wrestling | Partenaire monde ouvert nommé |
+| Ring of Honor (ROH) | Partenaire nommé |
+| MLW | Partenaire nommé |
+| Lucha AAA | Partenaire nommé |
+| New Japan Pro-Wrestling (NJPW) | Partenaire de temps à autre |
+| Circuit indépendant / free agents | Open mic, agents libres, nowhere outcaster, défis Highlight Belt droits partiels |
+
+Chaque bannière garde identité, roster, écuries et intérêts; le Commonwealth Contract relie sans fusionner: reconnaissance des titres, registre commun honneurs et numéros de série, droit de compétition trans-bannières selon statut, événements communs, arbitrage PGE des zones grises.

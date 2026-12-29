@@ -403,3 +403,6 @@ Vérification intégration: registre WWF/WWE ci-dessus est annexe historique/ré
 
 ## Chapitre daté 2026-12-28 23 h 52 EST — Audit annuel intégral archivé
 Audit annuel intégral et Plan Maître collés par Nickel intégrés et dédupliqués dans `audit-annuel-integral-wwwwe-archive-integree.md`: gouvernance, personas Node Froid/Chaud, roster, championnats, MITB/MITT sans incohérence, stipulations, arsenal, Commonwealth, quatre statuts, Honorific Belt, PLE, Codex 17 volumes. Contradictions tranchées canon prioritaire: Nickel 5'2¾ OoSK, Corbin 289 lb monocle prime Reverse Wasteland, Highlight Belt bonhommes gravés à plat style médiéval, Monarchiv'Scrumble zéro élimination, PGE 0 % Bumps, RenoveStade vérifié, TradjWayck lore non médical.
+
+## Chapitre daté 2026-12-28 23 h 54 EST — Registre des bannières
+WWWWE, SmackDown UpsideDown, 4TH-W-O, WWE, Raw/RAM, NXT, NiXT, FCW, S-VCW, TNA/Impact, ROH, MLW, Lucha AAA, NJPW de temps à autre, circuit indépendant/free agents: toutes en compétition sous Commonwealth Contract, détail dans audit annuel section 13 et bannières Commonwealth.

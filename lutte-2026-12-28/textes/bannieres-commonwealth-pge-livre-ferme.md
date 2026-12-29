@@ -207,3 +207,6 @@ Ce qui suivra — saisons, chapitres, amendements, nouveaux prospects, nouvelles
 
 ## Chapitre daté 2026-12-28 23 h 52 EST — Audit annuel sous Commonwealth
 Audit annuel intégral archivé après fermeture du livre, intégré au deep dive et au présent document Commonwealth: bannières en compétition, Commonwealth Contract, quatre statuts jusqu'à agent libre, Honorific Belt registre commun, contradictions dédupliquées canon prioritaire. Document: `audit-annuel-integral-wwwwe-archive-integree.md`.
+
+## Chapitre daté 2026-12-28 23 h 54 EST — Registre complet des bannières
+Bannières en compétition sous Commonwealth Contract: WWWWE / 4th Wall Sports Entertainment, SmackDown UpsideDown, 4TH-W-O, WWE, Monday Night Raw / Monday Night RAM, NXT, NiXT, FCW, S-VCW (SQCW/SQWC incertain), TNA / Impact Wrestling, Ring of Honor (ROH), MLW, Lucha AAA, New Japan Pro-Wrestling (NJPW) de temps à autre, circuit indépendant et free agents open mic. Monde ouvert, pas de draft, échanges clubs/bannières, grande guerre des bannières, registre commun des honneurs et numéros de série Highlight Belt. Partenariats = booking de Nickel, pas ententes réelles annoncées.
