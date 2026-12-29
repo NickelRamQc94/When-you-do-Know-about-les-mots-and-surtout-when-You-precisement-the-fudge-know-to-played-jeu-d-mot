@@ -67,3 +67,8 @@ Note Highlight Belt finale corrigée: bonhommes gravés à plat même niveau mé
 - workspace/your_files/deep-dive-wwwwe-plan-maitre-integral.pdf — 135397 octets — sha256 41a4a98087564cf8538fc24ee63f1d7f29f784e847d02693b5a53e06556ead03
 - workspace/your_files/audit-premiere-annee-nickel-lutte.pdf — 130369 octets — sha256 af3988ba94e0b04e9924d9180701ab970e2248c0ba7d751995e0dbab229a1928
 - workspace/your_files/baron-corbin-most-modernized-neanderthal-document-integral.pdf — 46604 octets — sha256 618cbbcd5ffa39a9717abe25c0157215a8208165382f6f996437b17420dd6075
+
+## Ajout 2026-12-28 23 h 52 EST — Audit annuel intégral
+- Textes poussés GitHub: audit-annuel-integral-wwwwe-archive-integree.md, deep-dive-wwwwe-plan-maitre-integral.md mis à jour, bannieres-commonwealth-pge-livre-ferme.md.
+- PDF locaux manifeste seulement: audit-annuel-integral-wwwwe-archive-integree.pdf, deep-dive-wwwwe-plan-maitre-integral.pdf, bannieres-commonwealth-pge-livre-ferme.pdf.
+- Hugging Face: manifeste seulement, blocage bucket/dataset exact + compte + token canal sécurisé.
