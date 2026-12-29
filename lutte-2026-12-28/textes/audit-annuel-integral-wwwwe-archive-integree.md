@@ -1,4 +1,7 @@
 # Audit annuel intégral WWWWE — archive intégrée
+
+> Correction Nickel 2026-12-28 23 h 56 EST : retrait complet du terme retiré des documents de lutte; fini le mythique et l'ésotérique, ne pas réintroduire.
+
 ## Univers 4th Wall Sports Entertainment (WWWWE) / SmackDown UpsideDown
 
 Auteur et concepteur principal : **Nickel David Grenier (Nickel D. Grenier)**, PGE non-combattant, 0 % Bumps, gouvernance GNiE S/A. Doctrine WrestlingReal, SvR Competition MoodSet, 94 % excellence / 6 % chaos. Kayfabe 4D banni.
@@ -9,7 +12,7 @@ Archive intégrée le 2026-12-28 à 23 h 52 EST à partir de l'audit annuel int�
 
 - Rupture avec la lutte corporative traditionnelle : WrestlingReal, horreur psychologique plausible, pas de magie conte de fées, pas de numérologie ni trop de maths/physique dans les matchs.
 - Gouvernance souveraine du PGE, Frontière de Fer entre SmackDown UpsideDown et Monday Night RAW/RAM, droit de compétition dès le pied sur le territoire, Match 21 et Cercle 44 en cas d'intrusion.
-- Monde ouvert première année terminée : pas de draft, échanges entre clubs et bannières, partenariats bookés TNA/Impact, Ring of Honor, NXT/NiXT, Raw, MLW, Lucha AAA, New Japan de temps à autre; grande guerre des bannières sous Commonwealth Contract entre corporations.
+- Monde ouvert première année terminée : pas de draft, échanges entre clubs et bannières, partenariats bookés TNA/Impact, Ring of Honor, NXT, Raw, MLW, Lucha AAA, New Japan de temps à autre; grande guerre des bannières sous Commonwealth Contract entre corporations.
 - No Middle Class Champions : chaque championnat est majeur, spécialité distincte, prestige égal sans interchangeabilité.
 - Netflix Upside Down : logo bleu sans explication, vitre craquée, interruption, remboursement volontaire endossé par le PGE, cold open pirate, combats centraux sans coupures publicitaires dans le booking.
 - Quatre statuts de contrats spécifiés jusqu'à l'agent libre indépendant (voir section 8), encadrement jeunes talents, écoles du Québec, scouts, FCW et petites ligues, pas de chouchous.
@@ -28,13 +31,13 @@ Catchphrases archivées : « Now if you smell what Mister International Nickel T
 - The 5th Dimension Tag Team Xenolith : Myka Lockwood, ancre tectonique, et Je'Von Evans, marteau balistique; champions par équipe dans l'état narratif principal.
 - The BoogeySon / BogeySon : force d'autorité envoyée par le PGE, Reverse Last Ride Raising Dreaming ChairDrop, BogeySon Sleeping Paralysa, theme « The Feedfeetfeeder ».
 - Baron Corbin, Most Modernized Neanderthal Nomad, 4TH-W-O : griffon tactile, Brass Gloves SoftKevlarPolyBrassKnuckles branding 4TH-W-O / WWE / Police Brand / Taped Out / TKO, artefact de défense militaire, ancien Golden Gloves; Reverse Fireman's Carry Whip Slam (adversaire dos sur les épaules, visage vers le plafond, lock poignet-cheville, whip-slam face première), Bullseye Bad News Elbow, End of Days, Deep Six, Drifting U-Turn Nomad KO. Monocle seulement au prime habillé propre; ring gear cuir végétal mycélium/liane patché; même gueule, cheveux courts mini ponytail plumeau. Poids de broadcast canon : 289 lb (285 + 1,3 %); la fourchette 275-285 lb des dossiers collés est un état d'archive.
-- Steiner Dynasty 2.0 (Bron Breakker, Brock Rechsteiner, Cellule des 5 Têtes), Olympic Syndicate (Chad Gable), Maverick's Theories (Austin Theory, Logan Paul), Bloodline 2.0, Usos, NiXT Hybride ID / NiXus Collective et les 11 Startans, 4th-W-O faction d'invasion, Undisputed NxtUs Era en archive Rules Book.
+- Steiner Dynasty 2.0 (Bron Breakker, Brock Rechsteiner, Cellule des 5 Têtes), Olympic Syndicate (Chad Gable), Maverick's Theories (Austin Theory, Logan Paul), Bloodline 2.0, Usos, les 11 Startans, 4th-W-O faction d'invasion, Undisputed NxtUs Era en archive Rules Book.
 - Prospects à distinguer : prospect identifié / talent ciblé dans le récit / athlète réellement sous contrat. Olivier Rioux géant québécois prospect, Alex Skirukha via S-VCW selon collage, Max Lemire, Alec Price, Bryan Keith, Mike Bailey. Académie consignée S-VCW; SQCW/SQWC incertain à confirmer par Nickel. Modèle d'infiltration 50/50, Éclipse du Spectacle sur 23 galas, dans le récit.
 - WrestlingReal, retcons plausibles : Undertaker discipline et domination psychologique, Kane traumatisme, Mankind identités, lignée Wyatt secte rurale et horreur psychologique; réparations Bray clown sans masque, illusionniste papier flash, selon le canon de Nickel.
 
 ## 4. Championnats, ornements, hardware
 
-Titres majeurs : Undisputed WWE / 4th-W-O Heavyweight à griffon ostéo-organique patrimonial tactile (tête d'aigle, oreilles de loup, plumes en poils forme de plume texture pelage de loup, ailes d'aigle, corps de lion, sangle papier de roche, side plates NOMAD et MOST MODERNIZED NEANDERTHAL, logos WWE conservés parce que Nickel se présente comme mandaté par eux pour la bonne compétition), Women's Undisputed, Men's et Women's X-Factor, Undisputed Tag Team, Intercontinental Heavyweight, United States hommes et femmes, SubmissionTapedOut (soumission pure, tombé exceptionnel au cash-in, piège Champ or Chump), Weatherweight 162 (toutes les femmes si elles le décident, hommes jusqu'à 162 lb, 168 maximum, ceinture en l'honneur de Myka Lockwood sans qu'elle en soit championne, count-out 10 exceptionnel), Tantale-Baka, EHCU, NiXT World Franchise, MMA UnderWorldGround OrnemensChip! (orthographe exacte).
+Titres majeurs : Undisputed WWE / 4th-W-O Heavyweight à griffon ostéo-organique patrimonial tactile (tête d'aigle, oreilles de loup, plumes en poils forme de plume texture pelage de loup, ailes d'aigle, corps de lion, sangle papier de roche, side plates NOMAD et MOST MODERNIZED NEANDERTHAL, logos WWE conservés parce que Nickel se présente comme mandaté par eux pour la bonne compétition), Women's Undisputed, Men's et Women's X-Factor, Undisputed Tag Team, Intercontinental Heavyweight, United States hommes et femmes, SubmissionTapedOut (soumission pure, tombé exceptionnel au cash-in, piège Champ or Chump), Weatherweight 162 (toutes les femmes si elles le décident, hommes jusqu'à 162 lb, 168 maximum, ceinture en l'honneur de Myka Lockwood sans qu'elle en soit championne, count-out 10 exceptionnel), Tantale-Baka, EHCU, MMA UnderWorldGround OrnemensChip! (orthographe exacte).
 
 Ornements distincts des ceintures : médailles WWE OLYMPIC WrestlingClassZone Gold Medal et WOMENS, Ruthénium-44 Medal, MiniMaximumentum Plate, couronnes King/Queen, distinctions Royal Rumble et Iron Survivor, mallettes MITB et MITT comme contrats. Une ceinture = un règne défendu; une médaille/plaque/ornement/bague = un accomplissement; une mallette = un contrat; la Highlight Belt = la carrière entière.
 
@@ -124,7 +127,6 @@ Toutes les bannières nommées par Nickel sont en compétition sous Commonwealth
 | WWE | Maison mère dans le booking, logos conservés, TKO au payroll |
 | Monday Night Raw / Monday Night RAM | Bannière sœur rivale, Frontière de Fer, WrestleMania Night 2 RAM |
 | NXT | Développement, passerelle roster |
-| NiXT | Expansion Nickel, NiXT Underground, titres du peuple, franchise |
 | FCW | Retour des petites ligues à potentiel, développement, encadrement jeunes talents |
 | S-VCW | Académie/club-école consigné, SQCW/SQWC incertain à confirmer |
 | TNA / Impact Wrestling | Partenaire monde ouvert nommé |

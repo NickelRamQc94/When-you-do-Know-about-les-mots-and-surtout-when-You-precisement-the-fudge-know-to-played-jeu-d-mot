@@ -1,4 +1,7 @@
 # Audit première année — Nickel, lutte
+
+> Correction Nickel 2026-12-28 23 h 56 EST : retrait complet du terme retiré des documents de lutte; fini le mythique et l'ésotérique, ne pas réintroduire.
+
 ## Monde ouvert, partenariats, champions, inventions, matchs, factions, recrutements
 
 *Document d'audit de l'univers fictif de Nickel David Grenier, PGE non-combattant. Simulation de booking, dialogue et personnages dans son univers WrestlingReal. Les partenariats ci-dessous sont ceux bookés par Nickel dans son monde ouvert, pas des ententes réelles annoncées par les compagnies.*
@@ -57,7 +60,7 @@ Doctrine qui tient tout : univers parallèle plausible, « il faut que ça se pe
 - **Tantale-Baka** : King Baka Oba Femi.
 - **WWE Weatherweight Championship** : nom officiel exact, toutes les femmes tous poids, grandeurs et forces si elles le décident, hommes seulement jusqu'à 162 lb, contrainte 168 lb maximum, inclusive transgenres, travestis, drag queens, « toute l'arc-en-ciel au complet », ceinture Dark Shades en l'honneur de Myka Lockwood sans qu'elle en soit championne.
 - **Médailles** : WWE OLYMPIC WrestlingClassZone Gold Medal et WWE OLYMPIC WOMENS WrestlingClassZone Gold Medal, honneur Kurt Angle, aspirant seulement, jamais champion automatique, cash-in égale match au prochain PPV règles officielles.
-- **Titres et structures** : WWE UNDISPUTED WOMENS CHAMPIONSHIP, Women's Championship, Intercontinental Women's Championship, X Factor Women's Championship, SubmissionTapedOut soumission seulement piège Champ or Chump, MMA UnderWorldGround OrnemensChip! orthographe exacte, NiXT Underground titres du peuple, New X-Factor Undisputed à venir.
+- **Titres et structures** : WWE UNDISPUTED WOMENS CHAMPIONSHIP, Women's Championship, Intercontinental Women's Championship, X Factor Women's Championship, SubmissionTapedOut soumission seulement piège Champ or Chump, MMA UnderWorldGround OrnemensChip! orthographe exacte, titres du peuple, New X-Factor Undisputed à venir.
 
 ## 3. Inventions et apports bénéfiques
 
@@ -106,7 +109,7 @@ Gimmicks : BoogeySon fils du Boogeyman, Corbin Most Modernized Neanderthal Nomad
 
 ## 7. Recrutements, Next In Line et académie
 
-Académie **S-VCW** dans le collectif consigné. Nickel dit « S QCW ou SQWC, je sais plus » : nom incertain à confirmer par lui, ne pas figer SQCW/SQWC comme fait. NiXT comme couche développement et titres du peuple.
+Académie **S-VCW** dans le collectif consigné. Nickel dit « S QCW ou SQWC, je sais plus » : nom incertain à confirmer par lui, ne pas figer SQCW/SQWC comme fait. Titres du peuple conservés sans couche mythique ni ésotérique.
 
 **Next In Line contracts** et plan de recrutement : choisir un talent, tout payé, l'amener directement sur le payroll de la compagnie, pas comme travailleur autonome. Athlètes salariés et protégés, 0 % de commission sur leurs contrats externes. C'est le cœur bénéfique du modèle : la compagnie assume le risque, le lutteur n'est pas un entrepreneur précaire qui paie pour exister, la protection santé, le temps off et le suivi ne sont pas une faveur. Recrutement par écoles partenaires du monde ouvert, TNA, Impact, ROH, NXT, Raw, MLW, AAA, NJPW occasionnel, échanges entre clubs et bannières plutôt que draft. Et branche free agents sans écurie : circuit indépendant autorisé en compétition, gimmick et représentation de soi sans bannière, mystère et imprévisibilité pour l'algorithme du public, nowhere outcaster de l'extérieur pouvant devenir number one contender. Quatre statuts coexistent, à ne pas confondre : **employé de la maison sous payroll**, athlète professionnel de performance au service de la 4TH-W-O, de la WWE et de TKO, rémunéré comme employé de la bâtisse et de la compagnie, salaire fixe à la semaine plus contrats garantis signés, pas travailleur autonome — le « 30-40 » étant seulement le terme courant du monde du travail, pas un horaire littéral; **employé d'une bannière de la maison**, sans cette stabilité payroll, sans garantie et sans minimum d'heures; **travailleur autonome sous contrat de bannière et sous écurie**, payé selon son contrat mais pas employé de la maison; et **agent libre indépendant** non signé qui gagne moins au départ mais dont l'impact peut valoir beaucoup — si le show vaut la peine, signature probable par l'écurie qui veut le garder, avec montée possible vers les statuts garantis. Principe open mic télévisé très ouvert et inclusif, système pull où toutes les écuries, compagnies et bannières compétitionnent pour le meilleur talent et la meilleure équipe, grande guerre des bannières, événements majeurs prépayés à la carte de très grande envergure où les bannières s'affrontent.
 

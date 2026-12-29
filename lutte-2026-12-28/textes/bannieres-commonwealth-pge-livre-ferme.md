@@ -1,5 +1,8 @@
 # Bannières en compétition, Commonwealth Contract et livre fermé du PGE
 
+> Correction Nickel 2026-12-28 23 h 56 EST : retrait complet du terme retiré des documents de lutte; fini le mythique et l'ésotérique, ne pas réintroduire.
+
+
 ## Univers 4th Wall Sports Entertainment (WWWWE) / SmackDown UpsideDown
 
 **Auteur et concepteur : Nickel David Grenier (Nickel D. Grenier), PGE**
@@ -54,7 +57,7 @@ Le livre fermé comprend, sans s'y limiter :
 - **Univers** : 4th Wall Sports Entertainment (WWWWE / 4W+E), SmackDown UpsideDown, doctrine WrestlingReal, paradoxe 94 % vivant / 6 % chaos, Ruthless Attitude Era de Nickel, ères marquées jusqu'à la sienne.
 - **Règlements** : doctrine MITB/MITT sans incohérence (MITB choisit, MITT égalise avant la cloche du verdict, mêmes spécifications, même défi, prix de consolation en deuxième temps, tag team spécial), double détournement et éclipse du cash-in mutuel, règles de port et défi d'honneur de la Highlight Belt, quatre statuts de travailleurs, droit de compétition dès le pied sur le territoire.
 - **Matchs et stipulations** : Monarchiv'Scrumble Prison, Scramble Clock Ticking 55, Queen's War Chamber, Three's a Crowd to Crown, No Tag One Two, Match 21, Cercle 44, SubmissionTapedOut et piège Champ or Chump, Weatherweight 162 et son Count-Out 10, Three Stages of Hell à pods d'armes, Fatal 4-Way honneur, registre historique WWF/WWE en annexe.
-- **Titres, ceintures, médailles, plaques, ornements, bagues** : Undisputed WWE / 4TH-W-O griffon tactile, Women's Undisputed, X-Factor hommes et femmes, Undisputed Tag Team, Intercontinental, United States hommes et femmes, SubmissionTapedOut, Weatherweight, Tantale-Baka, EHCU, NiXT World Franchise, MMA UnderWorldGround OrnemensChip!, médailles Olympic WrestlingClassZone Gold Medal et WWE OLYMPIC WOMENS WrestlingClassZone Gold Medal, Ruthénium-44, MiniMaximumentum Plate, couronnes, mallettes MITB/MITT, et l'Honorary Highlight Career Belt.
+- **Titres, ceintures, médailles, plaques, ornements, bagues** : Undisputed WWE / 4TH-W-O griffon tactile, Women's Undisputed, X-Factor hommes et femmes, Undisputed Tag Team, Intercontinental, United States hommes et femmes, SubmissionTapedOut, Weatherweight, Tantale-Baka, EHCU, MMA UnderWorldGround OrnemensChip!, médailles Olympic WrestlingClassZone Gold Medal et WWE OLYMPIC WOMENS WrestlingClassZone Gold Medal, Ruthénium-44, MiniMaximumentum Plate, couronnes, mallettes MITB/MITT, et l'Honorary Highlight Career Belt.
 - **Duos et factions** : 5D Tag Team Xenolith (Myka Lockwood, Je'Von Evans), Moustache Mountain, AJ Styles / Shinsuke Nakamura dans la scène de l'éclipse, Miz / Johnny Gargano en état historique, Usos, Steiner Dynasty 2.0, Olympic Syndicate, Bloodline 2.0, New Day, Maverick's Theories, 4th-W-O, Xenolith.
 - **Roster et personnages** : PGE Nickel D. Grenier non-combattant, BoogeySon/BogeySon, Baron Corbin Most Modernized Neanderthal Nomad (289 lb en broadcast, Reverse Fireman's Carry Whip Slam, Bullseye Bad News Elbow, Brass Gloves SoftKevlarPolyBrassKnuckles), Myka Lockwood, Je'Von Evans, Oba Femi King Baka, Gunther, Damian Priest, CM Punk, Randy Orton, Ivy Nile, Nikki Cross, prospects et encadrement jeunes talents.
 - **Première année terminée** : pas de draft, échanges entre clubs et bannières, monde ouvert, grande guerre des bannières, événements majeurs prépayés à la carte.
@@ -69,7 +72,7 @@ La compétition ne se joue pas à l'intérieur d'une seule maison fermée. Elle 
 
 - **WWWWE / SmackDown UpsideDown** — la bannière du PGE Nickel D. Grenier, 4th Wall Sports Entertainment, Netflix, WrestlingReal plausible, sans numérologie ni trop de maths/physique dans les matchs.
 - **WWE Monday Night Raw / Monday Night RAM** — bannière sœur et rivale, Chrysler Jeep Dodge Monday Night RAM, WrestleMania Night 2 dans le booking Duplex.
-- **NXT / NiXT** — développement et expansion, NiXT Underground, titres du peuple, franchise internationale.
+- **NXT** — développement et expansion, titres du peuple, franchise internationale.
 - **TNA / Impact Wrestling** — partenaire de monde ouvert nommé par Nickel.
 - **Ring of Honor** — partenaire nommé.
 - **MLW** — partenaire nommé.
@@ -209,4 +212,4 @@ Ce qui suivra — saisons, chapitres, amendements, nouveaux prospects, nouvelles
 Audit annuel intégral archivé après fermeture du livre, intégré au deep dive et au présent document Commonwealth: bannières en compétition, Commonwealth Contract, quatre statuts jusqu'à agent libre, Honorific Belt registre commun, contradictions dédupliquées canon prioritaire. Document: `audit-annuel-integral-wwwwe-archive-integree.md`.
 
 ## Chapitre daté 2026-12-28 23 h 54 EST — Registre complet des bannières
-Bannières en compétition sous Commonwealth Contract: WWWWE / 4th Wall Sports Entertainment, SmackDown UpsideDown, 4TH-W-O, WWE, Monday Night Raw / Monday Night RAM, NXT, NiXT, FCW, S-VCW (SQCW/SQWC incertain), TNA / Impact Wrestling, Ring of Honor (ROH), MLW, Lucha AAA, New Japan Pro-Wrestling (NJPW) de temps à autre, circuit indépendant et free agents open mic. Monde ouvert, pas de draft, échanges clubs/bannières, grande guerre des bannières, registre commun des honneurs et numéros de série Highlight Belt. Partenariats = booking de Nickel, pas ententes réelles annoncées.
+Bannières en compétition sous Commonwealth Contract: WWWWE / 4th Wall Sports Entertainment, SmackDown UpsideDown, 4TH-W-O, WWE, Monday Night Raw / Monday Night RAM, NXT, FCW, S-VCW (SQCW/SQWC incertain), TNA / Impact Wrestling, Ring of Honor (ROH), MLW, Lucha AAA, New Japan Pro-Wrestling (NJPW) de temps à autre, circuit indépendant et free agents open mic. Monde ouvert, pas de draft, échanges clubs/bannières, grande guerre des bannières, registre commun des honneurs et numéros de série Highlight Belt. Partenariats = booking de Nickel, pas ententes réelles annoncées.
