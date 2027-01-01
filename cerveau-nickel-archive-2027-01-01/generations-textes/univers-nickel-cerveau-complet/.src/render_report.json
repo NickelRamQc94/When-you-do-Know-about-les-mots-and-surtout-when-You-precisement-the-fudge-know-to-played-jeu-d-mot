@@ -1,0 +1,267 @@
+{
+  "ok": true,
+  "pdf": "/home/hatch/workspace/your_files/univers-nickel-cerveau-complet/univers-nickel-cerveau-complet.pdf",
+  "pages": 0,
+  "pngs": [],
+  "fonts": {
+    "missing": [],
+    "unused": [],
+    "used": [
+      "Liberation Sans",
+      "Liberation Mono",
+      "Noto Sans"
+    ],
+    "expected": [
+      "Liberation Sans:400",
+      "Liberation Sans:700"
+    ]
+  },
+  "overflow": [],
+  "text_floor": [
+    {
+      "index": 0,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 9895,
+          "max_node_chars": 123,
+          "sample": "AlphaDeal-Parallelodoxe-Nickel-David-Gre"
+        },
+        {
+          "pt": 8.8,
+          "chars": 41449,
+          "max_node_chars": 324,
+          "sample": "Sources locales fusionnées : cartographi"
+        },
+        {
+          "pt": 10,
+          "chars": 33,
+          "max_node_chars": 33,
+          "sample": "DOCUMENT COMPLET · POINTS ET QUESTIONS"
+        },
+        {
+          "pt": 10.5,
+          "chars": 19360,
+          "max_node_chars": 455,
+          "sample": "Bon matin, Nickel. Voici, en un seul PDF"
+        },
+        {
+          "pt": 11,
+          "chars": 1237,
+          "max_node_chars": 38,
+          "sample": "Langage gauche"
+        },
+        {
+          "pt": 13.5,
+          "chars": 1000,
+          "max_node_chars": 55,
+          "sample": "Les trois espaces d'origine"
+        },
+        {
+          "pt": 17,
+          "chars": 12,
+          "max_node_chars": 3,
+          "sample": "6"
+        },
+        {
+          "pt": 19,
+          "chars": 154,
+          "max_node_chars": 41,
+          "sample": "Table des matières"
+        },
+        {
+          "pt": 30,
+          "chars": 22,
+          "max_node_chars": 13,
+          "sample": "Univers Nickel"
+        }
+      ]
+    }
+  ],
+  "image_resolution": [
+    {
+      "index": 0,
+      "images": [
+        {
+          "rendered_w": 793,
+          "natural_w": 1440,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 793,
+          "natural_w": 1440,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 793,
+          "natural_w": 1440,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 793,
+          "natural_w": 1440,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 793,
+          "natural_w": 1440,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 793,
+          "natural_w": 1440,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 348.9,
+          "natural_w": 370,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 1107,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 1035,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 1024,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 633,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 960,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 550,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 487,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 1440,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 700,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 800,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 640,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 900,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 499,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 1800,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 475,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 800,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 622,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 480,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 677,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 876,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 1024,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 1290,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 1291,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 702,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 1024,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 1000,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        },
+        {
+          "rendered_w": 380.6,
+          "natural_w": 1800,
+          "src_head": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA"
+        }
+      ]
+    }
+  ],
+  "geometry": {
+    "failures": [],
+    "advisories": []
+  },
+  "gate_failures": [],
+  "advisories": [
+    "most text renders at 8.8pt, below the 10pt body target; acceptable only when the brief asks for a compact document",
+    "18 image(s) sit below the sharp target of 2x their rendered width (worst 370px at 349px); fine if no larger source exists, soft in print and on retina screens otherwise"
+  ]
+}
