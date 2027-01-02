@@ -1,0 +1,5 @@
+# Manifeste SHA-256 — The Twice Mind Show — 2027-01-02
+
+e6c698bca86ef4d14447e2ecc554b82b0c1ecdeec9bdb2fd4c53b14d23ec7b3a  README.md  933 octets
+54fd357c20626a96dc35cd1c353808811d92ce8c93c4b43bfe0a1d4deeb3f047  the-twice-mind-show-gala-nickel-junior-2027-01-02-script.txt  17078 octets
+aacd1ea03a6e8d97753c29c137e6fc8c44b6c2be43f1241eb87ba6226f97de38  the-twice-mind-show-gala-nickel-junior-2027-01-02.mp3  22186605 octets  durée 18 min 29 s  binaire conservé localement, au manifeste seulement
