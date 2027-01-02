@@ -1,0 +1,8 @@
+# Reassembler l'audio complet — The Twice Mind Show — 2027-01-02
+
+Le connecteur GitHub snapshot n'accepte que du texte UTF-8 (max 16 Mio par commit), pas un MP3 binaire de 22 186 605 octets en un fichier. L'audio complet est donc poussé en 3 parties base64 texte, vérifiées par réassemblage local avant push.
+
+cat the-twice-mind-show-gala-nickel-junior-2027-01-02.mp3.b64.part1of3.txt the-twice-mind-show-gala-nickel-junior-2027-01-02.mp3.b64.part2of3.txt the-twice-mind-show-gala-nickel-junior-2027-01-02.mp3.b64.part3of3.txt | base64 -d > the-twice-mind-show-gala-nickel-junior-2027-01-02.mp3
+
+SHA-256 attendu du MP3 réassemblé : aacd1ea03a6e8d97753c29c137e6fc8c44b6c2be43f1241eb87ba6226f97de38
+Taille attendue : 22 186 605 octets, durée 18 min 29 s.
