@@ -1,0 +1,2530 @@
+DOCUMENT COMPLET · POINTS ET QUESTIONS
+
+
+
+
+Univers Nickel
+et cerveau
+Bon matin, Nickel. Voici, en un seul PDF, tout ce qu'il y a dans tes trois espaces : l'Univers Nickel, le cerveau
+du paradoxe, de l'ironie et des patterns, et l'Échafaudage du cerveau. Direct, sans condescendance : des
+points, des angles, des questions à vérifier. Les doublons connus sont comptés une seule fois.
+
+
+  6                               52                                        533
+  couches Univers Nickel          dépôts GitHub (51 + 1 privé)              entrées BRN codées
+
+
+
+  48                                   18                            28
+  types de cerveaux observés           scans et visions              planches uniques
+
+
+
+Les trois espaces d'origine
+    Univers Nickel
+    https://muse.ai/s/univers-nickel-uxd7luxi87xhv6/nFHavl2GKSh3eVPixqb01pfunsT30dLefqm1V00TVzc
+    Cerveau : paradoxe, ironie, patterns
+    https://muse.ai/s/cerveau-paradoxe-ironie-patterns-x0xr7luxj5s6wxd/CszDdagSRDJ7VALfPwxjCG987V1uU
+    G-JGDdHw2NHXCo
+    Échafaudage du cerveau
+    https://muse.ai/s/echafaudage-du-cerveau-mj7luxjxfxlxu1xk/MShZyzZqaSh2D0ikpYRPUPBpG3CRpec5Ab
+    90xHK_ypY
+
+Sources locales fusionnées : cartographie Univers Nickel du 16 décembre 2026, base GitHub/Hugging Face/Medium vérifiée,
+rapport de recherche cerveau du 20 décembre 2026, inventaire BRN de 533 entrées, types observés, pont paradoxe-échafaudage,
+planches du grand PDF et animations GIF. Les images sont légendées planche, schéma, simulation ou modèle stylisé selon leur
+nature.
+
+
+
+
+                                    Univers Nickel et cerveau - document complet - page 1 / 49
+Table des matières
+
+ 1. Partie I — Univers Nickel : six couches, base de données, méthode FAIT/DÉF/HYP/LIM, déduplication
+
+ 2. Partie II — Cerveau : paradoxe, ironie, patterns : réseaux, preuves, affirmations corrigées, bibliographie
+    DOI
+ 3. Partie III — Échafaudage du cerveau : échelles, adresses N1/N2/N3 et N/G/S/A/D/V/M/X, 21 catégories
+    × 6 angles, inventaire complet des 533 entrées, 48 types observés, 18 scans et visions, formes et
+    atteintes, coupes, planches, animations
+
+ 4. Pont entre les parties et questions transversales
+
+ 5. Annexes : sources, inventaires, provenance
+
+
+
+
+                              Univers Nickel et cerveau - document complet - page 2 / 49
+Partie I — Univers Nickel
+
+Quatre piliers, deux couches, une seule base. Cartographie fusionnée le 16 décembre 2026, doublons sortis :
+chaque pilier a une seule source propre.
+
+
+1 · cupidONE
+Rencontre une personne à la fois : un match actif, swipe verrouillé, sondage après cinq échanges, probabilité
+de réciprocité, double consentement pour continuer. Source propre : Texte_coll.txt, qui contient presque tout
+texte_206.txt (98 paragraphes sur 100). Aucune équation formelle, ni poids, seuils ou données de calibration
+dans le fichier : le modèle de réciprocité reste à calibrer.
+
+
+2 · NiXT
+Lutte, écurie underground, GM GoldenEye, maison mère. Source autonome : MicSillz_er1.1.docx. Garde-fou
+posé par l'auteur : structure, personnages, histoire et intrigue oui; ésotérisme, spiritualité, divinité, religion et
+numérologie non.
+
+
+3 · Grenier dit Trudel / Euler / Navier-Stokes
+Opérateur de principe, délimiteurs PEMDAS, mur de l'aquarium, compartiment lié, critère de Beale-Kato-
+Majda, défi Clay. Le traité est déjà contenu en entier dans texte_204.txt (348 longs paragraphes sur 348
+identiques) : à ne pas charger en double.
+
+
+4 · Grand-Xénolithe
+Protocole de 104 semaines autour d'Olivier Rioux : ingénierie biomécanique, surfaces de ring,
+supplémentation et incubation. Source : partie propre de texte_204.txt.
+
+
+5 · Infrastructure NiPura-Chrome
+Mémoire Chrome active, MoE multi-agents, NotebookLM, contrats d'agent, classification FAIT/DÉF/HYP/LIM,
+tests exécutables, falsifiabilité, sceaux SHA-256, tritbyte, BioSKU, Subtend et TNCSA. Source principale :
+texte_105.txt, environ 238 000 mots, 638 longs paragraphes uniques sur 1 434 (796 copies supplémentaires;
+maximum 12 copies).
+
+
+6 · Mont Saint-Hilaire
+Minéralogie, lois de Pauling, coordination polyédrique, zirconosilicates, seuils d'inhibition, enrichissement et
+précipitation tardive, 365+ espèces. Un laboratoire de patterns à une autre échelle.
+
+
+
+
+                                   Univers Nickel et cerveau - document complet - page 3 / 49
+Verdict GitHub, vérifié en direct le 16 décembre 2026
+
+    51 publics + desktop-tutorial privé = 52 dépôts. Les 51 publics correspondent exactement aux 51
+    noms publics de la base fournie; aucun écart dans un sens comme dans l'autre. Compte :
+    NickelRamQc94. Originaux publics : 36. Forks publics : 15. Langage dominant : Python, 22 dépôts.
+    Étoiles publiques : 44. Issues ouvertes : 8. Dépôt public le plus récemment mis à jour : 4th-W-O, 13
+    décembre 2026.
+
+
+
+Base GitHub — les 52 dépôts
+#    Dépôt                                                                           Visibilité   Type     Langage    Étoiles
+
+1    AlphaDeal-Parallelodoxe-Nickel-David-Grenier-                                   public       origin   Jupyter    1
+                                                                                                  al       Notebook
+
+2    Memoire-Chrome-Active                                                           public       origin   Python     1
+                                                                                                  al
+
+3    4th-W-O                                                                         public       origin              1
+                                                                                                  al
+
+4    Grenier-dit-Trudel                                                              public       origin              0
+                                                                                                  al
+
+5    Darkgpt.ai                                                                      public       origin   HTML       1
+                                                                                                  al
+
+6    Note                                                                            public       origin              0
+                                                                                                  al
+
+7    Deuxieme-truc                                                                   public       origin              0
+                                                                                                  al
+
+8    Yooooo-my-Boylt-look-at-this                                                    public       origin              0
+                                                                                                  al
+
+9    CIAs-ACM-MoE4-RetroAct-Memory                                                   public       origin              1
+                                                                                                  al
+
+1    Math                                                                            public       origin              0
+0                                                                                                 al
+
+1    IPDCP                                                                           public       origin   Python     1
+1                                                                                                 al
+
+1    Pictures                                                                        public       origin              0
+2                                                                                                 al
+
+1    Alternative-tu-vas-voir-ce-P-tain-de-message-                                   public       origin              1
+3                                                                                                 al
+
+1    BlocBuster-IntraNetFamilya                                                      public       origin   HTML       1
+4                                                                                                 al
+
+1    grok-skills-nickalexandrin-azimut                                               public       origin   Python     1
+5                                                                                                 al
+
+1    desktop-tutorial                                                                privé        privé
+6
+
+
+
+
+                                  Univers Nickel et cerveau - document complet - page 4 / 49
+1   ai-research-diffusion-concentration2                                           public    origin   R          1
+7                                                                                            al
+
+1   Baptized-AI-Junior-Willow-Nickel-R-jean-Gemini-David-Grok-                     public    origin   Jupyter    1
+8   Meta-DeepSeek-PinnochIA-Qwen-C-IA-Grenier                                                al       Notebook
+
+1   qwen-remote-workspace                                                          public    origin   Python     1
+9                                                                                            al
+
+2   Nickel-David-Grenier-                                                          public    origin   Python     1
+0                                                                                            al
+
+2   Tout-les-liens-et-Contenus-                                                    public    origin   Python     1
+1                                                                                            al
+
+2   CLi                                                                            public    origin   Swift      1
+2                                                                                            al
+
+2   Cataplasma-Propulsion-Project                                                  public    origin   Python     1
+3                                                                                            al
+
+2   roi-phenonanimal-parallelodoxe-oosk                                            public    origin   Python     1
+4                                                                                            al
+
+2   NvickeliOs-PinnochIA                                                           public    origin   Python     1
+5                                                                                            al
+
+2   Nickel-David-Grenier-OoSK                                                      public    origin   Python     1
+6                                                                                            al
+
+2   Golden-Axe-Theory                                                              public    origin   HTML       1
+7                                                                                            al
+
+2   OoSK-vs-OpenAI                                                                 public    origin   Python     1
+8                                                                                            al
+
+2   Raw-script-leaking-pots                                                        public    origin   Python     1
+9                                                                                            al
+
+3   Gemini-Jr-Nickel                                                               public    origin   Python     1
+0                                                                                            al
+
+3   nickel-creative-ecosystem                                                      public    origin   Python     1
+1                                                                                            al
+
+3   ca                                                                             public    origin   Python     1
+2                                                                                            al
+
+3   Follow                                                                         public    origin   Python     0
+3                                                                                            al
+
+3   qwen-skills-nickalexandrin-azimut                                              public    origin   Python     1
+4                                                                                            al
+
+3   ecosystem-index-nexus                                                          public    origin   Python     1
+5                                                                                            al
+
+3   JGNL-SKU                                                                       public    origin   Python     1
+6                                                                                            al
+
+3   SKU                                                                            public    origin   Python     1
+7                                                                                            al
+
+
+
+
+                                Univers Nickel et cerveau - document complet - page 5 / 49
+ 3   system_prompts_leaks2                                                               public    fork   JavaScript    1
+ 8
+
+ 3   system_prompts_leaks                                                                public    fork   JavaScript    1
+ 9
+
+ 4   userscripts-NDG                                                                     public    fork   Swift         1
+ 0
+
+ 4   chat-ui                                                                             public    fork   TypeScript    1
+ 1
+
+ 4   desafios                                                                            public    fork   Python        1
+ 2
+
+ 4   Gemini-CLI-UI                                                                       public    fork   JavaScript    1
+ 3
+
+ 4   TechDebtMCP                                                                         public    fork   TypeScript    1
+ 4
+
+ 4   cicada3301                                                                          public    fork   HTML          1
+ 5
+
+ 4   penguins-eda-python                                                                 public    fork   Jupyter       1
+ 6                                                                                                        Notebook
+
+ 4   deer-flow                                                                           public    fork   Python        1
+ 7
+
+ 4   docsite                                                                             public    fork   MDX           1
+ 8
+
+ 4   QwenPaw                                                                             public    fork   TypeScript    1
+ 9
+
+ 5   Awesome_GPT_Super_Prompting                                                         public    fork   HTML          1
+ 0
+
+ 5   bitnet.c                                                                            public    fork   C             1
+ 1
+
+ 5   ShadowGPT                                                                           public    fork   Jupyter       1
+ 2                                                                                                        Notebook
+
+
+URL de clonage type : https://github.com/NickelRamQc94/[nom].git — pour desktop-tutorial, le dépôt est privé.
+
+
+
+Hugging Face — 8 buckets, environ 1,81 Go
+Pattern de redondance visible : cinq buckets presque identiques de 301 MB, plus Vault à 303 MB. Même
+mécanique que les paragraphes dupliqués de texte_105.txt, à l'échelle du stockage.
+
+ Bucket                                      Taille    URL
+
+ Vault                                       303       https://huggingface.co/buckets/NickelRamQc94/Vault
+                                             MB
+
+ Nickeldavidgrenier-bucket1.5                301       https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.
+                                             MB        5
+
+ Nickeldavidgrenier-bucket1.4                301       https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.
+                                             MB        4
+
+
+
+                                      Univers Nickel et cerveau - document complet - page 6 / 49
+Nickeldavidgrenier-bucket1.3                      301        https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.
+                                                  MB         3
+
+Nickeldavidgrenier-bucket1.2                      301        https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket1.
+                                                  MB         2
+
+Nickeldavidgrenier-bucket                         301        https://huggingface.co/buckets/NickelRamQc94/Nickeldavidgrenier-bucket
+                                                  MB
+
+Junior-bucket                                     0          https://huggingface.co/buckets/NickelRamQc94/Junior-bucket
+                                                  Bytes
+
+PinnochIA_C-iIA_Consci_Int_Art-                   52.1       https://huggingface.co/buckets/NickelRamQc94/PinnochIA_C-iIA_Consci_In
+bucket                                            kB         t_Art-bucket
+
+
+
+Medium — 14 articles publiés + 1 non répertorié
+1 152 minutes de lecture, 19,2 heures. Les deux Volute loxodromique (342 + 249 min) et l'Encyclopédie
+d'Ingénierie (284 min) font 875 minutes, plus des trois quarts du corpus. Profil : nickeldavidgrenieroosk.
+
+ Titre                                                                                                          Publié     Minutes
+
+Volute loxodromique                                                                                             1er nov.   342
+
+Volute Loxodromique                                                                                             31 oct.    249
+
+Va chercher Navier-Stokes                                                                                       29 oct.    3
+
+Nickel David Grenier                                                                                            29 oct.    29
+
+Nickel David Grenier                                                                                            12 oct.    11
+
+7 Problèmes du Millénaire de l’Institut Clay                                                                    2 oct.     15
+
+Registre centralisé NickelRamQc94                                                                               30 sept.   135
+
+Encyclopédie d’Ingénierie — TranslorPrintStation / NiPura / NvickeliOs                                          25 juin    284
+
+Irrelativité Générale Relative                                                                                  30 mai     5
+
+Toroidal Geometry of Intentional Curvature — REVISED                                                            21 avr.    3
+
+Toroidal Geometry of Intentional Curvature — REVISED                                                            20 avr.    3
+
+Preuve de Régularité Globale du Flux Affectif                                                                   9 févr.    3
+
+GoldNi–Clay Navier–Stokes_Angle                                                                                 22 janv.   58
+
+Existence and Smoothness Beyond Navier–Stokes The NiPura Transition                                             14 janv.   12
+
+
+
+Méthode FAIT / DÉF / HYP / LIM
+
+ Code    sens                                       Exemple
+
+FAIT     Établi : observable, vérifiable,           51 dépôts publics correspondent exactement à la base, vérifié en direct.
+         sourcé
+
+DÉF      Définition dans le système                 Un match actif à la fois dans cupidONE, swipe verrouillé.
+
+HYP      Hypothèse à tester                         Un pattern transversal entre minéralogie, cupidONE et Navier-Stokes.
+
+
+
+
+                                            Univers Nickel et cerveau - document complet - page 7 / 49
+LIM    Limite connue                     432 des 638 paragraphes classés automatiquement sont en confiance faible, à
+                                         relire.
+
+
+
+Règle de déduplication
+   Une seule source propre par pilier.
+   Distinguer récurrence indépendante, duplication mécanique, reformulation et confirmation par un autre
+   domaine.
+   Une répétition dans un même bloc n'est pas une confirmation indépendante.
+   Classer chaque bloc en FAIT / DÉF / HYP / LIM.
+   Garder les fichiers originaux comme archives; travailler sur les versions dédupliquées.
+
+Empreinte de duplication de texte_105.txt : les compteurs des 638 uniques ne prennent que 1, 2, 4, 5, 6, 8, 10
+et 12; 386 paragraphes ont un compteur pair; les 67 paragraphes à 6 copies produisent 42,1 % des copies
+supplémentaires. Amplification par domaine : NotebookLM/mémoire 4,37x, minéralogie 2,70x, GitHub 1,61x.
+Question ouverte : quelle mécanique de copie produit des compteurs surtout pairs?
+
+
+
+
+                                Univers Nickel et cerveau - document complet - page 8 / 49
+Partie II — Cerveau : paradoxe, ironie, patterns
+
+Pas une case. Une coalition de réseaux. Il n'existe pas de région unique — ni centre du sarcasme, ni radar
+à paradoxes, ni moteur Eurêka isolé. Le profil (paradoxe, ironie/sarcasme, absurdité, liaison conceptuelle
+éloignée, patterns, redondances, récurrences) recrute six systèmes qui se combinent selon la tâche. Règle de
+lecture : une activation n'est jamais, à elle seule, une preuve de causalité.
+
+Langage gauche
+Frontal inférieur, temporal supérieur/moyen : sens littéral, sémantique, sélection d'interprétation.
+
+Mentalisation (théorie de l'esprit)
+Jonction temporo-pariétale bilatérale, cortex préfrontal médian, précunéus : intentions, croyances, attitude du
+locuteur. Central pour l'ironie.
+
+Valeur affective
+Cortex préfrontal ventromédian/orbitofrontal, surtout droit pour la composante affective : intégration valeur/
+émotion/contexte social. Une lésion dégrade le sarcasme sans abolir l'ironie en bloc.
+
+Contrôle et relations
+Réseau frontopariétal / demandes multiples, préfrontal rostrolatéral et frontopolaire gauche (relations entre
+relations, analogie), cingulaire antérieur dorsal + insula antérieure (conflit, erreur, coût d'effort).
+
+Mémoire et régularités
+Hippocampe + préfrontal médian/ventromédian (comparaison modèle/réalité, nouveauté, complétion de
+pattern), ganglions de la base (séquences implicites), cervelet (prédiction temporelle, automatisation).
+
+Dynamique DMN - exécutif
+Réseau du mode par défaut en couplage dynamique avec le réseau exécutif : génération associative vs
+évaluation. La créativité mesurée se prédit mieux par la dynamique entre réseaux que par un nœud.
+
+DÉF : paradoxe, absurdité et pattern ne sont pas des fonctions unitaires. Un paradoxe formel relève du
+raisonnement relationnel; une absurdité humoristique, de l'incongruité et de sa résolution; un pattern peut être
+séquence implicite, régularité statistique ou analogie abstraite. Les confondre produit les fausses localisations.
+
+
+Si on force un classement des nœuds
+    1. Interface langage gauche - mentalisation (TPJ/mPFC).
+    2. Préfrontal rostrolatéral/frontopolaire + frontopariétal : relations abstraites, logique.
+    3. Hippocampe - mPFC/vmPFC : comparaison aux modèles, nouveauté.
+    4. dACC/insula : conflit et coût.
+    5. Striatum/cervelet : récurrences automatiques.
+
+Le vmPFC droit et l'aSTG droit sont des contributeurs réels, spécialisés, non souverains.
+
+
+
+
+                                   Univers Nickel et cerveau - document complet - page 9 / 49
+Tableau fonction - structures - preuve - confiance
+ Fonction            Structures / réseaux                                    Preuve                             Confiance
+
+Ironie/sarcasme,     Langage gauche (IFG, STG/MTG) + ToM (TPJ                Méta-analyse IRMf Hauptman         Élevée (réseau)
+compréhension        bilatéral, mPFC) + vmPFC/OFC droit (affect)             2023 (74 expériences, n=1 430),
+                                                                             lésions
+
+Ironie/sarcasme,     ToM + production langagière + contrôle/prosodie         MEG/IRMf rares                     Faible
+production           (hypothèse)
+
+Paradoxe formel /    rlPFC/frontopolaire, frontopariétal (induction),        Méta-analyse déduction, IRMf +     Moyenne-élevée
+logique              système de déduction distinct, ganglions de la base     aphasie
+
+Absurdité /          TPJ, IFG/temporal, récompense (striatum ventral,        IRMf, méta-analyses humour         Moyenne
+incongruité          amygdale, vmPFC)
+
+Liens éloignés /     Temporal antérieur droit (aSTG), sémantique et          IRMf+EEG Jung-Beeman 2004,         Moyenne
+insight verbal       contrôle sémantique gauches, hippocampe, DMN-           réplications
+                     exécutif
+
+Pensée divergente    Dynamique DMN - exécutif, saillance, contrôle           Connectivité prédictive, N=2 433   Moyenne-élevée
+                     sémantique gauche
+
+Conflit / erreur /   dACC/dmPFC + insula antérieure, puis dlPFC              IRMf/EEG, modèles, lésions         Élevée
+effort                                                                       mixtes                             (participation)
+
+Séquences            Striatum/ganglions de la base, cervelet, prémoteur      Méta-analyse SRT, maladies         Élevée (striatum)
+implicites
+
+Apprentissage        Cortex de modalité + temporal médian/hippocampe         Revues critiques, IRMf, lésions    Moyenne, non
+statistique          + striatum                                                                                 unitaire
+
+Nouveauté /          Hippocampe - vmPFC/mPFC, précunéus/DMN                  IRMf/MEG                           Moyenne-élevée
+modèles
+
+Analogie inter-      rlPFC gauche + frontopariétal                           Méta-analyse 27 expériences        Élevée (rlPFC
+domaines                                                                                                        constante)
+
+
+
+Points vérifiés, un par un
+
+Ironie : Hauptman et al. 2023
+74 expériences IRMf, 1 430 participants, 825 pics, contrastes non-littéral > littéral. Six clusters, tous latéralisés
+à gauche; 490 pics à gauche contre 322 à droite. Les activations tombent dans le réseau langagier et le
+réseau de théorie de l'esprit, pas dans un centre droit. Limite : ironie (10 études) et sarcasme (2 études) sont
+trop peu nombreux pour une cartographie séparée robuste. Lésion vmPFC droite (Shamay-Tsoory 2005) :
+déficit le plus profond du sarcasme, lié à la théorie de l'esprit affective — dégradation, pas abolition.
+
+Liens éloignés : aSTG droit et gamma
+Jung-Beeman 2004 : solutions par insight > analytiques, aSTG droit plus actif; bouffée gamma sur le temporal
+droit commençant environ 0,3 s avant la réponse, donc au moment où la solution devient consciente. Réseau
+largement partagé entre insight et analyse. Le codage sémantique grossier (droit = champ large) reste une
+hypothèse contestée comme théorie générale du figuré.
+
+
+
+
+                                    Univers Nickel et cerveau - document complet - page 10 / 49
+ACC : conflit, pas paradoxe
+Chez Botvinick, le conflit = co-activation de réponses incompatibles (Stroop). Le dACC répond aux erreurs, au
+feedback négatif, à la douleur et à l'effort; modèle de la valeur attendue du contrôle (Shenhav 2013). Lésions
+dACC : ajustements au conflit souvent normaux (Fellows et Farah 2005). Un paradoxe peut créer du conflit
+secondairement; son contenu est représenté ailleurs.
+
+DMN, exécutif, saillance
+Beaty 2018 : connectivité DMN + saillance + exécutif prédit l'originalité. Chen 2025, N=2 433 : le nombre
+d'alternances DMN - contrôle exécutif prédit la pensée divergente, relation en U inversé. Génération vs
+évaluation = cadre utile, pas anatomie en deux boîtes; le contrôle sémantique gauche est souvent omis.
+Saillance comme commutateur : hypothèse influente, preuve surtout corrélationnelle.
+
+Patterns : trois niveaux à ne pas mélanger
+Séquences implicites : striatum central (méta-analyse SRT, Janacsek 2020), cervelet selon le contraste.
+Apprentissage statistique : distribué, modalité-spécifique, pas de dispositif unitaire. Récurrences abstraites :
+rlPFC gauche, région la plus constante en analogie (Hobeika 2016, 27 expériences); frontopolaire pour
+maintenir un but en attente pendant qu'on en explore un autre.
+
+Logique et langage
+Langage n'est pas pensée : aphasie globale avec logique largement préservée (Fedorenko et Varley 2016).
+Déduction : système fronto-pariétal gauche + ganglions de la base (Prado 2011, 28 études). Induction et
+déduction se dissocient partiellement (Kean 2026, à répliquer).
+
+
+Affirmations à corriger
+    1. Hémisphère droit créatif/figuré, gauche littéral : faux comme règle; le non-littéral méta-analysé est
+      majoritairement gauche.
+    2. Centre du sarcasme dans le vmPFC droit : exagéré; nœud d'intégration affective dans un réseau
+      langage + ToM.
+    3. ACC radar à paradoxes : faux littéralement; conflit de réponses, erreur, coût du contrôle.
+    4. aSTG droit moteur Eurêka, gamma donc cause : exagéré; corrélat au moment de la prise de
+       conscience.
+    5. DMN génère, exécutif évalue, saillance commute : schéma, pas anatomie prouvée.
+    6. Patterns = ganglions de la base/cervelet : seulement pour les séquences implicites.
+
+
+   Deux références mal attribuées, à ne pas reciter telles quelles. « Yeshurun et al. 2025, Biology
+   14:395 » : le DOI 10.3390/biology14040395 est Azarias et al. 2025; le Yeshurun pertinent est Yeshurun,
+   Nguyen et Hasson 2021. « Fedorenko et al. 2012, DOI 10.1016/j.bandl.2009.11.007 » : c'est Rapp et al.
+   2010, sur l'ironie et la schizotypie.
+
+
+
+Classement FAIT / DÉF / HYP / LIM
+   FAIT : pas de région unique; non-littéral = langage + ToM, biais gauche; lésion vmPFC droite dégrade le
+   sarcasme affectif; insight corrélé aSTG droit + gamma péri-réponse; dACC répond conflit/erreur/effort;
+   dynamique DMN-exécutif prédit la pensée divergente; striatum central en SRT; rlPFC gauche constante en
+   analogie; logique dissociable du langage.
+
+
+                                 Univers Nickel et cerveau - document complet - page 11 / 49
+  DÉF : conflit n'est pas paradoxe; génération/évaluation et commutateur de saillance sont des cadres;
+  pattern recouvre au moins trois mécanismes.
+  HYP : codage sémantique grossier général; valeur attendue du contrôle comme fonction unique du dACC;
+  production d'ironie = ToM + langage + contrôle.
+  LIM : IRMf corrélationnelle, tâches de laboratoire étroites, sarcasme et production peu étudiés, lésions
+  rarement pures, EEG mal localisant.
+
+
+Bibliographie, DOI vérifiés
+  Hauptman, Blank et Fedorenko (2023), Cortex 162:96-114. DOI 10.1016/j.cortex.2023.01.013
+  Shamay-Tsoory, Tomer et Aharon-Peretz (2005), Neuropsychology 19:288-300. DOI 10.1037/0894-
+  4105.19.3.288
+  Jung-Beeman et al. (2004), PLoS Biology 2:e97. DOI 10.1371/journal.pbio.0020097
+  Kounios et Beeman (2014), Annual Review of Psychology. DOI 10.1146/annurev-psych-010213-115154
+  Botvinick et al. (2001), Psychological Review 108:624-652. DOI 10.1037/0033-295X.108.3.624
+  Shenhav, Botvinick et Cohen (2013), Neuron 79:217-240. DOI 10.1016/j.neuron.2013.07.007
+  Fellows et Farah (2005), Brain 128:788-796. DOI 10.1093/brain/awh405
+  Beaty et al. (2018), PNAS 115:1087-1092. DOI 10.1073/pnas.1713532115
+  Chen et al. (2025), Communications Biology 8:54. DOI 10.1038/s42003-025-07470-9
+  Boccia et al. (2015), Frontiers in Psychology. DOI 10.3389/fpsyg.2015.01195
+  Azarias et al. (2025), Biology 14:395. DOI 10.3390/biology14040395 (correction d'attribution)
+  Yeshurun, Nguyen et Hasson (2021), Nature Reviews Neuroscience 22:181-192. DOI 10.1038/s41583-
+  020-00420-w
+  Rapp et al. (2010), Brain and Language 113:1-12. DOI 10.1016/j.bandl.2009.11.007 (correction
+  d'attribution)
+  Fedorenko et Varley (2016), Annals of the NY Academy of Sciences 1369:132-153. DOI
+  10.1111/nyas.13046
+  Prado, Chadha et Booth (2011), Journal of Cognitive Neuroscience. DOI 10.1162/jocn_a_00063
+  Kean et al. (2026), PNAS. DOI 10.1073/pnas.2520095123
+  Hobeika et al. (2016), Human Brain Mapping. DOI 10.1002/hbm.23149
+  Koechlin et al. (1999), Nature. DOI 10.1038/20178
+  Schurz et al. (2014), Neuroscience and Biobehavioral Reviews. DOI 10.1016/j.neubiorev.2014.01.009
+  Spotorno et al. (2012), NeuroImage. DOI 10.1016/j.neuroimage.2012.06.046
+  Filik et al. (2019), Cortex 115:112-122. DOI 10.1016/j.cortex.2019.01.025
+  Frost, Armstrong et Christiansen (2019), Psychological Bulletin. DOI 10.1037/bul0000210
+
+
+
+
+                               Univers Nickel et cerveau - document complet - page 12 / 49
+Partie III — Échafaudage du cerveau
+
+Le plus de parties distinctes possible, nommées quand elles ont un vrai nom, codées quand elles n'en ont pas.
+Matière grise, matière blanche, liquide, électricité, un neurone — puis descendre et remonter les échelles pour
+voir ce qui se répète, ce qui revient, ce qui pourrait se développer, émerger ou évoluer. Points, angles,
+questions testables.
+
+Sources de départ : ton grand PDF (302 pages, environ 82 307 mots, 29 images dont 1 doublon visuel retiré = 28 planches uniques)
+et l'Atlas intégral du cerveau (14 pages, reçu en deux copies au texte identique = une seule source). Les passages identiques ne
+sont pas répétés.
+
+
+Les noms selon le niveau de précision
+
+ Terme                      Ce qu'il désigne
+
+Encéphale                   Tout ce qui est dans la boîte crânienne : cerveau, cervelet, tronc cérébral. Terme scientifique exact.
+
+Cerveau / cerebrum          En anatomie stricte, les deux hémisphères cérébraux seulement.
+
+Télencéphale                Partie la plus développée : cortex et noyaux gris centraux.
+
+Système nerveux central     Encéphale + moelle épinière.
+
+Matière grise               Corps cellulaires des neurones, traitement de l'information.
+
+Matière blanche             Axones myélinisés, les câbles entre zones de matière grise.
+
+Cortex cérébral             Fine couche externe plissée de matière grise.
+
+Méninges / crâne            Enveloppes protectrices et os, à ne pas confondre avec l'organe.
+
+
+
+Grandes parties
+    Lobe frontal : planification, raisonnement, impulsions, personnalité, langage articulé (Broca), mouvements
+    volontaires.
+    Lobe pariétal : toucher, température, douleur, pression, perception de l'espace.
+    Lobe temporal : audition, compréhension du langage (Wernicke), mémoire à long terme.
+    Lobe occipital : vision, formes, couleurs, mouvements.
+    Cervelet : équilibre, posture, précision des mouvements.
+    Tronc cérébral : respiration, rythme cardiaque, tension, déglutition, veille-sommeil.
+    Corps calleux : pont de fibres entre les deux hémisphères.
+    Hippocampe : consolidation de la mémoire, orientation spatiale.
+    Amygdale : alarme, peur, anxiété, agressivité.
+    Hypothalamus et hypophyse : faim, soif, température, hormones.
+    Thalamus : gare de triage sensorielle avant le cortex.
+
+
+Échelles emboîtées, ordres de grandeur
+    Neurones : environ 86 milliards (Azevedo et coll. 2009). Cellules non neuronales : environ 85 milliards. Le
+    vieux ratio 10x plus de glie ne tient pas comme ratio global. Question : le ratio varie-t-il par région au point
+    de changer la fonction locale?
+
+
+                                      Univers Nickel et cerveau - document complet - page 13 / 49
+    Synapses : de l'ordre de 10^14 à 10^15 selon les extrapolations.
+    Matière grise et blanche : chacune de l'ordre de 40-45 % du volume intracrânien adulte, le reste en liquide
+    cérébrospinal.
+    Liquide cérébrospinal : environ 125-150 mL, environ 500 mL produits par jour. Pression, transport,
+    clairance, signalisation — pas un remplissage. Question : quels rythmes suivent le sommeil, la posture, le
+    pouls?
+    Taxonomie cellulaire Allen 2023 : 461 groupes, 3 313 sous-groupes transcriptomiques.
+
+
+Nommer ce qui n'a pas de nom : N1, N2, N3 et l'adresse complète
+Dans un échantillon local, on numérote N1, N2, N3. Hors échantillon, le numéro seul collisionne : adresse
+complète N[région].[type].[coordonnée].[n° de série]. Exemple : N.CA1.PYR.x1204-y0831-z0450.000137 = le
+137e neurone pyramidal repéré dans CA1, à cette coordonnée.
+
+ Famille               Objet
+
+N                      Neurone
+
+G                      Cellule gliale
+
+S                      Synapse
+
+A                      Axone / segment
+
+D                      Dendrite / épine
+
+V                      Vaisseau / segment
+
+M                      Molécule / état moléculaire
+
+X                      Objet non classé : vu, pas encore rangé
+
+
+Régions d'exemple : CA1, CA3, DG, PFC-DL, V1, AMY-BL, STR-D, THA-MD, CB-PURK, INS-A, ACC, HIP-
+ENT. Types : PYR, PV, SST, VIP, AST, OLI, MIC, SOMA, AIS, EPINE, BOUTON. Ce n'est pas une
+nomenclature officielle : un système d'adressage de travail, sans collision, extensible.
+
+
+21 catégories, 6 angles chacune
+Mêmes angles pour chaque catégorie, pour que les récurrences sautent aux yeux.
+
+Enveloppes et fluides — 23 entrées
+
+ Angle                             Point
+
+Matière                            Méninges (dure-mère, arachnoïde, pie-mère), espaces et citernes : des membranes de
+                                   collagène et de cellules bordantes qui délimitent les compartiments.
+
+Signal / électricité               Peu de signal propre, mais elles filtrent ce qui atteint le tissu : pression, molécules, cellules
+                                   immunitaires aux frontières.
+
+Connexions                         Interfaces : crâne ↔ dure-mère ↔ espace sous-arachnoïdien ↔ pie-mère ↔ surface
+                                   corticale ; sinus veineux dans la dure-mère.
+
+Liquide / énergie                  Le LCR circule dans l’espace sous-arachnoïdien ; sa pression et son renouvellement
+                                   conditionnent tout le reste.
+
+
+
+
+                                    Univers Nickel et cerveau - document complet - page 14 / 49
+Développement / évolution /   Formées tôt, remodelées lentement ; les variantes (cavum septi pellucidi, etc.) montrent ce
+plasticité                    qui peut persister sans fonction évidente.
+
+Question pattern              Un compartiment de plus ou de moins change-t-il une mesure — pression, clairance, délai —
+                              ou seulement l’image ?
+
+
+Ventricules — 14 entrées
+
+Angle                         Point
+
+Matière                       Quatre cavités reliées (latéraux, 3e, 4e), aqueduc, foramens de Monro, Magendie, Luschka ;
+                              tapissées d’épendyme, plexus choroïdes sécrétoires.
+
+Signal / électricité          Pas d’électricité propre : c’est un réseau hydraulique couplé au pouls et à la respiration.
+
+Connexions                    Production au plexus choroïde → circulation → résorption ; voisins : hippocampe, thalamus,
+                              hypothalamus, tronc.
+
+Liquide / énergie             ~125–150 mL de LCR au total ; production ~500 mL/jour. Le liquide transporte ions,
+                              protéines, déchets.
+
+Développement / évolution /   Le tube neural devient ventricules : la forme adulte garde la trace de l’embryon ; dilatations =
+plasticité                    signal d’un déséquilibre production/écoulement.
+
+Question pattern              La géométrie ventriculaire prédit-elle quelque chose au-delà de l’âge et du volume cérébral
+                              total ?
+
+
+Grandes divisions — 15 entrées
+
+Angle                         Point
+
+Matière                       Prosencéphale, mésencéphale, rhombencéphale → télencéphale, diencéphale,
+                              métencéphale, myélencéphale ; deux hémisphères, cervelet, tronc.
+
+Signal / électricité          Chaque division porte ses rythmes : éveil (tronc), relais (diencéphale), cartes (télencéphale).
+
+Connexions                    Tout est connecté à tout par des faisceaux précis ; les divisions sont des repères, pas des
+                              frontières étanches.
+
+Liquide / énergie             Vascularisation et LCR traversent les divisions sans les respecter.
+
+Développement / évolution /   Les vésicules embryonnaires expliquent les homologies entre espèces mieux que les noms
+plasticité                    adultes.
+
+Question pattern              Quelles propriétés se conservent d’une division à l’autre — lamination, boucles, oscillations ?
+
+
+Lobes et cortex — 57 entrées
+
+Angle                         Point
+
+Matière                       Frontal, pariétal, temporal, occipital, insulaire, limbique ; néocortex 6 couches, allocortex 3
+                              couches, mésocortex entre les deux.
+
+Signal / électricité          Potentiels gradués, spikes, oscillations locales et à distance ; le cortex est une machine à
+                              prédire et corriger.
+
+Connexions                    Projections cortico-corticales, cortico-thalamiques, cortico-striatales : réciprocité presque
+                              partout.
+
+Liquide / énergie             Consommation d’énergie élevée au repos ; couplage neurovasculaire local (base du signal
+                              IRMf).
+
+
+
+                              Univers Nickel et cerveau - document complet - page 15 / 49
+Développement / évolution /    Expansion frontale et temporale chez les primates ; plasticité des cartes toute la vie, élagage
+plasticité                     massif à l’adolescence.
+
+Question pattern               Le même motif de colonnes/couches se répète-t-il d’une aire à l’autre avec des paramètres
+                               différents ?
+
+
+Sillons et gyri — 22 entrées
+
+Angle                          Point
+
+Matière                        Plis et sillons : la surface corticale (~2 000 cm² dépliée) tient dans le crâne en se pliant ;
+                               sillons primaires stables, secondaires variables.
+
+Signal / électricité           Les plis changent les distances de câblage : deux points proches en surface peuvent être
+                               loin en ligne droite.
+
+Connexions                     La géométrie des plis contraint les faisceaux de matière blanche en dessous.
+
+Liquide / énergie              Le LCR remplit les sillons ; leur élargissement est un marqueur mesurable du vieillissement.
+
+Développement / évolution /    La gyrification suit la croissance différentielle des couches ; motifs propres à chaque individu,
+plasticité                     partiellement hérités.
+
+Question pattern               Un motif de sillon se répète-t-il entre individus au point de prédire une fonction — ou
+                               seulement une identité ?
+
+
+Formation hippocampique — 18 entrées
+
+Angle                          Point
+
+Matière                        CA1–CA4, gyrus denté, subiculum, entorhinal : allocortex enroulé, cellules granulaires et
+                               pyramidales en couches nettes.
+
+Signal / électricité           Thêta, sharp-wave ripples : des rythmes de consolidation, surtout au repos et au sommeil.
+
+Connexions                     Entrée entorhinale → denté → CA3 → CA1 → subiculum → retour cortical ; boucle
+                               trisynaptique + voies directes.
+
+Liquide / énergie              Métabolisme élevé, vulnérabilité particulière à l’hypoxie et au stress chronique.
+
+Développement / évolution /    Neurogenèse adulte débattue chez l’humain ; homologie palliale médiale ancienne chez les
+plasticité                     vertébrés.
+
+Question pattern               La boucle CA3 (récurrence) est-elle le même motif que les boucles corticales récurrentes, à
+                               paramètres près ?
+
+
+Amygdale et limbique — 18 entrées
+
+Angle                          Point
+
+Matière                        Noyaux basolatéral, central, médial, cortical ; septum, accumbens, lit de la strie terminale : un
+                               carrefour, pas un « centre des émotions ».
+
+Signal / électricité           Réponses rapides de saillance ; modulation de l’éveil et de l’attention par projection diffuse.
+
+Connexions                     Entrées sensorielles et corticales, sorties vers hypothalamus, tronc, striatum, cortex —
+                               réciproques.
+
+Liquide / énergie              Couplage fort aux systèmes hormonaux (stress, reproduction) via l’hypothalamus.
+
+
+
+
+                               Univers Nickel et cerveau - document complet - page 16 / 49
+Développement / évolution /   Origines palliales et sous-palliales mélangées : l’étiquette « limbique » regroupe des lignées
+plasticité                    différentes.
+
+Question pattern              Quelles connexions sont communes à tous les noyaux, lesquelles sont uniques — et la
+                              redondance protège-t-elle quoi ?
+
+
+Ganglions de la base — 19 entrées
+
+Angle                         Point
+
+Matière                       Caudé, putamen, pallidum, noyau sous-thalamique, substance noire : noyaux gris profonds,
+                              neurones épineux moyens dominants.
+
+Signal / électricité          Boucles de sélection d’action ; dopamine comme signal d’erreur de prédiction de
+                              récompense.
+
+Connexions                    Boucles cortex → striatum → pallidum → thalamus → cortex, en canaux parallèles (moteur,
+                              associatif, limbique).
+
+Liquide / énergie             Métabolisme dopaminergique coûteux ; vulnérabilité sélective dans Parkinson et Huntington.
+
+Développement / évolution /   Conservés chez tous les vertébrés ; apprentissage procédural et habitudes, lents mais
+plasticité                    robustes.
+
+Question pattern              Le même motif de boucle en canaux parallèles se retrouve-t-il dans le cervelet et le cortex ?
+
+
+Thalamus — 22 entrées
+
+Angle                         Point
+
+Matière                       Noyaux relais (sensoriels, moteurs), associatifs (médiodorsal, pulvinar), intralaminaires,
+                              réticulaire : une gare de tri, pas un simple relais.
+
+Signal / électricité          Modes tonique et rafale selon l’état éveil/sommeil ; fuseaux du sommeil, porte d’entrée
+                              sensorielle.
+
+Connexions                    Presque tout passe ou est modulé : cortex ↔ thalamus en réciprocité massive.
+
+Liquide / énergie             Couplage au rythme circadien via l’hypothalamus voisin ; perfusion élevée.
+
+Développement / évolution /   Développement guidé par l’activité sensorielle ; réorganisation après lésion périphérique.
+plasticité
+
+Question pattern              Combien de canaux parallèles le thalamus tient-il ouverts, et qui décide du gain de chacun ?
+
+
+Hypothalamus — 22 entrées
+
+Angle                         Point
+
+Matière                       Petits noyaux, grands rôles : suprachiasmatique (horloge), supraoptique/paraventriculaire
+                              (hormones), arqué (faim), mammillaires (mémoire).
+
+Signal / électricité          Signaux lents : hormones, peptides, température, osmolarité — l’électricité y sert la chimie.
+
+Connexions                    Sorties vers hypophyse, tronc, moelle, cortex ; entrées de partout, y compris du sang (zones
+                              sans barrière complète).
+
+Liquide / énergie             Interface sang ↔ cerveau : il goûte le milieu intérieur et ajuste faim, soif, température, cycles.
+
+Développement / évolution /   Conservé très tôt dans l’évolution ; développement sensible aux signaux métaboliques
+plasticité                    précoces.
+
+
+
+                              Univers Nickel et cerveau - document complet - page 17 / 49
+Question pattern              Les boucles de rétroaction hypothalamiques suivent-elles les mêmes lois de gain/délai que
+                              les boucles corticales ?
+
+
+Tronc cérébral — 38 entrées
+
+Angle                         Point
+
+Matière                       Mésencéphale, pont, bulbe : noyaux des nerfs crâniens, formation réticulée, locus coeruleus,
+                              raphé, substance grise périaqueducale.
+
+Signal / électricité          Éveil, respiration, rythme cardiaque, réflexes : des oscillateurs vitaux, pas négociables.
+
+Connexions                    Autoroute ascendante/descendante + sources de neuromodulateurs diffus (noradrénaline,
+                              sérotonine, acétylcholine).
+
+Liquide / énergie             Contrôle autonome : pression, CO₂, pH — le liquide et le gaz comme signaux.
+
+Développement / évolution /   Le plus ancien en termes d’homologie ; maturation précoce, plasticité limitée mais réelle.
+plasticité
+
+Question pattern              Les oscillateurs du tronc et ceux du cortex partagent-ils un motif de circuit identifiable ?
+
+
+Cervelet — 26 entrées
+
+Angle                         Point
+
+Matière                       Vermis, hémisphères, lobules I–X, noyaux profonds (dentelé, emboliforme, globuleux,
+                              fastigial) ; cortex à 3 couches, cellules de Purkinje géantes.
+
+Signal / électricité          Prédiction temporelle fine : délais, séquences, correction d’erreur — moteur et probablement
+                              cognitif.
+
+Connexions                    Entrées massives du cortex via le pont, sorties vers thalamus et tronc ; boucle fermée avec le
+                              cortex.
+
+Liquide / énergie             Densité cellulaire extrême (cellules granulaires) : beaucoup de petites pièces, peu de
+                              volume.
+
+Développement / évolution /   Expansion parallèle au néocortex chez les primates ; développement prolongé après la
+plasticité                    naissance.
+
+Question pattern              Le motif granulaire → Purkinje → noyau profond est-il un correcteur d’erreur générique,
+                              réutilisé hors motricité ?
+
+
+Matière blanche — 38 entrées
+
+Angle                         Point
+
+Matière                       Axones myélinisés ou non, oligodendrocytes, astrocytes : ~40–45 % du volume ; corps
+                              calleux, faisceaux associatifs, capsules, corona radiata.
+
+Signal / électricité          Vitesse de conduction : la myéline et le diamètre fixent les délais — le timing est une
+                              information.
+
+Connexions                    Commissures (entre hémisphères), association (dans un hémisphère), projection (vers le
+                              bas) : trois géométries.
+
+Liquide / énergie             Coût énergétique de la myéline ; vulnérabilité à l’ischémie des zones frontières.
+
+Développement / évolution /   Myélinisation jusqu’à la trentaine, frontale en dernier ; plasticité de la myéline avec
+plasticité                    l’apprentissage.
+
+
+
+                              Univers Nickel et cerveau - document complet - page 18 / 49
+Question pattern              Les délais entre régions forment-ils un motif stable propre à chaque individu — une signature
+                              temporelle ?
+
+
+Nerfs crâniens — 12 entrées
+
+Angle                         Point
+
+Matière                       12 paires, de l’olfactif (I) à l’hypoglosse (XII) ; le vague (X) descend jusqu’aux viscères.
+
+Signal / électricité          Entrées sensorielles et sorties motrices/autonomes ; conduction mesurable cliniquement.
+
+Connexions                    Chacun a son noyau d’origine/terminaison dans le tronc ou le diencéphale, sauf I et II,
+                              prolongements du cerveau.
+
+Liquide / énergie             Le vague relie cerveau et intestin : voie du dialogue microbiote ↔ cerveau, entre autres.
+
+Développement / évolution /   Héritage des arcs branchiaux ; développement guidé par signaux de guidage axonal.
+plasticité
+
+Question pattern              La redondance bilatérale protège-t-elle également tous les nerfs, ou certains sont-ils des
+                              points uniques de défaillance ?
+
+
+Vaisseaux — 24 entrées
+
+Angle                         Point
+
+Matière                       Carotides, vertébrales, basilaire, cérébrales antérieure/moyenne/postérieure, polygone de
+                              Willis, sinus veineux, capillaires à barrière.
+
+Signal / électricité          Le pouls artériel pulse aussi dans le LCR ; le couplage neurovasculaire suit l’activité locale
+                              en secondes.
+
+Connexions                    Anastomoses variables : le polygone complet est l’exception plus que la règle.
+
+Liquide / énergie             ~20 % du débit cardiaque pour ~2 % de la masse ; barrière hématoencéphalique sélective
+                              (endothélium, péricytes, astrocytes).
+
+Développement / évolution /   Angiogenèse guidée par l’activité ; variantes congénitales fréquentes et souvent silencieuses.
+plasticité
+
+Question pattern              Une variante vasculaire redondante devient-elle un avantage mesurable seulement quand le
+                              chemin principal casse ?
+
+
+Cellules — 35 entrées
+
+Angle                         Point
+
+Matière                       Neurones excitateurs/inhibiteurs, astrocytes, oligodendrocytes, microglie, épendymocytes,
+                              cellules vasculaires ; taxonomie transcriptomique : 461 groupes, 3 313 sous-groupes (Allen
+                              2023).
+
+Signal / électricité          Chaque type a sa signature électrique : fréquences, adaptation, seuils — le type prédit une
+                              partie du comportement.
+
+Connexions                    La connectivité suit des règles par type : qui parle à qui n’est pas aléatoire.
+
+Liquide / énergie             Astrocytes : homéostasie ionique, recyclage du glutamate, couplage métabolique neurone-
+                              glie.
+
+Développement / évolution /   Progéniteurs → lignées ; les types cellulaires sont des états autant que des identités fixes.
+plasticité
+
+
+
+                              Univers Nickel et cerveau - document complet - page 19 / 49
+Question pattern              Combien de types faut-il avant que la classification cesse de prédire quoi que ce soit de
+                              nouveau ?
+
+
+Parties du neurone — 25 entrées
+
+Angle                         Point
+
+Matière                       Soma, noyau, dendrites, épines, cône axonique, segment initial, axone, nœuds de Ranvier,
+                              boutons, synapses.
+
+Signal / électricité          Potentiels gradués dans les dendrites, spike au segment initial, conduction saltatoire entre
+                              nœuds.
+
+Connexions                    Chaque épine = un contact possible ; l’arbre dendritique est une carte d’entrées.
+
+Liquide / énergie             Transport axonal, mitochondries locales, coût du spike et de la recapture.
+
+Développement / évolution /   Épines qui naissent et disparaissent toute la vie ; élagage massif à l’adolescence.
+plasticité
+
+Question pattern              Le même motif (entrée → intégration → seuil → sortie) se répète-t-il de l’épine au réseau
+                              entier ?
+
+
+Molécules et ions — 43 entrées
+
+Angle                         Point
+
+Matière                       Na⁺, K⁺, Ca²⁺, Cl⁻ ; glutamate, GABA, dopamine, sérotonine, acétylcholine ; récepteurs
+                              AMPA/NMDA/GABA-A, protéines SNARE, PSD-95, myéline (MBP, PLP1).
+
+Signal / électricité          Les gradients ioniques sont la batterie ; les canaux sont les interrupteurs ; les transmetteurs,
+                              les messages.
+
+Connexions                    Récepteurs et échafaudages synaptiques organisent qui répond à quoi, avec quel délai.
+
+Liquide / énergie             ATP, glucose, lactate, corps cétoniques : le carburant et ses voies de secours.
+
+Développement / évolution /   Les mêmes molécules servent développement, plasticité et signalisation adulte — réemploi
+plasticité                    systématique.
+
+Question pattern              Une même molécule, plusieurs échelles de rôle : où le réemploi devient-il une contrainte
+                              plutôt qu’une économie ?
+
+
+Signaux — 22 entrées
+
+Angle                         Point
+
+Matière                       Potentiel de repos (~−70 mV), potentiels gradués, potentiel d’action, PPSE/PPSI, oscillations
+                              delta → gamma, potentiels évoqués.
+
+Signal / électricité          C_m·dV/dt = −Σ g_i(V−E_i) + I : la membrane comme circuit ; les oscillations comme
+                              coordination à distance.
+
+Connexions                    La synchronie lie des régions éloignées sans nouveau câblage — un lien temporaire.
+
+Liquide / énergie             Chaque spike coûte des ions à repomper (Na⁺/K⁺-ATPase) : le signal a un prix métabolique.
+
+Développement / évolution /   Les rythmes changent avec l’âge, le sommeil, l’apprentissage ; gamma associé aux moments
+plasticité                    d’insight, à re-mesurer proprement.
+
+
+
+
+                              Univers Nickel et cerveau - document complet - page 20 / 49
+Question pattern                    Un même rythme (thêta, gamma) fait-il le même travail dans l’hippocampe et le cortex, ou
+                                    deux travaux sous un même nom ?
+
+
+Réseaux — 16 entrées
+
+ Angle                              Point
+
+Matière                             Mode par défaut, contrôle frontopariétal, saillance, attention dorsale/ventrale, langage,
+                                    théorie de l’esprit : des coalitions, pas des organes.
+
+Signal / électricité                Alternance et couplage : génération d’idées (DMN) ↔ vérification (contrôle), commutation par
+                                    la saillance (insula/ACC).
+
+Connexions                          Définis par corrélation d’activité (IRMf) et par anatomie ; les frontières bougent selon la tâche.
+
+Liquide / énergie                   Coût de maintien des connexions longue distance ; hubs métaboliquement chers.
+
+Développement / évolution /         Se spécialisent avec le développement ; se recâblent fonctionnellement avec l’expertise.
+plasticité
+
+Question pattern                    Un réseau est-il une pièce de l’échafaudage ou une façon de regarder les pièces — et quel
+                                    test tranche ?
+
+
+Développement et évolution — 24 entrées
+
+ Angle                              Point
+
+Matière                             Plaque neurale, tube neural, crête neurale, vésicules, pallium, neurogenèse, migration,
+                                    synaptogenèse, élagage, myélinisation.
+
+Signal / électricité                L’activité spontanée précoce sculpte les circuits avant même l’expérience sensorielle.
+
+Connexions                          Le câblage suit des gradients moléculaires puis se raffine par l’usage.
+
+Liquide / énergie                   Signaux morphogènes, facteurs de croissance (BDNF), hormones : la chimie du chantier.
+
+Développement / évolution /         Cinq horloges : embryon, enfance, plasticité adulte, vieillissement, évolution des espèces.
+plasticité
+
+Question pattern                    Quelles récurrences entre développement individuel et évolution sont des homologies,
+                                    lesquelles sont des analogies ?
+
+
+
+Inventaire complet : 533 entrées distinctes codées
+Code BRN.CATÉGORIE.###, nom connu ou terme de travail. Chaque entrée se lit ensuite sous les 6 angles
+de sa catégorie, avec la question : quelle régularité revient ici, et à quelle autre échelle?
+
+Enveloppes et fluides (23)
+
+ Code                  Nom                                           Code                    Nom
+
+BRN.ENV.001            Dure-mère                                     BRN.ENV.002             Dure-mère crânienne
+
+BRN.ENV.003            Faux du cerveau                               BRN.ENV.004             Tente du cervelet
+
+BRN.ENV.005            Faux du cervelet                              BRN.ENV.006             Diaphragme de la selle
+
+BRN.ENV.007            Arachnoïde                                    BRN.ENV.008             Pie-mère
+
+BRN.ENV.009            Espace épidural                               BRN.ENV.010             Espace sous-dural
+
+
+
+                                     Univers Nickel et cerveau - document complet - page 21 / 49
+BRN.ENV.011          Espace sous-arachnoïdien                       BRN.ENV.012             Citerne cérébello-médullaire
+
+BRN.ENV.013          Citerne pontique                               BRN.ENV.014             Citerne interpédonculaire
+
+BRN.ENV.015          Citerne ambiante                               BRN.ENV.016             Citerne quadrigéminale
+
+BRN.ENV.017          Liquide cérébrospinal                          BRN.ENV.018             Plexus choroïde
+
+BRN.ENV.019          Barrière hémato-encéphalique                   BRN.ENV.020             Barrière sang-LCR
+
+BRN.ENV.021          Espace périvasculaire                          BRN.ENV.022             Système glymphatique
+
+BRN.ENV.023          Granulations arachnoïdiennes
+
+
+Ventricules (14)
+
+Code               Nom                                            Code                 Nom
+
+BRN.VEN.001    Ventricule latéral gauche                          BRN.VEN.002          Ventricule latéral droit
+
+BRN.VEN.003    Corne frontale du ventricule latéral               BRN.VEN.004          Corps du ventricule latéral
+
+BRN.VEN.005    Trigone ventriculaire                              BRN.VEN.006          Corne temporale du ventricule latéral
+
+BRN.VEN.007    Corne occipitale du ventricule latéral             BRN.VEN.008          Foramen interventriculaire de Monro
+
+BRN.VEN.009    Troisième ventricule                               BRN.VEN.010          Aqueduc cérébral
+
+BRN.VEN.011    Quatrième ventricule                               BRN.VEN.012          Foramen de Magendie
+
+BRN.VEN.013    Foramina de Luschka                                BRN.VEN.014          Canal central
+
+
+Grandes divisions (15)
+
+Code                  Nom                                       Code                     Nom
+
+BRN.DIV.001           Prosencéphale                             BRN.DIV.002              Télencéphale
+
+BRN.DIV.003           Diencéphale                               BRN.DIV.004              Mésencéphale
+
+BRN.DIV.005           Rhombencéphale                            BRN.DIV.006              Métencéphale
+
+BRN.DIV.007           Myélencéphale                             BRN.DIV.008              Hémisphère cérébral gauche
+
+BRN.DIV.009           Hémisphère cérébral droit                 BRN.DIV.010              Cervelet
+
+BRN.DIV.011           Tronc cérébral                            BRN.DIV.012              Moelle allongée
+
+BRN.DIV.013           Pont                                      BRN.DIV.014              Mésencéphale dorsal
+
+BRN.DIV.015           Mésencéphale ventral
+
+
+Lobes et cortex (57)
+
+Code               Nom                                           Code                  Nom
+
+BRN.CTX.001        Lobe frontal                                  BRN.CTX.002           Lobe pariétal
+
+BRN.CTX.003        Lobe temporal                                 BRN.CTX.004           Lobe occipital
+
+BRN.CTX.005        Lobe insulaire                                BRN.CTX.006           Lobe limbique
+
+
+
+                                    Univers Nickel et cerveau - document complet - page 22 / 49
+BRN.CTX.007      Cortex préfrontal dorsolatéral                  BRN.CTX.008           Cortex préfrontal ventrolatéral
+
+BRN.CTX.009      Cortex préfrontal médian                        BRN.CTX.010           Cortex préfrontal ventromédian
+
+BRN.CTX.011      Cortex orbitofrontal                            BRN.CTX.012           Cortex frontopolaire
+
+BRN.CTX.013      Cortex préfrontal rostrolatéral                 BRN.CTX.014           Cortex prémoteur
+
+BRN.CTX.015      Aire motrice supplémentaire                     BRN.CTX.016           Cortex moteur primaire
+
+BRN.CTX.017      Cortex somatosensoriel primaire                 BRN.CTX.018           Cortex somatosensoriel secondaire
+
+BRN.CTX.019      Cortex pariétal supérieur                       BRN.CTX.020           Cortex pariétal inférieur
+
+BRN.CTX.021      Lobule pariétal supérieur                       BRN.CTX.022           Lobule pariétal inférieur
+
+BRN.CTX.023      Gyrus supramarginal                             BRN.CTX.024           Gyrus angulaire
+
+BRN.CTX.025      Précunéus                                       BRN.CTX.026           Cunéus
+
+BRN.CTX.027      Cortex visuel primaire                          BRN.CTX.028           Cortex visuel secondaire
+
+BRN.CTX.029      Cortex visuel associatif                        BRN.CTX.030           Cortex auditif primaire
+
+BRN.CTX.031      Cortex auditif associatif                       BRN.CTX.032           Gyrus temporal supérieur
+
+BRN.CTX.033      Gyrus temporal moyen                            BRN.CTX.034           Gyrus temporal inférieur
+
+BRN.CTX.035      Gyrus fusiforme                                 BRN.CTX.036           Gyrus parahippocampique
+
+BRN.CTX.037      Cortex entorhinal                               BRN.CTX.038           Cortex périrhinal
+
+BRN.CTX.039      Cortex postrhinal                               BRN.CTX.040           Cortex piriforme
+
+BRN.CTX.041      Cortex insulaire antérieur                      BRN.CTX.042           Cortex insulaire postérieur
+
+BRN.CTX.043      Cortex cingulaire antérieur dorsal              BRN.CTX.044           Cortex cingulaire antérieur rostral
+
+BRN.CTX.045      Cortex cingulaire moyen                         BRN.CTX.046           Cortex cingulaire postérieur
+
+BRN.CTX.047      Cortex rétrosplénial                            BRN.CTX.048           Gyrus droit
+
+BRN.CTX.049      Gyrus orbital                                   BRN.CTX.050           Gyrus frontal supérieur
+
+BRN.CTX.051      Gyrus frontal moyen                             BRN.CTX.052           Gyrus frontal inférieur
+
+BRN.CTX.053      Opercule frontal                                BRN.CTX.054           Opercule pariétal
+
+BRN.CTX.055      Opercule temporal                               BRN.CTX.056           Planum temporale
+
+BRN.CTX.057      Heschl gyri
+
+
+Sillons et gyri (22)
+
+Code                   Nom                                       Code                       Nom
+
+BRN.SUL.001            Sillon central                            BRN.SUL.002                Sillon latéral de Sylvius
+
+BRN.SUL.003            Sillon pariéto-occipital                  BRN.SUL.004                Sillon calcarin
+
+BRN.SUL.005            Sillon cingulaire                         BRN.SUL.006                Sillon collatéral
+
+BRN.SUL.007            Sillon occipito-temporal                  BRN.SUL.008                Sillon temporal supérieur
+
+
+
+
+                                    Univers Nickel et cerveau - document complet - page 23 / 49
+BRN.SUL.009         Sillon temporal inférieur                  BRN.SUL.010                Sillon frontal supérieur
+
+BRN.SUL.011         Sillon frontal inférieur                   BRN.SUL.012                Sillon précentral
+
+BRN.SUL.013         Sillon postcentral                         BRN.SUL.014                Sillon intrapariétal
+
+BRN.SUL.015         Scissure longitudinale                     BRN.SUL.016                Gyrus précentral
+
+BRN.SUL.017         Gyrus postcentral                          BRN.SUL.018                Gyrus cingulaire
+
+BRN.SUL.019         Gyrus denté                                BRN.SUL.020                Subiculum
+
+BRN.SUL.021         Présubiculum                               BRN.SUL.022                Parasubiculum
+
+
+Formation hippocampique (18)
+
+Code               Nom                                       Code                      Nom
+
+BRN.HIP.001        Hippocampe                                BRN.HIP.002               Corne d’Ammon CA1
+
+BRN.HIP.003        Corne d’Ammon CA2                         BRN.HIP.004               Corne d’Ammon CA3
+
+BRN.HIP.005        Corne d’Ammon CA4                         BRN.HIP.006               Gyrus denté
+
+BRN.HIP.007        Hilus du gyrus denté                      BRN.HIP.008               Subiculum
+
+BRN.HIP.009        Présubiculum                              BRN.HIP.010               Parasubiculum
+
+BRN.HIP.011        Cortex entorhinal médial                  BRN.HIP.012               Cortex entorhinal latéral
+
+BRN.HIP.013        Fimbria                                   BRN.HIP.014               Fornix
+
+BRN.HIP.015        Colonne du fornix                         BRN.HIP.016               Corps du fornix
+
+BRN.HIP.017        Crus du fornix                            BRN.HIP.018               Commissure hippocampique
+
+
+Amygdale et limbique (18)
+
+Code             Nom                                                Code                   Nom
+
+BRN.AMY.001      Amygdale                                          BRN.AMY.002             Noyau latéral de l’amygdale
+
+BRN.AMY.003      Noyau basal de l’amygdale                         BRN.AMY.004             Noyau basal accessoire
+
+BRN.AMY.005      Noyau central de l’amygdale                       BRN.AMY.006             Noyau médial de l’amygdale
+
+BRN.AMY.007      Noyau cortical de l’amygdale                      BRN.AMY.008             Aire amygdaloïde antérieure
+
+BRN.AMY.009      Noyau du lit de la strie terminale                BRN.AMY.010             Septum
+
+BRN.AMY.011      Noyaux septaux                                    BRN.AMY.012             Noyau accumbens core
+
+BRN.AMY.013      Noyau accumbens shell                             BRN.AMY.014             Tubercule olfactif
+
+BRN.AMY.015      Bulbe olfactif                                    BRN.AMY.016             Tractus olfactif
+
+BRN.AMY.017      Strie olfactive médiale                           BRN.AMY.018             Strie olfactive latérale
+
+
+Ganglions de la base (19)
+
+Code            Nom                                              Code                  Nom
+
+
+
+                                  Univers Nickel et cerveau - document complet - page 24 / 49
+BRN.BG.001      Noyau caudé                                       BRN.BG.002            Tête du noyau caudé
+
+BRN.BG.003      Corps du noyau caudé                              BRN.BG.004            Queue du noyau caudé
+
+BRN.BG.005      Putamen                                           BRN.BG.006            Globus pallidus externe
+
+BRN.BG.007      Globus pallidus interne                           BRN.BG.008            Striatum dorsal
+
+BRN.BG.009      Striatum ventral                                  BRN.BG.010            Noyau sous-thalamique
+
+BRN.BG.011      Substance noire pars compacta                     BRN.BG.012            Substance noire pars reticulata
+
+BRN.BG.013      Aire tegmentale ventrale                          BRN.BG.014            Noyau rouge
+
+BRN.BG.015      Zona incerta                                      BRN.BG.016            Claustrum
+
+BRN.BG.017      Capsule interne                                   BRN.BG.018            Capsule externe
+
+BRN.BG.019      Capsule extrême
+
+
+Thalamus (22)
+
+Code              Nom                                            Code                     Nom
+
+BRN.THA.001       Thalamus                                       BRN.THA.002              Noyau antérieur du thalamus
+
+BRN.THA.003       Noyau médiodorsal                              BRN.THA.004              Noyau ventral antérieur
+
+BRN.THA.005       Noyau ventral latéral                          BRN.THA.006              Noyau ventral postérolatéral
+
+BRN.THA.007       Noyau ventral postéromédial                    BRN.THA.008              Noyau latéral dorsal
+
+BRN.THA.009       Noyau latéral postérieur                       BRN.THA.010              Pulvinar
+
+BRN.THA.011       Corps genouillé latéral                        BRN.THA.012              Corps genouillé médial
+
+BRN.THA.013       Noyaux intralaminaires                         BRN.THA.014              Noyau centromédian
+
+BRN.THA.015       Noyau parafasciculaire                         BRN.THA.016              Noyau réticulaire thalamique
+
+BRN.THA.017       Noyaux de la ligne médiane                     BRN.THA.018              Habénula médiale
+
+BRN.THA.019       Habénula latérale                              BRN.THA.020              Épithalamus
+
+BRN.THA.021       Glande pinéale                                 BRN.THA.022              Commissure postérieure
+
+
+Hypothalamus (22)
+
+Code             Nom                                                Code                    Nom
+
+BRN.HYP.001      Hypothalamus                                       BRN.HYP.002             Noyau préoptique médial
+
+BRN.HYP.003      Noyau préoptique latéral                           BRN.HYP.004             Noyau suprachiasmatique
+
+BRN.HYP.005      Noyau supraoptique                                 BRN.HYP.006             Noyau paraventriculaire
+
+BRN.HYP.007      Noyau antérieur hypothalamique                     BRN.HYP.008             Noyau dorsomédial
+
+BRN.HYP.009      Noyau ventromédial                                 BRN.HYP.010             Noyau arqué
+
+BRN.HYP.011      Noyau mammillaire médial                           BRN.HYP.012             Noyau mammillaire latéral
+
+
+
+
+                                   Univers Nickel et cerveau - document complet - page 25 / 49
+BRN.HYP.013        Noyau tubéromammillaire                              BRN.HYP.014             Aire hypothalamique latérale
+
+BRN.HYP.015        Aire hypothalamique postérieure                      BRN.HYP.016             Éminence médiane
+
+BRN.HYP.017        Tige infundibulaire                                  BRN.HYP.018             Neurohypophyse
+
+BRN.HYP.019        Adénohypophyse                                       BRN.HYP.020             Chiasma optique
+
+BRN.HYP.021        Tractus optique                                      BRN.HYP.022             Corps mammillaires
+
+
+Tronc cérébral (38)
+
+Code            Nom                                              Code                 Nom
+
+BRN.BS.001      Tectum                                           BRN.BS.002           Colliculus supérieur
+
+BRN.BS.003      Colliculus inférieur                             BRN.BS.004           Tegmentum mésencéphalique
+
+BRN.BS.005      Substance grise périaqueducale                   BRN.BS.006           Noyau oculomoteur
+
+BRN.BS.007      Noyau trochléaire                                BRN.BS.008           Noyau abducens
+
+BRN.BS.009      Noyau moteur du trijumeau                        BRN.BS.010           Noyau sensitif principal du trijumeau
+
+BRN.BS.011      Noyau spinal du trijumeau                        BRN.BS.012           Noyau mésencéphalique du trijumeau
+
+BRN.BS.013      Noyau facial                                     BRN.BS.014           Noyau salivaire supérieur
+
+BRN.BS.015      Noyau salivaire inférieur                        BRN.BS.016           Noyau dorsal du vague
+
+BRN.BS.017      Noyau ambigu                                     BRN.BS.018           Noyau du tractus solitaire
+
+BRN.BS.019      Noyaux vestibulaires                             BRN.BS.020           Noyaux cochléaires
+
+BRN.BS.021      Noyau hypoglosse                                 BRN.BS.022           Noyau olivaire inférieur
+
+BRN.BS.023      Noyau olivaire supérieur                         BRN.BS.024           Noyaux du pont
+
+BRN.BS.025      Formation réticulée                              BRN.BS.026           Raphé dorsal
+
+BRN.BS.027      Raphé médian                                     BRN.BS.028           Locus coeruleus
+
+BRN.BS.029      Noyau parabrachial                               BRN.BS.030           Noyau pédonculopontin
+
+BRN.BS.031      Noyau cunéiforme                                 BRN.BS.032           Noyau gracile
+
+BRN.BS.033      Décussation pyramidale                           BRN.BS.034           Pyramide médullaire
+
+BRN.BS.035      Pédoncule cérébral                               BRN.BS.036           Pédoncule cérébelleux supérieur
+
+BRN.BS.037      Pédoncule cérébelleux moyen                      BRN.BS.038           Pédoncule cérébelleux inférieur
+
+
+Cervelet (26)
+
+Code              Nom                                               Code                   Nom
+
+BRN.CER.001       Cervelet                                          BRN.CER.002            Vermis
+
+BRN.CER.003       Hémisphère cérébelleux                            BRN.CER.004            Lobe antérieur du cervelet
+
+BRN.CER.005       Lobe postérieur du cervelet                       BRN.CER.006            Lobe flocculonodulaire
+
+
+
+
+                                       Univers Nickel et cerveau - document complet - page 26 / 49
+BRN.CER.007     Lobule I                                        BRN.CER.008            Lobule II
+
+BRN.CER.009     Lobule III                                      BRN.CER.010            Lobule IV
+
+BRN.CER.011     Lobule V                                        BRN.CER.012            Lobule VI
+
+BRN.CER.013     Lobule VII                                      BRN.CER.014            Lobule VIII
+
+BRN.CER.015     Lobule IX                                       BRN.CER.016            Lobule X
+
+BRN.CER.017     Flocculus                                       BRN.CER.018            Nodulus
+
+BRN.CER.019     Noyau dentelé                                   BRN.CER.020            Noyau emboliforme
+
+BRN.CER.021     Noyau globuleux                                 BRN.CER.022            Noyau fastigial
+
+BRN.CER.023     Cortex cérébelleux                              BRN.CER.024            Couche moléculaire cérébelleuse
+
+BRN.CER.025     Couche des cellules de Purkinje                 BRN.CER.026            Couche granulaire cérébelleuse
+
+
+Matière blanche (38)
+
+Code           Nom                                              Code                 Nom
+
+BRN.WM.001     Matière blanche                                  BRN.WM.002           Corps calleux
+
+BRN.WM.003     Rostrum du corps calleux                         BRN.WM.004           Genou du corps calleux
+
+BRN.WM.005     Tronc du corps calleux                           BRN.WM.006           Splénium du corps calleux
+
+BRN.WM.007     Commissure antérieure                            BRN.WM.008           Faisceau longitudinal supérieur
+
+BRN.WM.009     Faisceau arqué                                   BRN.WM.010           Faisceau longitudinal inférieur
+
+BRN.WM.011     Faisceau fronto-occipital inférieur              BRN.WM.012           Faisceau fronto-occipital supérieur
+
+BRN.WM.013     Faisceau unciné                                  BRN.WM.014           Cingulum
+
+BRN.WM.015     Faisceau occipital vertical                      BRN.WM.016           Radiations optiques
+
+BRN.WM.017     Radiations acoustiques                           BRN.WM.018           Radiations thalamiques
+
+BRN.WM.019     Capsule interne bras antérieur                   BRN.WM.020           Capsule interne genou
+
+BRN.WM.021     Capsule interne bras postérieur                  BRN.WM.022           Couronne rayonnante
+
+BRN.WM.023     Faisceau corticospinal                           BRN.WM.024           Faisceau corticobulbaire
+
+BRN.WM.025     Faisceau corticopontin                           BRN.WM.026           Lemnisque médial
+
+BRN.WM.027     Lemnisque latéral                                BRN.WM.028           Faisceau spinothalamique
+
+BRN.WM.029     Faisceau trigéminothalamique                     BRN.WM.030           Faisceau longitudinal médial
+
+BRN.WM.031     Faisceau réticulospinal                          BRN.WM.032           Faisceau vestibulospinal
+
+BRN.WM.033     Faisceau rubrospinal                             BRN.WM.034           Faisceau tectospinal
+
+BRN.WM.035     Strie terminale                                  BRN.WM.036           Faisceau mammillothalamique
+
+BRN.WM.037     Faisceau rétroflexe                              BRN.WM.038           Faisceau médian du télencéphale
+
+
+
+
+                                   Univers Nickel et cerveau - document complet - page 27 / 49
+Nerfs crâniens (12)
+
+Code                Nom                                           Code                    Nom
+
+BRN.CN.001          Nerf olfactif I                               BRN.CN.002              Nerf optique II
+
+BRN.CN.003          Nerf oculomoteur III                          BRN.CN.004              Nerf trochléaire IV
+
+BRN.CN.005          Nerf trijumeau V                              BRN.CN.006              Nerf abducens VI
+
+BRN.CN.007          Nerf facial VII                               BRN.CN.008              Nerf vestibulocochléaire VIII
+
+BRN.CN.009          Nerf glossopharyngien IX                      BRN.CN.010              Nerf vague X
+
+BRN.CN.011          Nerf accessoire XI                            BRN.CN.012              Nerf hypoglosse XII
+
+
+Vaisseaux (24)
+
+Code             Nom                                                 Code                 Nom
+
+BRN.VAS.001      Artère carotide interne                             BRN.VAS.002          Artère cérébrale antérieure
+
+BRN.VAS.003      Artère cérébrale moyenne                            BRN.VAS.004          Artère cérébrale postérieure
+
+BRN.VAS.005      Artère communicante antérieure                      BRN.VAS.006          Artère communicante postérieure
+
+BRN.VAS.007      Artère basilaire                                    BRN.VAS.008          Artère vertébrale
+
+BRN.VAS.009      Artère cérébelleuse supérieure                      BRN.VAS.010          Artère cérébelleuse antéro-inférieure
+
+BRN.VAS.011      Artère cérébelleuse postéro-inférieure              BRN.VAS.012          Polygone de Willis
+
+BRN.VAS.013      Veine cérébrale interne                             BRN.VAS.014          Grande veine cérébrale de Galien
+
+BRN.VAS.015      Sinus sagittal supérieur                            BRN.VAS.016          Sinus sagittal inférieur
+
+BRN.VAS.017      Sinus droit                                         BRN.VAS.018          Sinus transverse
+
+BRN.VAS.019      Sinus sigmoïde                                      BRN.VAS.020          Sinus caverneux
+
+BRN.VAS.021      Plexus choroïde vasculaire                          BRN.VAS.022          Capillaire cérébral
+
+BRN.VAS.023      Péricyte                                            BRN.VAS.024          Cellule endothéliale cérébrale
+
+
+Cellules (35)
+
+Code                 Nom                                           Code                     Nom
+
+BRN.CEL.001         Neurone                                        BRN.CEL.002              Neurone pyramidal
+
+BRN.CEL.003         Neurone épineux moyen                          BRN.CEL.004              Cellule de Purkinje
+
+BRN.CEL.005         Cellule granulaire                             BRN.CEL.006              Cellule en panier
+
+BRN.CEL.007         Cellule en chandelier                          BRN.CEL.008              Interneurone parvalbumine
+
+BRN.CEL.009         Interneurone somatostatine                     BRN.CEL.010              Interneurone VIP
+
+BRN.CEL.011         Neurone cholinergique                          BRN.CEL.012              Neurone dopaminergique
+
+BRN.CEL.013         Neurone sérotoninergique                       BRN.CEL.014              Neurone noradrénergique
+
+
+
+
+                                      Univers Nickel et cerveau - document complet - page 28 / 49
+BRN.CEL.015       Neurone glutamatergique                    BRN.CEL.016              Neurone GABAergique
+
+BRN.CEL.017       Neurone glycinergique                      BRN.CEL.018              Astrocyte
+
+BRN.CEL.019       Astrocyte protoplasmique                   BRN.CEL.020              Astrocyte fibreux
+
+BRN.CEL.021       Oligodendrocyte                            BRN.CEL.022              Précurseur d’oligodendrocyte
+
+BRN.CEL.023       Microglie                                  BRN.CEL.024              Cellule épendymaire
+
+BRN.CEL.025       Tanycyte                                   BRN.CEL.026              Cellule de Schwann
+
+BRN.CEL.027       Péricyte                                   BRN.CEL.028              Cellule endothéliale
+
+BRN.CEL.029       Progéniteur neural                         BRN.CEL.030              Cellule souche neurale
+
+BRN.CEL.031       Neurone von Economo                        BRN.CEL.032              Neurone en fuseau
+
+BRN.CEL.033       Cellule de Betz                            BRN.CEL.034              Cellule de Martinotti
+
+BRN.CEL.035       Cellule neurogliaforme
+
+
+Parties du neurone (25)
+
+Code                Nom                                         Code                          Nom
+
+BRN.NEU.001        Soma neuronal                                BRN.NEU.002                   Noyau neuronal
+
+BRN.NEU.003        Nucléole                                     BRN.NEU.004                   Dendrite
+
+BRN.NEU.005        Arbre dendritique                            BRN.NEU.006                   Épine dendritique
+
+BRN.NEU.007        Axone                                        BRN.NEU.008                   Cône axonique
+
+BRN.NEU.009        Segment initial de l’axone                   BRN.NEU.010                   Nœud de Ranvier
+
+BRN.NEU.011        Internœud                                    BRN.NEU.012                   Gaine de myéline
+
+BRN.NEU.013        Bouton synaptique                            BRN.NEU.014                   Terminal présynaptique
+
+BRN.NEU.015        Fente synaptique                             BRN.NEU.016                   Densité postsynaptique
+
+BRN.NEU.017        Vésicule synaptique                          BRN.NEU.018                   Mitochondrie neuronale
+
+BRN.NEU.019        Réticulum endoplasmique                      BRN.NEU.020                   Appareil de Golgi
+
+BRN.NEU.021        Cytosquelette                                BRN.NEU.022                   Microtubule
+
+BRN.NEU.023        Neurofilament                                BRN.NEU.024                   Actine
+
+BRN.NEU.025        Membrane plasmique
+
+
+Molécules et ions (43)
+
+Code            Nom                                          Code                 Nom
+
+BRN.MOL.001    Sodium Na+                                   BRN.MOL.002           Potassium K+
+
+BRN.MOL.003    Calcium Ca2+                                 BRN.MOL.004           Chlorure Cl−
+
+BRN.MOL.005    Magnésium Mg2+                               BRN.MOL.006           Glutamate
+
+
+
+
+                                Univers Nickel et cerveau - document complet - page 29 / 49
+BRN.MOL.007    GABA                                             BRN.MOL.008           Glycine
+
+BRN.MOL.009    Acétylcholine                                    BRN.MOL.010           Dopamine
+
+BRN.MOL.011    Noradrénaline                                    BRN.MOL.012           Adrénaline
+
+BRN.MOL.013    Sérotonine                                       BRN.MOL.014           Histamine
+
+BRN.MOL.015    Adénosine                                        BRN.MOL.016           ATP
+
+BRN.MOL.017    Endocannabinoïde                                 BRN.MOL.018           Oxyde nitrique
+
+BRN.MOL.019    Peptide opioïde                                  BRN.MOL.020           Ocytocine
+
+BRN.MOL.021    Vasopressine                                     BRN.MOL.022           Cortisol
+
+BRN.MOL.023    Mélatonine                                       BRN.MOL.024           Protéine Tau
+
+BRN.MOL.025    Amyloïde bêta                                    BRN.MOL.026           Alpha-synucléine
+
+BRN.MOL.027    TDP-43                                           BRN.MOL.028           Myéline basic protein
+
+BRN.MOL.029    Protéine protéolipidique                         BRN.MOL.030           Synaptophysine
+
+BRN.MOL.031    PSD-95                                           BRN.MOL.032           Récepteur AMPA
+
+BRN.MOL.033    Récepteur NMDA                                   BRN.MOL.034           Récepteur kaïnate
+
+BRN.MOL.035    Récepteur GABA-A                                 BRN.MOL.036           Récepteur GABA-B
+
+BRN.MOL.037    Récepteur dopaminergique D1                      BRN.MOL.038           Récepteur dopaminergique D2
+
+BRN.MOL.039    Canal sodique voltage-dépendant                  BRN.MOL.040           Canal potassique voltage-dépendant
+
+BRN.MOL.041    Canal calcique voltage-dépendant                 BRN.MOL.042           Pompe Na+/K+-ATPase
+
+BRN.MOL.043    Transporteur du glutamate
+
+
+Signaux (22)
+
+Code           Nom                                                 Code                  Nom
+
+BRN.SIG.001    Potentiel de repos                                  BRN.SIG.002          Potentiel gradué
+
+BRN.SIG.003    Potentiel d’action                                  BRN.SIG.004          Potentiel postsynaptique excitateur
+
+BRN.SIG.005    Potentiel postsynaptique inhibiteur                 BRN.SIG.006          Libération de neurotransmetteur
+
+BRN.SIG.007    Recapture synaptique                                BRN.SIG.008          Conduction saltatoire
+
+BRN.SIG.009    Oscillation delta                                   BRN.SIG.010          Oscillation thêta
+
+BRN.SIG.011    Oscillation alpha                                   BRN.SIG.012          Oscillation bêta
+
+BRN.SIG.013    Oscillation gamma                                   BRN.SIG.014          Onde lente du sommeil
+
+BRN.SIG.015    Fuseau de sommeil                                   BRN.SIG.016          Complexe K
+
+BRN.SIG.017    Potentiel évoqué                                    BRN.SIG.018          Synchronisation neuronale
+
+BRN.SIG.019    Désynchronisation neuronale                         BRN.SIG.020          Plasticité synaptique à long terme
+
+BRN.SIG.021    Dépression synaptique à long terme                  BRN.SIG.022          Plasticité homéostatique
+
+
+
+
+                                    Univers Nickel et cerveau - document complet - page 30 / 49
+Réseaux (16)
+
+Code             Nom                                             Code                Nom
+
+BRN.NET.001      Réseau du mode par défaut                      BRN.NET.002          Réseau frontopariétal de contrôle
+
+BRN.NET.003      Réseau de saillance                            BRN.NET.004          Réseau dorsal de l’attention
+
+BRN.NET.005      Réseau ventral de l’attention                  BRN.NET.006          Réseau somatomoteur
+
+BRN.NET.007      Réseau visuel                                  BRN.NET.008          Réseau auditif
+
+BRN.NET.009      Réseau du langage                              BRN.NET.010          Réseau de théorie de l’esprit
+
+BRN.NET.011      Réseau à demandes multiples                    BRN.NET.012          Réseau limbique cortical
+
+BRN.NET.013      Réseau de mémoire hippocampique                BRN.NET.014          Boucle cortico-striato-thalamo-corticale
+
+BRN.NET.015      Boucle cérébello-thalamo-corticale             BRN.NET.016          Système réticulaire activateur ascendant
+
+
+Développement et évolution (24)
+
+Code               Nom                                               Code                   Nom
+
+BRN.DEV.001        Plaque neurale                                    BRN.DEV.002            Tube neural
+
+BRN.DEV.003        Crête neurale                                     BRN.DEV.004            Vésicules cérébrales primaires
+
+BRN.DEV.005        Vésicules cérébrales secondaires                  BRN.DEV.006            Neurogenèse
+
+BRN.DEV.007        Gliogenèse                                        BRN.DEV.008            Migration neuronale
+
+BRN.DEV.009        Synaptogenèse                                     BRN.DEV.010            Élagage synaptique
+
+BRN.DEV.011        Myélinisation                                     BRN.DEV.012            Pallium
+
+BRN.DEV.013        Pallium médial                                    BRN.DEV.014            Pallium dorsal
+
+BRN.DEV.015        Pallium latéral                                   BRN.DEV.016            Pallium ventral
+
+BRN.DEV.017        Néocortex                                         BRN.DEV.018            Allocortex
+
+BRN.DEV.019        Paléocortex                                       BRN.DEV.020            Archicortex
+
+BRN.DEV.021        Cortex à six couches                              BRN.DEV.022            Cortex à trois couches
+
+BRN.DEV.023        Endocrâne                                         BRN.DEV.024            Moulage endocrânien
+
+
+
+48 types de cerveaux observés et études déclarées
+46 types du fichier de travail, plus Homo floresiensis (426 cm3, Kubo et coll. 2013) et Homo naledi (465-610
+cm3, Garvin et coll. 2017) ajoutés dans l'espace. Six axes : évolution, développement, variantes,
+malformations, configurations acquises, spécialisations.
+
+Code      Type           Axe          Ce qui est observé                       Preuve déclarée            Question pattern
+
+BRN.TYP   Cerveau de     Évolutio     tube neural et régions                   homologies comparées       Quelle organisation revient
+E.EVO.0   vertébré       n            antérieure/moyenne/postérieure           et développement           avant les lobes?
+01        ancien
+
+
+
+
+                                     Univers Nickel et cerveau - document complet - page 31 / 49
+BRN.TYP   Cerveau de     Évolutio    pallium et structures sensorielles       anatomie comparée        Quel pattern sensoriel
+E.EVO.0   poisson        n           spécialisées                                                      domine selon le milieu?
+02
+
+BRN.TYP   Cerveau        Évolutio    organisation palliale simple et          anatomie comparée        Qu’est-ce qui se conserve
+E.EVO.0   d’amphibien    n           circuits sensorimoteurs                                           hors de l’eau?
+03
+
+BRN.TYP   Cerveau de     Évolutio    crête ventriculaire dorsale et pallium anatomie comparée          Quelle ressemblance avec
+E.EVO.0   reptile        n           différencié                                                       les circuits mammaliens est
+04                                                                                                     homologie ou
+                                                                                                       convergence?
+
+BRN.TYP   Cerveau        Évolutio    pallium dense sans cortex en six         anatomie et cognition    Une autre architecture
+E.EVO.0   d’oiseau       n           couches typique                          comparée                 peut-elle produire des
+05                                                                                                     fonctions semblables?
+
+BRN.TYP   Cerveau de     Évolutio    néocortex en six couches et              anatomie comparée        Qu’est-ce que la lamination
+E.EVO.0   mammifère      n           réseaux cortico-sous-corticaux                                    ajoute comme récurrence?
+06
+
+BRN.TYP   Cerveau de     Évolutio    expansion visuelle associative et        imagerie et anatomie     Quelles proportions
+E.EVO.0   primate        n           sociale                                  comparée                 changent plutôt que quelles
+07                                                                                                     pièces apparaissent?
+
+BRN.TYP   Australopith   Évolutio    endocrâne relativement réduit et         crânes et moulages       Que peut-on mesurer sans
+E.EVO.0   èque           n           forme fossile                            endocrâniens             inventer les connexions?
+08
+
+BRN.TYP   Homo habilis Évolutio      diversité des capacités crâniennes       fossiles et datations    Une lignée ou plusieurs
+E.EVO.0   / groupes    n                                                                               configurations en parallèle?
+09        voisins
+
+BRN.TYP   Homo           Évolutio    distribution ancienne et volume en       endocastes et fossiles   Quelle récurrence entre
+E.EVO.0   erectus        n           expansion                                                         volume forme et
+10                                                                                                     dispersion?
+
+BRN.TYP   Homo         Évolutio      grand volume crânien au                  fossiles                 Quelles variations entre
+E.EVO.0   heidelbergen n             Pléistocène moyen                                                 populations?
+11        sis
+
+BRN.TYP   Néandertalie   Évolutio    endocrâne souvent volumineux et          fossiles et ADN ancien   Volume semblable
+E.EVO.0   n              n           morphologie distincte                                             architecture identique ou
+12                                                                                                     autre équilibre?
+
+BRN.TYP   Dénisovien     Évolutio    connu surtout par ADN et fragments fossiles fragmentaires         Que reste-t-il inconnu faute
+E.EVO.0                  n                                              et génétique                   de crâne complet?
+13
+
+BRN.TYP   Homo           Évolutio    forme crânienne en transition vers       fossiles datés           Quand la forme change-t-
+E.EVO.0   sapiens        n           la forme actuelle                                                 elle par rapport au volume?
+14        ancien
+
+BRN.TYP   Homo           Évolutio    volume adulte moyen autour de            imagerie et anatomie     Quelle variation est
+E.EVO.0   sapiens        n           1300 cm3 avec variation                                           normale avant de parler de
+15        actuel                                                                                       type?
+
+
+
+
+                                    Univers Nickel et cerveau - document complet - page 32 / 49
+BRN.TYP   Homo           Évolutio    petit volume endocrânien tardif          fossiles de Liang Bua,     Petit volume et
+E.EVO.0   floresiensis   n           (LB1 mesuré à 426 cm³ par micro-         endocrâne et micro-CT      organisation : quelles
+16                                   CT) avec forme endocrânienne             (Kubo et coll. 2013)       proportions restent,
+                                     discutée pièce par pièce                                            lesquelles changent?
+
+BRN.TYP   Homo naledi    Évolutio    volume endocrânien de 465 à 610          fossiles de Rising Star,   Une petite configuration
+E.EVO.0                  n           cm³ selon le spécimen, à une             endocrânes et              peut-elle coexister
+17                                   période où d’autres Homo sont            datations (Garvin et       longtemps à côté de
+                                     beaucoup plus volumineux                 coll. 2017)                grandes?
+
+BRN.TYP   Cerveau        Dévelop     plaque et tube neural puis vésicules     embryologie                Quel ordre d’apparition se
+E.DEV.0   embryonnair    pement                                                                          répète?
+01        e
+
+BRN.TYP   Cerveau        Dévelop     neurogenèse migration lamination         imagerie fœtale et         Quels seuils de temps
+E.DEV.0   fœtal          pement      et gyration                              histologie                 changent la configuration?
+02
+
+BRN.TYP   Cerveau        Dévelop     grandes structures présentes             IRM néonatale              Qu’est-ce qui est déjà
+E.DEV.0   nouveau-né     pement      connexions immatures                                                branché et qu’est-ce qui
+03                                                                                                       attend?
+
+BRN.TYP   Cerveau        Dévelop     synaptogenèse élagage et                 IRM longitudinale          Quelle redondance est
+E.DEV.0   enfant         pement      myélinisation                                                       retirée et laquelle reste?
+04
+
+BRN.TYP   Cerveau        Dévelop     maturation préfrontale et réseaux        IRM longitudinale          Quels délais entre
+E.DEV.0   adolescent     pement      de contrôle                                                         systèmes créent quels
+05                                                                                                       équilibres?
+
+BRN.TYP   Cerveau        Dévelop     plasticité d’apprentissage et            IRM et cognition           Qu’est-ce qui bouge
+E.DEV.0   adulte         pement      stabilisation                                                       encore sans changer de
+06                                                                                                       pièces?
+
+BRN.TYP   Cerveau        Dévelop     changements de volume matière            IRM longitudinale          Quelles pertes sont
+E.DEV.0   vieillissant   pement      blanche et réseaux                                                  compensées par quelles
+07                                                                                                       récurrences?
+
+BRN.TYP   Cavum septi    Variante    cavité médiane présente chez             imagerie                   Présence égale fonction ou
+E.VAR.0   pellucidi      s           certaines personnes                                                 simple variante?
+01                       anatomi
+                         ques
+
+BRN.TYP   Massa          Variante    connexion thalamique variable            imagerie et anatomie       Un pont de plus change-t-il
+E.VAR.0   intermedia     s                                                                               le trafic?
+02        présente ou    anatomi
+          absente        ques
+
+BRN.TYP   Asymétrie      Variante    différence gauche-droite                 imagerie et post-          Quelle asymétrie revient
+E.VAR.0   des planums    s                                                    mortem                     avec le langage?
+03        temporaux      anatomi
+                         ques
+
+BRN.TYP   Variations     Variante    plis corticaux individuels               IRM morphométrique         Empreinte unique ou
+E.VAR.0   des sillons    s                                                                               familles de configurations?
+04        et gyri        anatomi
+                         ques
+
+
+
+
+                                    Univers Nickel et cerveau - document complet - page 33 / 49
+BRN.TYP   Variations     Variante    polygone de Willis complet ou            angiographie             Quelle redondance protège
+E.VAR.0   vasculaires    s           incomplet                                                         quand un trajet manque?
+05                       anatomi
+                         ques
+
+BRN.TYP   Agénésie du    Malform     absence partielle ou totale du pont      imagerie                 Quels trajets de
+E.MAL.0   corps          ations      interhémisphérique                                                remplacement émergent?
+01        calleux
+
+BRN.TYP   Lissencépha    Malform     cortex anormalement lisse et épais       imagerie et génétique    Que fait la migration quand
+E.MAL.0   lie            ations                                                                        elle s’arrête tôt?
+02
+
+BRN.TYP   Polymicrogy    Malform     nombreux petits plis corticaux           imagerie                 Plus de plis égale plus de
+E.MAL.0   rie            ations                                                                        surface utile ou
+03                                                                                                     organisation brisée?
+
+BRN.TYP   Hétérotopie    Malform     neurones arrêtés hors de leur            imagerie et histologie   Une pièce au mauvais
+E.MAL.0   neuronale      ations      couche                                                            étage garde-t-elle ses
+04                                                                                                     connexions?
+
+BRN.TYP   Schizencéph    Malform     fente corticale                          imagerie                 Comment le reste du
+E.MAL.0   alie           ations                                                                        réseau contourne-t-il une
+05                                                                                                     coupure?
+
+BRN.TYP   Holoprosenc    Malform     séparation incomplète des                imagerie prénatale et    Que devient la
+E.MAL.0   éphalie        ations      hémisphères                              postnatale               latéralisation sans
+06                                                                                                     séparation complète?
+
+BRN.TYP   Microcéphali   Malform     volume cérébral très réduit              imagerie et génétique    Quelles proportions sont
+E.MAL.0   e              ations                                                                        conservées à petite
+07                                                                                                     échelle?
+
+BRN.TYP   Macrocéphal    Malform     volume cérébral très augmenté            imagerie                 Plus de matière égale
+E.MAL.0   ie /           ations                                                                        quelles organisations
+08        mégalencép                                                                                   possibles?
+          halie
+
+BRN.TYP   Malformation Malform       descente de structures                   imagerie                 Un problème d’espace
+E.MAL.0   de Chiari    ations        cérébelleuses                                                     devient-il un problème de
+09                                                                                                     signal?
+
+BRN.TYP   Dandy-         Malform     anomalie du cervelet et du               imagerie                 Liquide structure et
+E.MAL.0   Walker         ations      quatrième ventricule                                              équilibre : quelle boucle se
+10                                                                                                     dérègle?
+
+BRN.TYP   Cerveau        Configur perte locale et réorganisation              imagerie et              Quelles fonctions migrent
+E.ACQ.0   après lésion   ations                                               neuropsychologie         et lesquelles ne migrent
+01        focale         acquises                                                                      pas?
+
+BRN.TYP   Split-brain    Configur section du corps calleux                    études de                Que sait chaque
+E.ACQ.0                  ations                                               commissurotomie          hémisphère quand le pont
+02                       acquises                                                                      est coupé?
+
+BRN.TYP   Hémisphérec Configur retrait ou déconnexion d’un                    suivi clinique et        Jusqu’où un seul côté peut-
+E.ACQ.0   tomie       ations   hémisphère                                     imagerie                 il reprendre les rôles?
+03                    acquises
+
+
+
+
+                                    Univers Nickel et cerveau - document complet - page 34 / 49
+BRN.TYP     Hydrocéphal    Configur accumulation de liquide                   imagerie                 Le liquide comme pression
+E.ACQ.0     ie             ations   cérébrospinal                                                      espace et signal : quel
+04                         acquises                                                                    seuil?
+
+BRN.TYP     Atrophie       Configur perte de volume régionale ou              IRM longitudinale        Quelles récurrences
+E.ACQ.0     cérébrale      ations   diffuse                                                            disparaissent en premier?
+05                         acquises
+
+BRN.TYP     Cerveau        Spécialis différences auditives motrices et de     IRM de groupes           La pratique sculpte-t-elle
+E.EXP.0     d’expert       ations    connectivité                             experts                  les mêmes endroits chez
+01          musical                                                                                    tous?
+
+BRN.TYP     Cerveau de     Spécialis hippocampe postérieur associé à la       IRM et mémoire           Une carte mentale répétée
+E.EXP.0     chauffeur de   ations    navigation                               spatiale                 laisse-t-elle une trace
+02          taxi                                                                                       mesurable?
+            londonien
+
+BRN.TYP     Cerveau        Spécialis recrutement de régions visuelles         imagerie fonctionnelle   Une région garde-t-elle son
+E.EXP.0     aveugle        ations    par le toucher                                                    étiquette quand l’entrée
+03          lisant le                                                                                  change?
+            braille
+
+BRN.TYP     Cerveau        Spécialis contrôle et sélection de langues         imagerie et              Deux systèmes ou un
+E.EXP.0     bilingue       ations                                             comportement             système avec aiguillage?
+04
+
+
+
+Ce que chaque preuve montre, et ne montre pas
+     Fossile / endocrâne : volume et forme de la cavité, empreintes de sillons parfois. Ni connexions, ni
+     cellules, ni liquide.
+     ADN ancien : parentés et lignées, même sans crâne complet. Pas directement la forme du cerveau.
+     Imagerie : volumes, plis, vaisseaux, lésions. La fonction se déduit, elle ne se photographie pas.
+     Histologie : couches, cellules, neurones hors de leur couche. Un instant figé, échantillon limité.
+     Suivi clinique : ce qui reste, migre ou se perd après lésion, section ou retrait.
+     Anatomie comparée : homologies et convergences. Même pièce héritée, ou solution réinventée?
+
+Questions transversales entre types
+     Volume n'est pas organisation : floresiensis et naledi coexistent avec des cerveaux trois fois plus
+     volumineux.
+     Corps calleux absent dès la naissance vs coupé à l'adulte : mêmes trajets de remplacement?
+     Liquide comme variable : hydrocéphalie, Dandy-Walker, Chiari — à quel seuil le milieu devient contrainte?
+     Polygone de Willis incomplet sans symptôme : quelle réserve reste quand un second trajet manque?
+     Musicien, taxi, braille, bilingue : la pratique sculpte, ou la configuration choisit la pratique?
+     Pallium d'oiseau dense sans six couches vs néocortex mammalien : quelles fonctions reviennent sans la
+     même lamination?
+
+
+18 scans et visions
+Chaque technique est un œil différent : forme, eau, sang, sucre, électricité ou cellules. Images schématiques
+ou simulations, pas des examens d'une personne identifiée.
+
+
+
+
+                                    Univers Nickel et cerveau - document complet - page 35 / 49
+                                                                                                                Question en
+Vision          Famille     Ce qu'on voit                    Ce qu'on ne voit pas        Plan
+                                                                                                                regardant
+
+IRM T1          Structure   Anatomie fine : matière          L’activité et les lésions   Axiale, coronale,  Où est la frontière
+                            grise et blanche bien            récentes se voient mal;     sagittale — volume gris/blanc ici, et est-elle
+                            séparées, contours des           le liquide est sombre.      3D recoupable dans nette partout?
+                            lobes et des noyaux.                                         tous les plans.
+
+IRM T2          Structure   L’eau et le liquide brillent :   Le détail anatomique fin Axiale surtout, aussi Ce qui brille : liquide
+                            ventricules, LCR, œdème,         est moins net qu’en T1. coronale et            normal, ou eau en trop
+                            beaucoup de lésions.                                      sagittale.            dans le tissu?
+
+IRM FLAIR       Structure   Comme T2, mais le                Petites lésions de la       Axiale et coronale.    La tache claire touche-
+                            liquide libre est éteint : les   fosse postérieure                                  t-elle le ventricule, ou
+                            lésions près des                 parfois moins visibles.                            en est-elle séparée?
+                            ventricules ressortent.
+
+Diffusion       Structure   Le mouvement de l’eau :          Ne montre pas               Axiale, en urgence     Brillant en DWI et
+DWI / ADC                   un infarctus récent brille       directement les fibres;     surtout.               sombre en ADC :
+                            en DWI et s’éteint en            sensible aux artefacts                             restriction vraie, ou
+                            ADC.                             près de l’air et des os.                           reflet d’un T2?
+
+DTI /           Connexion   Direction de l’eau le long       Des trajets reconstruits,   Volume 3D, vues de Ce faisceau existe-t-il,
+tractographie   s           des faisceaux : trajets de       pas photographiés :         face, de côté, de  ou l’algorithme l’a-t-il
+                            matière blanche en 3D            faux liens et liens         dessus.            dessiné?
+                            colorée.                         manquants possibles.
+
+IRM             Fonction    Variations du signal lié à       Pas les neurones eux-       Coupes axiales         La zone qui s’allume
+fonctionnelle               l’oxygène du sang (BOLD)         mêmes, et lent :            superposées à          travaille-t-elle, ou reçoit-
+(IRMf)                      pendant une tâche ou au          secondes, pas               l’anatomie T1.         elle juste plus de sang?
+                            repos : réseaux.                 millisecondes.
+
+Spectroscopi    Fonction    Chimie d’un petit volume :       Un voxel à la fois,     Spectre placé sur          Quel pic monte, lequel
+e IRM (SRM)                 N-acétylaspartate,               grossier en espace; pas une coupe de               baisse — et par rapport
+                            choline, créatine, lactate       une image du cerveau    repérage.                  à quoi?
+                            en pics.                         entier.
+
+Scanner CT      Structure   Rayons X en tranches : os Matière grise/blanche              Axiale surtout,        Blanc ici : os, sang frais
+                            excellent, sang frais,       peu contrastée;                 reconstructions        ou calcium?
+                            calcifications, ventricules. rayonnement ionisant.           coronales/sagittales
+                                                                                         .
+
+Radiographie Structure      Projection 2D des os du          Le cerveau lui-même         Face et profil, en     Qu’est-ce que la
+du crâne                    crâne, sinus, fractures          est invisible : tout se     projection.            superposition cache
+                            parfois.                         superpose.                                         derrière l’os?
+
+Angiographie Vaisseaux      Trajet des artères et            Le tissu autour des         Projections 3D, face Le polygone est-il
+(IRM, CT ou & liquide       veines : polygone de             vaisseaux se voit peu       et profil.           complet — quelle
+cathéter)                   Willis, anévrismes,              ou pas.                                          redondance reste-t-il?
+                            sténoses.
+
+TEP (PET)       Fonction    Traceur radioactif :             Résolution spatiale         Axiale, coronale,      Zone froide : tissu qui
+                            consommation de glucose          grossière;                  sagittale, fusionnée   consomme moins, ou
+                            (FDG) ou cibles                  rayonnement; coûteux        au CT ou à l’IRM.      tissu absent?
+                            moléculaires précises.           et lent.
+
+SPECT           Fonction    Traceur gamma :                  Plus grossier que la        Coupes axiales et      Le défaut de perfusion
+                            perfusion sanguine               TEP; quantification         reconstructions 3D.    suit-il un territoire
+                            régionale, certains              limitée.                                           artériel?
+                            récepteurs.
+
+
+
+
+                                     Univers Nickel et cerveau - document complet - page 36 / 49
+EEG            Électricité   Électricité du cortex en     Localisation floue : le    Électrodes sur le       Ce rythme vient de
+               &             millisecondes : rythmes,     crâne brouille et étale le cuir chevelu; tracés    quelle région — et que
+               magnétism     épilepsie, sommeil,          signal.                    dans le temps.          brouille le crâne?
+               e             potentiels évoqués.
+
+MEG            Électricité   Champs magnétiques des       Appareil rare et            Capteurs autour de     La source calculée
+               &             courants corticaux : temps   coûteux; sources            la tête; cartes sur    tient-elle si on change
+               magnétism     de l’EEG, meilleure          profondes mal vues.         l’IRM.                 le modèle de tête?
+               e             localisation.
+
+Échographie    Vaisseaux     Ultrasons : vitesse du       Le crâne adulte bloque      Fenêtres               Vitesse élevée :
+/ Doppler      & liquide     sang dans les artères;       presque tout sauf           temporales,            vaisseau rétréci, ou
+transcrânien                 chez le nourrisson, les      quelques fenêtres           orbitaires, sous-      débit augmenté?
+                             ventricules par la           osseuses.                   occipitales.
+                             fontanelle.
+
+Imagerie       Fonction      Lumière proche infrarouge Profondeur limitée au          Optodes sur le cuir    Le signal vient-il du
+optique                      : oxygénation du cortex   cortex de surface;             chevelu, cartes de     cortex, ou de la peau et
+(fNIRS)                      superficiel, portable,    résolution grossière.          surface.               du sang de surface?
+                             même en mouvement.
+
+Microscopie / Cellules &     Coupes fines colorées :      Un instant figé, post-      Coupes de              Cette cellule est-elle à
+histologie    fossiles       couches, cellules,           mortem ou biopsie;          quelques               sa couche — et ses
+                             neurones hors de leur        échantillon minuscule.      micromètres, tous      connexions suivent-
+                             couche, plaques.                                         plans selon le bloc.   elles?
+
+Endocrâne /    Cellules &    Forme et volume de la        Ni connexions, ni           Moulage 3D ou          Que peut-on mesurer
+moulage        fossiles      cavité crânienne fossile,    cellules, ni liquide :      micro-CT, toutes       ici sans inventer
+fossile                      empreintes de sillons        seulement l’empreinte.      vues.                  l’intérieur?
+                             parfois.
+
+
+Questions de comparaison, d'un œil à l'autre
+   Même cerveau, T1 puis T2 puis FLAIR : qu'est-ce qui devient clair, sombre, confondu?
+   Tractographie : où le dessin peut-il inventer un lien, ou en manquer un?
+   EEG voit le temps en millisecondes, flou dans l'espace; IRMf voit l'espace en millimètres, lent dans le
+   temps. Quelle question exige les deux?
+   Endocrâne fossile et IRM actuelle : quelles mesures sont comparables, lesquelles ne le seront jamais?
+   Forme distinguable — lisse, fendue, dilatée, absente : à quel seuil variante devient malformation, et qui fixe
+   le seuil?
+
+
+Formes et atteintes distinguables, coupes, tourner dans sa tête
+Formes de référence à comparer : cerveau actuel, hydrocéphalie (ventricules dilatés), atrophie (sillons élargis),
+lissencéphalie (cortex lisse et épais), split-brain (corps calleux sectionné), agénésie du corps calleux (pont
+absent). Signes associés variables d'une personne à l'autre, jamais un diagnostic à partir d'une image.
+
+Coupes : sagittale (gauche/droite), coronale (avant/arrière), axiale (dessus/dessous, tranches d'IRM). Vues
+franches : avant, arrière, gauche, droite, dessus, dessous, diagonale. Mode guidé : avant, diagonale, côté,
+arrière, dessus, dessous, coupe, retour — suivre une couleur et une forme quand elle passe derrière, yeux
+ouverts.
+
+
+
+
+                                     Univers Nickel et cerveau - document complet - page 37 / 49
+Animations : planches de contact
+Un PDF ne bouge pas. Voici des images fixes extraites de tes 6 GIF; les GIF eux-mêmes restent
+téléchargeables séparément dans ton téléphone, à regarder n'importe quand, pas en HTML.
+
+
+
+
+01-cerveau-360.gif — Cerveau actuel 360 degrés, rotation complète avec diagonale (modèle stylisé, images fixes extraites du GIF)
+
+
+
+
+02-lobes-rotation.gif — Lobes en rotation : avant, côté, arrière, autre côté, diagonale (schéma animé, images fixes)
+
+
+
+
+03-formes-atteintes.gif — Formes et atteintes distinguables : référence, hydrocéphalie, atrophie, lissencéphalie, split-brain, agénésie du
+corps calleux (schémas)
+
+
+
+
+04-types-de-scans.gif — Types de scans : IRM T1, T2, FLAIR, diffusion, tractographie, IRM fonctionnelle, CT, TEP, EEG, MEG
+(simulations)
+
+
+
+
+                                        Univers Nickel et cerveau - document complet - page 38 / 49
+05-types-evolution.gif — Types observés, évolution : australopithèque, floresiensis, naledi, erectus, Néandertalien, sapiens actuel
+(schémas)
+
+
+
+
+06-coupes-irm.gif — Coupes qui traversent : axiale, coronale, sagittale (simulations)
+
+
+
+Galerie : les 28 planches uniques de ton grand PDF
+Planches, schémas et images extraites du PDF de 302 pages, doublon visuel retiré. Légendes prudentes : ce
+qu'on voit, pas ce qu'on devine. Ce sont les images de ton document, pas des examens d'une personne
+identifiée.
+
+
+
+
+Planche img-000.jpg — image du grand PDF (planche /
+schéma).
+                                                                Planche img-001.jpg — image du grand PDF (planche /
+                                                                schéma).
+
+
+
+
+                                        Univers Nickel et cerveau - document complet - page 39 / 49
+Planche img-002.jpg — image du grand PDF (planche /
+schéma).
+
+
+                                                               Planche img-003.jpg — image du grand PDF (planche /
+                                                               schéma).
+
+
+
+
+                                                               Planche img-005.jpg — image du grand PDF (planche /
+                                                               schéma).
+Planche img-004.jpg — image du grand PDF (planche /
+schéma).
+
+
+
+
+                                  Univers Nickel et cerveau - document complet - page 40 / 49
+                                                               Planche img-007.jpg — image du grand PDF (planche /
+Planche img-006.jpg — image du grand PDF (planche /
+                                                               schéma).
+schéma).
+
+
+
+
+                                                               Planche img-009.jpg — image du grand PDF (planche /
+                                                               schéma).
+
+
+
+Planche img-008.jpg — image du grand PDF (planche /
+schéma).
+
+
+
+
+                                  Univers Nickel et cerveau - document complet - page 41 / 49
+                                                               Planche img-011.jpg — image du grand PDF (planche /
+                                                               schéma).
+
+
+
+
+Planche img-010.jpg — image du grand PDF (planche /
+schéma).
+
+
+
+
+Planche img-012.jpg — image du grand PDF (planche /
+                                                               Planche img-013.jpg — image du grand PDF (planche /
+schéma).
+                                                               schéma).
+
+
+
+
+                                  Univers Nickel et cerveau - document complet - page 42 / 49
+Planche img-014.jpg — image du grand PDF (planche /
+schéma).
+                                                               Planche img-015.jpg — image du grand PDF (planche /
+                                                               schéma).
+
+
+
+
+Planche img-016.jpg — image du grand PDF (planche /
+schéma).
+
+
+
+                                                               Planche img-017.jpg — image du grand PDF (planche /
+                                                               schéma).
+
+
+
+
+                                  Univers Nickel et cerveau - document complet - page 43 / 49
+Planche img-018.jpg — image du grand PDF (planche /
+schéma).
+
+                                                               Planche img-019.jpg — image du grand PDF (planche /
+                                                               schéma).
+
+
+
+
+Planche img-020.jpg — image du grand PDF (planche /
+schéma).
+
+                                                               Planche img-021.jpg — image du grand PDF (planche /
+                                                               schéma).
+
+
+
+
+                                  Univers Nickel et cerveau - document complet - page 44 / 49
+Planche img-022.jpg — image du grand PDF (planche /            Planche img-023.jpg — image du grand PDF (planche /
+schéma).                                                       schéma).
+
+
+
+
+                                                               Planche img-025.jpg — image du grand PDF (planche /
+                                                               schéma).
+
+
+
+
+Planche img-024.jpg — image du grand PDF (planche /
+schéma).
+
+
+
+
+                                  Univers Nickel et cerveau - document complet - page 45 / 49
+Planche img-026.jpg — image du grand PDF (planche /
+schéma).                                                            Planche img-027.jpg — image du grand PDF (planche /
+                                                                    schéma).
+
+
+
+Le lien limbique - néocortex - évolution, en questions
+Modèle des trois cerveaux (MacLean, années 1960) comme échafaudage : reptilien (tronc, cervelet, ganglions
+de la base; survie), limbique (amygdale, hippocampe, hypothalamus; émotions et mémoire), néocortex (quatre
+lobes, surtout préfrontal; logique et conscience). Point de structure : les trois zones ne fonctionnent pas
+isolées; émotions et logique s'influencent constamment.
+
+   Pallium : hippocampe, amygdale palliale, cortex piriforme et néocortex sont des cousins de
+   développement, pas des étages empilés.
+   Allocortex 3 couches, mésocortex de transition, néocortex 6 couches : un gradient de lamination
+   observable coupe par coupe.
+   Le gradient 3 vers 6 couches suit-il un gradient de connectivité mesurable?
+   Les connexions limbique-néocortex sont-elles symétriques, ou un sens domine selon l'état (sommeil, éveil,
+   tâche)?
+   Quelle part du limbique est un réseau cohérent, quelle part un regroupement historique?
+   Expansion du pallium dorsal et conservation du pallium médial : quels ratios, chez quelles espèces,
+   mesurés comment?
+   Le mésocortex joue-t-il un rôle d'interface quantifiable (délais, gains, oscillations)?
+
+
+Développer, émerger, évoluer : cinq horloges
+ Horloge       Ce qui bouge                                           Temps                         Mesures
+
+Développe      Tube neural, vésicules, neurogenèse, migration,        Semaines à environ 25 ans     Volumes, épaisseur corticale,
+ment           lamination, synaptogenèse, élagage, myélinisation      (préfrontal)                  diffusion, EEG
+
+Plasticité     Poids synaptiques, épines, cartes corticales           Millisecondes à mois          Imagerie répétée, potentiels
+                                                                                                    évoqués, apprentissage
+
+Apprentissa    Réseaux d'expertise recâblés fonctionnellement         Semaines à années             Performance et connectivité
+ge                                                                                                  avant/après
+
+Vieillisseme   Volumes gris/blanc, liquide, conduction, clairance     Décennies                     IRM longitudinale, cognition,
+nt                                                                                                  sommeil
+
+
+
+
+                                      Univers Nickel et cerveau - document complet - page 46 / 49
+Évolution   Volumes endocrâniens, proportions palliales, gènes Centaines de milliers à          Endocastes, génomique
+            de développement                                   centaines de millions            comparée, homologies
+                                                               d'années
+
+
+Émerger se teste à chaque horloge : une propriété de réseau qui n'existe dans aucune pièce isolée. À partir de
+quel seuil de connexion apparaît-elle, et disparaît-elle si on coupe un lien précis?
+
+
+Protocole patterns, redondances, récurrences
+   Récurrence : même forme à une autre échelle ou dans un autre domaine. Test : définir la forme par une
+   mesure (ratio, délai, topologie), pas par une ressemblance visuelle.
+   Redondance : plusieurs pièces font un travail proche. Test : que se passe-t-il quand une pièce manque —
+   compensation ou perte?
+   Pattern : régularité qui prédit. Test : énoncer la prédiction avant les données suivantes; compter aussi les
+   cas où ça ne revient pas.
+
+Grille de fiche : adresse BRN ou N/G/S/A/D/V/M/X; échelle; mesure + méthode + incertitude; invariant proposé;
+contre-exemple cherché; classification (structure constante, variante, malformation, état transitoire,
+hypothèse).
+
+
+
+
+                                  Univers Nickel et cerveau - document complet - page 47 / 49
+Pont entre les parties
+
+Chaque nœud de la Partie II retrouvé dans les codes BRN de la Partie III. Les 6 systèmes ont tous une
+adresse réseau, BRN.NET.001 à 016.
+
+Fonction     Codes BRN
+
+Ironie /     Langage BRN.NET.009; théorie de l'esprit BRN.NET.010; préfrontal médian BRN.CTX.009; ventromédian
+sarcasme     BRN.CTX.010; orbitofrontal BRN.CTX.011; frontal inférieur BRN.CTX.052; temporal moyen BRN.CTX.033;
+             temporal supérieur BRN.CTX.032
+
+Paradoxe /   Cingulaire antérieur dorsal BRN.CTX.043, rostral BRN.CTX.044; insulaire antérieur BRN.CTX.041; saillance
+logique      BRN.NET.003; dorsolatéral BRN.CTX.007; rostrolatéral BRN.CTX.013; frontopolaire BRN.CTX.012; frontopariétal
+             BRN.NET.002; demandes multiples BRN.NET.011
+
+Liens        Mode par défaut BRN.NET.001; précunéus BRN.CTX.025; temporal supérieur BRN.CTX.032
+éloignés
+
+Patterns     Striatum dorsal BRN.BG.008, ventral BRN.BG.009; caudé BRN.BG.001; putamen BRN.BG.005; boucle cortico-
+             striato-thalamo-corticale BRN.NET.014; cervelet BRN.CER.001; boucle cérébello-thalamo-corticale BRN.NET.015;
+             hippocampe BRN.HIP.001; mémoire hippocampique BRN.NET.013; amygdale BRN.AMY.001; limbique cortical
+             BRN.NET.012
+
+
+Quatre noms sans entrée propre : jonction temporo-pariétale, Broca, Wernicke, gyrus temporal supérieur
+antérieur — plus contrôle sémantique comme fonction sans code. Questions : la TPJ mérite-t-elle son propre
+code ou une adresse composée (angulaire BRN.CTX.024 + supramarginal BRN.CTX.023 + temporal
+supérieur)? L'aSTG se code-t-il BRN.CTX.032.a? Le trajet limbique (BRN.AMY.001 / BRN.NET.012) vers
+préfrontal (BRN.CTX.009-013) est-il celui à suivre en premier?
+
+Lien avec la Partie I : même méthode partout — dédupliquer avant d'interpréter, classer FAIT/DÉF/HYP/LIM,
+distinguer duplication mécanique et récurrence entre blocs indépendants, que ce soit 638 paragraphes, 5
+buckets de 301 MB, ou des formes qui reviennent du Mont Saint-Hilaire au cortex.
+
+
+
+
+                                  Univers Nickel et cerveau - document complet - page 48 / 49
+Annexes — sources et provenance
+
+   Univers Nickel : cartographie fusionnée du 16 décembre 2026; base GitHub 52, Hugging Face 8, Medium
+   14; vérification GitHub en direct du 16 décembre 2026.
+   Cerveau paradoxe/ironie/patterns : rapport de recherche du 20 décembre 2026, bibliographie DOI ci-
+   dessus.
+   Échafaudage : inventaire BRN 533 entrées, 21 catégories; types observés 46 + 2 fossiles = 48; 28
+   planches uniques du grand PDF de 302 pages; Atlas intégral 14 pages compté une fois malgré deux
+   copies.
+   Animations : 6 GIF téléchargeables séparément, représentés ici par planches de contact.
+   Codes BRN et adresses N/G/S/A/D/V/M/X : système de travail proposé dans l'échafaudage, pas une
+   nomenclature officielle.
+   Ordres de grandeur : repères de littérature, à re-mesurer selon la méthode avant usage quantitatif.
+
+Prochaines couches possibles, quand tu veux : brancher chaque entrée BRN sur ses connexions,
+cartographier les récurrences entre catégories avec la grille du protocole, brancher chaque type BRN.TYPE
+sur les pièces qu'il met en jeu, relire les 432 paragraphes en confiance faible, calibrer le modèle de réciprocité
+cupidONE, extraire les équations Navier-Stokes.
+
+
+
+
+                                 Univers Nickel et cerveau - document complet - page 49 / 49
+
