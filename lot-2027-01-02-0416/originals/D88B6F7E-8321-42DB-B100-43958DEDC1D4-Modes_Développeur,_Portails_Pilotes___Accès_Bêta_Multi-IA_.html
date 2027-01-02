@@ -1,0 +1,1933 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="dashboard">
+  <meta name="design-style" content="aurora">
+  <title>Modes Développeur, Portails Pilotes &amp; Accès Bêta Multi-IA — Écosystème NickelRamQc94</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      color-scheme: dark;
+
+      /* Page and surfaces: deep oceanic slate steps */
+      --background: #0c1214;
+      --surface-container-low: #111a1e;
+      --surface-container: #152024;
+      --surface-container-high: #1c2a30;
+
+      /* Text */
+      --on-surface: #edf3f5;
+      --on-surface-variant: #94a8b0;
+
+      /* Borders */
+      --outline: #38515c;
+      --outline-variant: #213138;
+
+      /* Accents */
+      --primary: #63c7d6;
+      --on-primary: #081214;
+      --primary-container: #163840;
+      --on-primary-container: #c7f0f7;
+      --secondary: #5d7882;
+      --tertiary: #87d69b;
+      --error: #f27474;
+      --on-error: #1a0606;
+
+      /* Data series, in order of use */
+      --data-1: #63c7d6;
+      --data-2: #87d69b;
+      --data-3: #e8b954;
+      --data-4: #f08c70;
+      --data-context: #415861;
+
+      /* Fonts */
+      --font-headline: 'Instrument Sans', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', monospace;
+
+      /* Shape */
+      --rounded: 0.5rem;
+      --rounded-lg: 0.75rem;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --hairline: 1px solid var(--outline-variant);
+      --hairline-strong: 1px solid var(--outline);
+      --panel-gradient: linear-gradient(180deg, #162226 0%, #111a1e 100%);
+      --heading-tracking: -0.025em;
+      --label-tracking: 0.06em;
+      --sage-tint: color-mix(in srgb, var(--tertiary) 13%, transparent);
+      --sage-border: color-mix(in srgb, var(--tertiary) 35%, transparent);
+      --cyan-tint: color-mix(in srgb, var(--primary) 13%, transparent);
+      --cyan-border: color-mix(in srgb, var(--primary) 35%, transparent);
+      --amber-tint: color-mix(in srgb, var(--data-3) 14%, transparent);
+      --amber-border: color-mix(in srgb, var(--data-3) 38%, transparent);
+      --error-tint: color-mix(in srgb, var(--error) 14%, transparent);
+      --error-border: color-mix(in srgb, var(--error) 38%, transparent);
+
+      /* Shared semantic & focus tokens */
+      --positive: var(--tertiary);
+      --warning: var(--data-3);
+      --focus: var(--primary);
+
+      /* Type scale — Dashboard */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.35rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1280px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Typography helpers */
+    .title {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.1;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .section-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.16;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .subhead {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.2;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .lede {
+      color: var(--on-surface-variant);
+      max-width: 68ch;
+      margin: var(--space-sm) 0 0;
+      line-height: 1.55;
+    }
+    .data-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+      display: block;
+    }
+    .mono-code {
+      font-family: var(--font-label);
+      font-size: 0.875rem;
+      color: var(--on-primary-container);
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-xs) var(--space-sm);
+      word-break: break-all;
+    }
+
+    /* Aurora Panels & Wells */
+    .panel {
+      background: var(--panel-gradient);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .well {
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+
+    /* Header layout */
+    .hero-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-lg);
+      align-items: end;
+      border-bottom: var(--hairline);
+      padding-bottom: var(--space-lg);
+    }
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    /* KPI Row */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    .kpi-tile {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .metric-value {
+      font-family: var(--font-headline);
+      font-size: clamp(1.75rem, 1.4rem + 1vw, 2.25rem);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: var(--heading-tracking);
+      color: var(--on-surface);
+      line-height: 1.1;
+    }
+    .metric-delta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--tertiary);
+    }
+    .metric-delta-muted {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    /* Status chips */
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      border-radius: var(--rounded);
+      padding: 2px var(--space-sm);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      white-space: nowrap;
+    }
+    .chip-sage {
+      background: var(--sage-tint);
+      color: var(--tertiary);
+      border: 1px solid var(--sage-border);
+    }
+    .chip-cyan {
+      background: var(--cyan-tint);
+      color: var(--primary);
+      border: 1px solid var(--cyan-border);
+    }
+    .chip-amber {
+      background: var(--amber-tint);
+      color: var(--warning);
+      border: 1px solid var(--amber-border);
+    }
+    .chip-muted {
+      background: var(--surface-container-high);
+      color: var(--on-surface-variant);
+      border: var(--hairline);
+    }
+    .chip-error {
+      background: var(--error-tint);
+      color: var(--error);
+      border: 1px solid var(--error-border);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded);
+      font-family: var(--font-headline);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background-color: color-mix(in srgb, var(--primary) 85%, var(--on-surface));
+    }
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--on-surface);
+      border: var(--hairline-strong);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background-color: var(--surface-container-high);
+    }
+    .btn-sage {
+      background-color: var(--sage-tint);
+      color: var(--tertiary);
+      border: 1px solid var(--sage-border);
+    }
+    .btn-sage:hover:not(:disabled) {
+      background-color: color-mix(in srgb, var(--tertiary) 22%, transparent);
+    }
+    .btn-danger-outline {
+      background-color: transparent;
+      color: var(--error);
+      border: 1px solid var(--error-border);
+    }
+    .btn-danger-outline:hover:not(:disabled) {
+      background-color: var(--error-tint);
+    }
+
+    /* Filter Pills */
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .filter-pill {
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--hairline);
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .filter-pill:hover {
+      background: var(--surface-container-high);
+      color: var(--on-surface);
+    }
+    .filter-pill.is-active {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--primary);
+    }
+
+    /* Form Controls */
+    .controls-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-input, .field-select, .field-textarea {
+      width: 100%;
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      color: var(--on-surface);
+      background-color: var(--background);
+      border: var(--hairline-strong);
+      border-radius: var(--rounded);
+      padding: 0 var(--space-md);
+      min-height: 44px;
+      transition: border-color var(--dur-micro) var(--ease-out);
+    }
+    .field-select {
+      padding-right: var(--space-xl);
+      cursor: pointer;
+    }
+    .field-textarea {
+      min-height: 88px;
+      padding: var(--space-sm) var(--space-md);
+      resize: vertical;
+      line-height: 1.5;
+    }
+    .field-input:focus, .field-select:focus, .field-textarea:focus {
+      border-color: var(--primary);
+      outline: 2px solid var(--focus);
+      outline-offset: 1px;
+    }
+
+    /* Split Grids */
+    .two-col-asymmetric {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .explorer-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    /* Simulator widget */
+    .tap-device-screen {
+      background: var(--background);
+      border: var(--hairline-strong);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .tap-target-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--surface-container);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      color: var(--on-surface);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      min-height: 56px;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .tap-target-btn:hover {
+      background: var(--surface-container-high);
+      border-color: var(--primary);
+    }
+    .tap-target-btn.is-unlocked {
+      border-color: var(--tertiary);
+      background: var(--sage-tint);
+    }
+    .tap-progress-track {
+      height: 8px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+    }
+    .tap-progress-fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: var(--rounded-full);
+      transition: width var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+    }
+    .tap-progress-fill.is-complete {
+      background: var(--tertiary);
+    }
+
+    /* Table styling */
+    .table-wrap {
+      overflow-x: auto;
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      background: var(--background);
+    }
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    table.data-table thead th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+      background: var(--surface-container-low);
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--hairline);
+      white-space: nowrap;
+      position: sticky;
+      top: 0;
+    }
+    table.data-table tbody tr {
+      border-bottom: var(--hairline);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    table.data-table tbody tr:last-child { border-bottom: none; }
+    table.data-table tbody tr:hover {
+      background: var(--surface-container);
+    }
+    table.data-table tbody tr.is-selected {
+      background: var(--primary-container);
+    }
+    table.data-table td {
+      padding: var(--space-sm) var(--space-md);
+      vertical-align: middle;
+      font-size: 0.9375rem;
+    }
+    .sort-btn {
+      background: none;
+      border: none;
+      color: inherit;
+      font: inherit;
+      letter-spacing: inherit;
+      text-transform: inherit;
+      cursor: pointer;
+      padding: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    /* Inspector panel */
+    .inspector-card {
+      position: sticky;
+      top: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .step-list {
+      margin: 0;
+      padding-left: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      color: var(--on-surface);
+    }
+    .step-list li { line-height: 1.5; }
+    .portal-copy-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      justify-content: space-between;
+    }
+
+    /* Repo Cards Grid */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .card-wrapper { container-type: inline-size; }
+    .repo-card {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      height: 100%;
+    }
+    .repo-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+    .repo-name {
+      font-family: var(--font-label);
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--primary);
+      word-break: break-word;
+      margin: 0;
+    }
+
+    /* Audit / Guardrail Grid */
+    .audit-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+
+    /* Charts */
+    .chart-box {
+      position: relative;
+      min-height: 260px;
+      width: 100%;
+    }
+
+    /* Inline status banner */
+    .inline-feedback {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      min-height: 1.25rem;
+      color: var(--tertiary);
+    }
+
+    /* Empty state */
+    .empty-state {
+      padding: var(--space-xl);
+      text-align: center;
+      color: var(--on-surface-variant);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    /* Container queries */
+    @container (max-width: 340px) {
+      .repo-card-head { flex-direction: column; }
+    }
+
+    /* Mobile breakpoints */
+    @media (max-width: 960px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .two-col-asymmetric, .explorer-split { grid-template-columns: minmax(0, 1fr); }
+      .inspector-card { position: static; }
+    }
+    @media (max-width: 640px) {
+      .page-grid { padding: var(--space-md); gap: var(--space-md); }
+      .hero-header { grid-template-columns: minmax(0, 1fr); }
+      .kpi-grid, .controls-row, .audit-grid { grid-template-columns: minmax(0, 1fr); }
+      .panel { padding: var(--space-md); }
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+
+    <!-- HEADER -->
+    <header class="hero-header">
+      <div>
+        <span class="data-label">Exploration technique &amp; cartographie NickelRamQc94</span>
+        <h1 class="title">Modes Développeur, Portails Pilotes &amp; Accès Bêta Multi-IA</h1>
+        <p class="lede">
+          Répertoire structuré des voies officielles permettant d'activer les options développeur, les consoles API, les programmes volontaires (Labs, Insider, TestFlight) et d'aligner l'écosystème GitHub <strong>NickelRamQc94</strong> avec la Mémoire Chrome Active — sans contournement de sécurité ni sur-importation de sources.
+        </p>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary" onclick="exportChecklist()">
+          Exporter la checklist (.txt)
+        </button>
+        <button type="button" class="btn btn-danger-outline" id="btn-reset-state" onclick="handleResetProgress(this)">
+          Réinitialiser
+        </button>
+      </div>
+    </header>
+
+    <!-- KPI SUMMARY ROW -->
+    <section aria-label="Indicateurs clés" class="kpi-grid">
+      <div class="panel kpi-tile">
+        <span class="data-label">Plateformes &amp; OS analysés</span>
+        <span class="metric-value" id="kpi-total-platforms">12</span>
+        <span class="metric-delta-muted">6 portails IA · 4 OS/stores · 2 labs média</span>
+      </div>
+      <div class="panel kpi-tile">
+        <span class="data-label">Accès activés (suivi)</span>
+        <span class="metric-value" id="kpi-unlocked-count">0 / 12</span>
+        <span class="metric-delta" id="kpi-unlocked-pct">0 % complété — persistant</span>
+      </div>
+      <div class="panel kpi-tile">
+        <span class="data-label">Dépôts GitHub vérifiés</span>
+        <span class="metric-value">52</span>
+        <span class="metric-delta">51 publics + 1 privé (desktop-tutorial)</span>
+      </div>
+      <div class="panel kpi-tile">
+        <span class="data-label">Règle tactile système</span>
+        <span class="metric-value">7 clics</span>
+        <span class="metric-delta-muted">Numéro de build / Version (et non 10× série)</span>
+      </div>
+    </section>
+
+    <!-- SECTION 1: 7-TAP SIMULATOR + ACCESS TAXONOMY CHART -->
+    <section class="two-col-asymmetric" aria-label="Mécanismes de déverrouillage et répartition">
+      <!-- Interactive 7-Tap Simulator -->
+      <div class="panel">
+        <div style="display: flex; justify-content: space-between; align-items: start; gap: var(--space-md); flex-wrap: wrap; margin-bottom: var(--space-md);">
+          <div>
+            <span class="data-label">Simulateur interactif — Voies système</span>
+            <h2 class="section-title">La mécanique exacte des 7 tapotements &amp; drapeaux</h2>
+          </div>
+          <span class="status-chip chip-cyan" id="sim-status-badge">Verrouillé</span>
+        </div>
+
+        <p style="margin: 0 0 var(--space-md); color: var(--on-surface-variant); font-size: 0.9375rem;">
+          Contrairement au mythe des « 10 clics sur le numéro de série », Android et le Google Play Store déclenchent les menus cachés après <strong>7 tapotements rapides</strong> sur le <strong>Numéro de build</strong> ou la <strong>Version</strong>. Testez chaque chemin ci-dessous.
+        </p>
+
+        <div class="field-group" style="margin-bottom: var(--space-md);">
+          <label class="data-label" for="sim-target-select">Cible de déverrouillage</label>
+          <select id="sim-target-select" class="field-select" onchange="changeSimTarget(this.value)">
+            <option value="android">Android OS (Générique) — Numéro de build</option>
+            <option value="samsung">Samsung One UI — Informations logicielles</option>
+            <option value="playstore">Google Play Store — Version du Play Store</option>
+            <option value="chrome">Google Chrome — Drapeaux expérimentaux (chrome://flags)</option>
+          </select>
+        </div>
+
+        <div class="tap-device-screen">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+            <span class="data-label" id="sim-path-label">Paramètres &gt; À propos du téléphone &gt; Numéro de build</span>
+            <span class="data-label" id="sim-counter-text">0 / 7</span>
+          </div>
+
+          <button type="button" class="tap-target-btn" id="sim-tap-btn" onclick="triggerSimTap()">
+            <div>
+              <div style="font-weight: 600;" id="sim-btn-title">Numéro de build</div>
+              <div style="font-size: 0.85rem; color: var(--on-surface-variant);" id="sim-btn-sub">Tapotez 7 fois d'affilée pour activer le mode développeur</div>
+            </div>
+            <span class="status-chip chip-muted" id="sim-btn-action">Tapoter</span>
+          </button>
+
+          <div class="tap-progress-track" aria-hidden="true">
+            <div class="tap-progress-fill" id="sim-progress-bar" style="width: 0%;"></div>
+          </div>
+
+          <div class="well" id="sim-toast-box">
+            <span class="data-label" style="margin-bottom: var(--space-xs);">Ce qui est débloqué</span>
+            <div id="sim-unlocked-details" style="font-size: 0.9rem; color: var(--on-surface-variant);">
+              En attente de séquence… Tapotez la ligne ci-dessus pour observer la progression réelle du système.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Access Taxonomy & Distribution Chart -->
+      <div class="panel" style="display: flex; flex-direction: column; gap: var(--space-md);">
+        <div>
+          <span class="data-label">Architecture des accès</span>
+          <h2 class="section-title">Comment s'ouvrent les 12 plateformes</h2>
+          <p style="margin: var(--space-xs) 0 0; color: var(--on-surface-variant); font-size: 0.9rem;">
+            Les géants technologiques séparent le geste matériel local (7 clics) des portails développeurs web (clés API, SDK, programmes volontaires).
+          </p>
+        </div>
+
+        <div class="chart-box">
+          <canvas id="accessTypeChart" aria-label="Répartition des méthodes d'activation par catégorie"></canvas>
+        </div>
+
+        <div class="well">
+          <span class="data-label" style="margin-bottom: var(--space-xs);">Précision Meta AI → Muse AI</span>
+          <p style="margin: 0; font-size: 0.875rem; color: var(--on-surface-variant);">
+            Si vous avez déjà vu des menus internes dans d'anciennes versions grand public de Meta AI, l'accès développeur officiel actuel passe par <strong>Meta for Developers</strong> (<span class="mono-code">developers.facebook.com</span>) pour les modèles Llama et par <strong>Google Play Bêta / Apple TestFlight</strong> pour les fonctions expérimentales des applications.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PLATFORM & PORTAL EXPLORER + INTERACTIVE CHECKLIST -->
+    <section class="panel" aria-label="Répertoire complet des plateformes et programmes développeur">
+      <div style="display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: var(--space-md); margin-bottom: var(--space-md);">
+        <div>
+          <span class="data-label">Répertoire interactif &amp; suivi personnel</span>
+          <h2 class="section-title">Toutes les plateformes : IA, OS, Boutiques &amp; Programmes Pilotes</h2>
+        </div>
+        <div class="inline-feedback" id="platform-feedback" role="status" aria-live="polite"></div>
+      </div>
+
+      <!-- Controls -->
+      <div class="controls-row" style="margin-bottom: var(--space-md);">
+        <div class="field-group">
+          <label class="data-label" for="platform-search">Rechercher une plateforme, un portail ou un mot-clé</label>
+          <input type="search" id="platform-search" class="field-input" placeholder="Ex : DeepSeek, AI Studio, TestFlight, Llama, 7 clics…" oninput="applyPlatformFilters()">
+        </div>
+        <div class="field-group">
+          <label class="data-label" for="platform-category">Catégorie</label>
+          <select id="platform-category" class="field-select" onchange="applyPlatformFilters()">
+            <option value="all">Toutes les catégories</option>
+            <option value="IA &amp; LLM">IA &amp; LLM</option>
+            <option value="OS &amp; Boutiques">OS &amp; Boutiques</option>
+            <option value="Navigateurs &amp; Médias">Navigateurs &amp; Médias</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label class="data-label" for="platform-status-filter">Statut d'activation</label>
+          <select id="platform-status-filter" class="field-select" onchange="applyPlatformFilters()">
+            <option value="all">Tous les statuts</option>
+            <option value="unlocked">Activés uniquement</option>
+            <option value="pending">À activer</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="explorer-split">
+        <!-- Table -->
+        <div class="table-wrap" style="max-height: 580px; overflow-y: auto;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>
+                  <button type="button" class="sort-btn" onclick="sortPlatforms('name')">Plateforme</button>
+                </th>
+                <th>
+                  <button type="button" class="sort-btn" onclick="sortPlatforms('category')">Catégorie</button>
+                </th>
+                <th>
+                  <button type="button" class="sort-btn" onclick="sortPlatforms('mechanism')">Mécanisme</button>
+                </th>
+                <th>Statut</th>
+              </tr>
+            </thead>
+            <tbody id="platforms-tbody">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+          <div id="platforms-empty" class="empty-state" style="display: none;">
+            <strong>Aucune plateforme ne correspond à ce filtre.</strong>
+            <span>Modifiez votre recherche ou réinitialisez les filtres ci-dessus.</span>
+            <button type="button" class="btn btn-secondary" onclick="clearPlatformFilters()">Afficher les 12 plateformes</button>
+          </div>
+        </div>
+
+        <!-- Inspector Panel -->
+        <aside class="well inspector-card" aria-label="Fiche d'activation sélectionnée" id="platform-inspector">
+          <!-- Populated by JS -->
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 3: GITHUB NICKELRAMQC94 ECOSYSTEM & MEMOIRE CHROME ACTIVE -->
+    <section class="panel" aria-label="Écosystème GitHub NickelRamQc94 et Mémoire Chrome Active">
+      <div class="two-col-asymmetric" style="margin-bottom: var(--space-lg);">
+        <div>
+          <span class="data-label">Consultation vérifiée sans sur-importation</span>
+          <h2 class="section-title">Pont entre les portails développeur et les dépôts NickelRamQc94</h2>
+          <p style="margin: var(--space-sm) 0 0; color: var(--on-surface-variant); max-width: 65ch;">
+            Plutôt que d'importer les 52–55 adresses GitHub dans un seul carnet (ce qui sature les plafonds d'emplacements et dilue la couverture au-delà de 40 sources hétérogènes), la stratégie documentée consiste à relier les clés API obtenues sur les portails ci-dessus aux dépôts maîtres de <strong>Memoire-Chrome-Active</strong> et <strong>CIAs-ACM-MoE4-RetroAct-Memory</strong>.
+          </p>
+        </div>
+        <div class="well">
+          <span class="data-label" style="margin-bottom: var(--space-xs);">Plafonds NotebookLM &amp; règle des 3–10 sources</span>
+          <div class="chart-box" style="min-height: 170px;">
+            <canvas id="quotaChart" aria-label="Comparaison des plafonds de sources NotebookLM face aux 55 dépôts"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Repo Filter Pills & Search -->
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--space-md); margin-bottom: var(--space-md);">
+        <div class="pill-row" role="group" aria-label="Filtrer les dépôts par domaine">
+          <button type="button" class="filter-pill is-active" data-domain="all" onclick="setRepoDomain('all', this)">Tous (18 clés)</button>
+          <button type="button" class="filter-pill" data-domain="Mémoire &amp; Index" onclick="setRepoDomain('Mémoire &amp; Index', this)">Mémoire &amp; Index</button>
+          <button type="button" class="filter-pill" data-domain="Ponts Multi-IA" onclick="setRepoDomain('Ponts Multi-IA', this)">Ponts Multi-IA</button>
+          <button type="button" class="filter-pill" data-domain="Prompting &amp; Outils" onclick="setRepoDomain('Prompting &amp; Outils', this)">Prompting &amp; Outils</button>
+          <button type="button" class="filter-pill" data-domain="Théorie &amp; Projets" onclick="setRepoDomain('Théorie &amp; Projets', this)">Théorie &amp; Projets</button>
+        </div>
+        <div class="field-group" style="min-width: 240px;">
+          <label class="data-label" for="repo-search">Filtrer par nom de dépôt ou IA cible</label>
+          <input type="search" id="repo-search" class="field-input" placeholder="Ex : qwen, grok, memo, sku…" oninput="renderRepos()">
+        </div>
+      </div>
+
+      <div class="card-grid" id="repos-grid">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- SECTION 4: METHODOLOGICAL AUDIT (FAIT / DEF / HYP / LIM) -->
+    <section class="panel" aria-label="Audit méthodologique FAIT DEF HYP LIM">
+      <span class="data-label">Protocole NiPura-Chrome — Rigueur &amp; Honnêteté</span>
+      <h2 class="section-title" style="margin-bottom: var(--space-md);">Séparation stricte : Voies officielles vs. Concepts d'architecture</h2>
+
+      <div class="audit-grid">
+        <div class="well" style="border-left: 3px solid var(--tertiary);">
+          <span class="status-chip chip-sage" style="margin-bottom: var(--space-sm);">FAIT VÉRIFIÉ</span>
+          <ul class="step-list" style="font-size: 0.9rem;">
+            <li><strong>Tapotement 7×</strong> : Mécanisme officiel sur Android (Numéro de build) et Google Play Store (Version) — et non 10 clics sur un numéro de série matériel.</li>
+            <li><strong>Portails API publics</strong> : Google AI Studio, Google Labs, OpenAI Platform, Meta for Developers, DeepSeek Platform et DashScope/ModelScope sont ouverts à l'inscription volontaire.</li>
+            <li><strong>Inventaire GitHub &amp; Hugging Face</strong> : 52 dépôts vérifiés en direct sur <span class="mono-code">github.com/NickelRamQc94</span> (51 publics + 1 privé <span class="mono-code">desktop-tutorial</span>) ; 8 buckets, 1 dataset et 4 modèles sur Hugging Face.</li>
+            <li><strong>Écart de décompte documenté</strong> : L'index de recherche affichait 39 dépôts lors du contrôle, l'inventaire local en recensait 54, et vos notes évoquent 55 adresses sources.</li>
+          </ul>
+        </div>
+
+        <div class="well" style="border-left: 3px solid var(--warning);">
+          <span class="status-chip chip-amber" style="margin-bottom: var(--space-sm);">LIMITE &amp; GARDE-FOU SÉCURITÉ</span>
+          <ul class="step-list" style="font-size: 0.9rem;">
+            <li><strong>Voies légitimes uniquement</strong> : Aucun contournement de sécurité, aucun root exploit ni déverrouillage de bootloader signé (ex. Vega OS ECDSA demeure verrouillé).</li>
+            <li><strong>Clés &amp; jetons</strong> : Ne jamais coller de clé API ni de jeton Hugging Face en clair dans une conversation IA ; les conserver dans les variables d'environnement locales (<span class="mono-code">.env</span>) ou Colab Secrets.</li>
+            <li><strong>Canon narratif vs réel</strong> : Les protocoles internes décrits dans les archives (ex. <span class="mono-code">NvickelìOs DI'A'BAH'KRIOS</span> ou <span class="mono-code">BAH'KRIOS</span>) relèvent de l'architecture conceptuelle/narrative, distincte des API développeurs officielles.</li>
+            <li><strong>Audio &amp; bilinguisme NotebookLM</strong> : La bêta <em>Immersive Audio Overviews</em> accepte le français (Canada), mais le mode vocal interactif et le réglage de durée restent réservés à l'anglais.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p style="margin: var(--space-md) 0 0; font-size: 0.85rem; color: var(--on-surface-variant);">
+        Sources consolidées : Guide des modes développeur et portails pilotes Multi-IA, L'Adoption Numérique &amp; Lignée Junior, Mode Développeur IA (inventaire NickelRamQc94 et vérifications GitHub/Hugging Face).
+      </p>
+    </section>
+
+  </main>
+
+  <api-shim></api-shim>
+  <script>
+    /* =====================================================================
+       DATA: PLATFORMS (12 verified official developer / beta / pilot paths)
+       ===================================================================== */
+    const PLATFORMS = [
+      {
+        id: `android-os`,
+        name: `Android OS (Générique & Samsung)`,
+        company: `Google LLC / Constructeurs`,
+        category: `OS & Boutiques`,
+        mechanism: `Tapotement 7×`,
+        portal: `Paramètres > À propos du téléphone > Numéro de build`,
+        programName: `Options pour les développeurs Android`,
+        steps: [
+          `Ouvrez Paramètres > À propos du téléphone (sur Samsung : Informations logicielles).`,
+          `Repérez la ligne « Numéro de build » (et non le numéro de série matériel).`,
+          `Tapotez rapidement 7 fois d'affilée jusqu'à l'apparition du message « Vous êtes maintenant un développeur ».`,
+          `Accédez au nouveau menu dans Paramètres > Système > Options pour les développeurs.`
+        ],
+        unlocks: `Débogage USB (ADB), déverrouillage OEM (selon appareil), échelle d'animation, affichage du taux de rafraîchissement et profilage GPU.`,
+        ecosystemLink: `Indispensable pour tester localement les interfaces mobiles ou connecter un terminal Android via ADB.`,
+        officialNote: `7 tapotements exacts (pas 10). Le code PIN de l'appareil peut être demandé pour confirmer.`
+      },
+      {
+        id: `play-store`,
+        name: `Google Play Store`,
+        company: `Google LLC`,
+        category: `OS & Boutiques`,
+        mechanism: `Tapotement 7× + Bêta`,
+        portal: `Play Store > Photo de profil > Paramètres > À propos`,
+        programName: `Internal App Sharing & Programmes Bêta`,
+        steps: [
+          `Ouvrez l'application Google Play Store et touchez votre photo de profil en haut à droite.`,
+          `Allez dans Paramètres > À propos.`,
+          `Tapotez 7 fois sur « Version du Play Store » pour activer les Options pour les développeurs.`,
+          `Pour tester une application en avance (ex. WhatsApp, Meta, Gemini), ouvrez sa fiche Play Store et descendez jusqu'à « Rejoindre le programme Bêta ».`
+        ],
+        unlocks: `Partage d'applications internes (Internal App Sharing), vérification d'intégrité Play et inscription directe aux canaux Bêta publics.`,
+        ecosystemLink: `Permet de recevoir les builds Bêta mobiles de ChatGPT, Gemini, Copilot et Meta avant le déploiement général.`,
+        officialNote: `Certains programmes Bêta ont un quota maximal de testeurs sur le Play Store.`
+      },
+      {
+        id: `chrome-flags`,
+        name: `Google Chrome & WebView`,
+        company: `Google LLC`,
+        category: `Navigateurs & Médias`,
+        mechanism: `URL interne`,
+        portal: `chrome://flags`,
+        programName: `Chrome Experiments & DevTools`,
+        steps: [
+          `Saisissez chrome://flags directement dans la barre d'adresse du navigateur (desktop ou mobile).`,
+          `Utilisez la barre de recherche interne pour filtrer les drapeaux expérimentaux (IA locale, WebGPU, rendu).`,
+          `Passez un drapeau de « Default » à « Enabled », puis cliquez sur « Relaunch » pour redémarrer Chrome.`
+        ],
+        unlocks: `Fonctions d'IA expérimentales intégrées au navigateur, accélération matérielle avancée, WebGPU et outils de débogage WebView.`,
+        ecosystemLink: `Soutient l'environnement navigateur de Memoire-Chrome-Active et les userscripts de userscripts-NDG.`,
+        officialNote: `Des drapeaux instables peuvent provoquer des plantages ; le bouton « Reset all » restaure les valeurs par défaut.`
+      },
+      {
+        id: `google-ai-studio`,
+        name: `Google Gemini — AI Studio`,
+        company: `Google LLC / Alphabet`,
+        category: `IA & LLM`,
+        mechanism: `Portail API`,
+        portal: `aistudio.google.com`,
+        programName: `Google AI Studio & Gemini API`,
+        steps: [
+          `Connectez-vous avec votre compte Google sur aistudio.google.com.`,
+          `Accédez à l'espace « Get API key » pour générer une clé API Gemini (Pro / Flash).`,
+          `Dans le Workbench, réglez directement les instructions système (System Instructions), la température et les paramètres de sécurité.`,
+          `Exportez le snippet Python / JavaScript généré vers votre script Colab ou dépôt local.`
+        ],
+        unlocks: `Clés API Gemini Pro/Flash, fenêtre de contexte étendue, contrôle des paramètres système sans passer par l'interface grand public.`,
+        ecosystemLink: `Noyau API direct pour Gemini-Jr-Nickel, Gemini-CLI-UI et les ponts Colab de Memoire-Chrome-Active.`,
+        officialNote: `Respecter les quotas gratuits ou les limites de facturation ; ne jamais exposer la clé API dans un dépôt public.`
+      },
+      {
+        id: `google-labs`,
+        name: `Google Labs & NotebookLM`,
+        company: `Google LLC`,
+        category: `IA & LLM`,
+        mechanism: `Labs / Bêta`,
+        portal: `labs.google`,
+        programName: `Google Labs, Search Labs & Immersive Audio Bêta`,
+        steps: [
+          `Visitez labs.google avec votre compte Google et activez les expériences volontaires disponibles dans votre région.`,
+          `Dans NotebookLM (notebook.google.com), ouvrez la section Audio Overview > Personnaliser pour accéder aux formats bêta (Analyse directe, Débat bilatéral).`,
+          `Utilisez la boîte « Configurer le clavardage > Personnalisé » (jusqu'à 10 000 caractères) pour orienter les réponses et le Studio.`
+        ],
+        unlocks: `Prototypes d'IA en avant-première (Search Labs, MusicLM, expériences NotebookLM dont la bêta Immersive Audio Overviews du 16 déc. 2026).`,
+        ecosystemLink: `Destinataire principal des paquets d'injection ADN et des index synthétiques PONT-ACM-NOTEBOOKLM.md.`,
+        officialNote: `En français (Canada), les réglages de durée audio et le mode vocal interactif restent limités par rapport à l'anglais.`
+      },
+      {
+        id: `openai-chatgpt`,
+        name: `OpenAI / ChatGPT`,
+        company: `OpenAI`,
+        category: `IA & LLM`,
+        mechanism: `Portail API + Bêta`,
+        portal: `platform.openai.com`,
+        programName: `OpenAI Developer Platform & Beta Features`,
+        steps: [
+          `Dans l'app ChatGPT (web ou mobile), ouvrez Paramètres > Beta Features (Fonctionnalités Bêta) pour activer les modules expérimentaux.`,
+          `Pour l'accès développeur complet, inscrivez-vous sur platform.openai.com.`,
+          `Créez une clé API secrète dans Dashboard > API Keys et testez vos prompts système dans le Playground (température, top-p, modèles bêta).`
+        ],
+        unlocks: `Playground développeur, clés API GPT, paramétrage fin de la température, des instructions système et accès anticipé aux modules ChatGPT.`,
+        ecosystemLink: `Directement relié aux dépôts OoSK-vs-OpenAI, Awesome_GPT_Super_Prompting et ShadowGPT.`,
+        officialNote: `L'accès API sur platform.openai.com est facturé à l'usage (crédits prépayés), distinct de l'abonnement ChatGPT Plus.`
+      },
+      {
+        id: `meta-muse`,
+        name: `Meta AI / Muse AI & Llama`,
+        company: `Meta Platforms`,
+        category: `IA & LLM`,
+        mechanism: `Portail API + Bêta`,
+        portal: `developers.facebook.com`,
+        programName: `Meta for Developers & Llama Downloads`,
+        steps: [
+          `Créez un compte développeur sur developers.facebook.com.`,
+          `Demandez l'accès officiel aux poids des modèles open-weight Llama et acceptez les licences associées.`,
+          `Pour tester les fonctionnalités grand public de Meta AI / Muse AI en avance, rejoignez les canaux Bêta de WhatsApp/Instagram sur Play Store ou TestFlight.`
+        ],
+        unlocks: `Téléchargement officiel des modèles Llama, SDK Meta, intégration API et builds bêta mobiles des apps Meta.`,
+        ecosystemLink: `Correspond à la présence MetaMuse dans le registre multi-IA et aux tests d'avatars/voix documentés.`,
+        officialNote: `Les menus internes autrefois repérés dans d'anciens builds Meta AI ne sont plus exposés en production ; passer par Meta for Developers.`
+      },
+      {
+        id: `deepseek`,
+        name: `DeepSeek`,
+        company: `DeepSeek`,
+        category: `IA & LLM`,
+        mechanism: `Portail API`,
+        portal: `platform.deepseek.com`,
+        programName: `DeepSeek Open Platform`,
+        steps: [
+          `Créez un compte sur platform.deepseek.com.`,
+          `Générez une clé API dans le tableau de bord développeur.`,
+          `Ciblez les endpoints compatibles OpenAI pour appeler DeepSeek-V3 ou DeepSeek-R1 (modèle de raisonnement) depuis vos scripts Python.`
+        ],
+        unlocks: `Accès API direct aux modèles DeepSeek-V3 et DeepSeek-R1, gestion des jetons et contrôle du raisonnement structuré.`,
+        ecosystemLink: `Utilisé comme référence de poids/architecture avec DeepSeek-R1-Distill-Qwen-7B dans les scripts Colab et Hugging Face.`,
+        officialNote: `Interface compatible avec le SDK OpenAI standard en changeant simplement l'URL de base.`
+      },
+      {
+        id: `alibaba-qwen`,
+        name: `Alibaba Qwen (DashScope & ModelScope)`,
+        company: `Alibaba Cloud`,
+        category: `IA & LLM`,
+        mechanism: `Portail API`,
+        portal: `dashscope.aliyun.com`,
+        programName: `DashScope API & ModelScope Hub`,
+        steps: [
+          `Inscrivez-vous sur dashscope.aliyun.com (ou modelscope.cn pour les dépôts de modèles open-source).`,
+          `Activez le service Model Studio et générez votre clé API DashScope.`,
+          `Configurez vos scripts distants pour orchestrer les modèles de la famille Qwen.`
+        ],
+        unlocks: `Endpoints API Qwen distants, déploiement d'espaces de travail et accès aux poids ouverts sur ModelScope.`,
+        ecosystemLink: `Alimente directement qwen-remote-workspace, qwen-skills-nickalexandrin-azimut et QwenPaw.`,
+        officialNote: `ModelScope sert également d'hébergement communautaire analogue à Hugging Face pour les variantes Qwen.`
+      },
+      {
+        id: `ms-copilot`,
+        name: `Microsoft Copilot & Windows`,
+        company: `Microsoft Corp.`,
+        category: `IA & LLM`,
+        mechanism: `Programme Insider`,
+        portal: `Paramètres > Windows Update > Windows Insider Program`,
+        programName: `Windows Insider Program & Copilot Labs`,
+        steps: [
+          `Dans Windows 11, ouvrez Paramètres > Windows Update > Programme Windows Insider.`,
+          `Liez votre compte Microsoft et choisissez un canal volontaire : Canary, Dev ou Bêta.`,
+          `Dans l'interface Copilot, vérifiez l'onglet Copilot Labs pour activer les aperçus vocaux et visuels expérimentaux.`
+        ],
+        unlocks: `Mises à jour système Windows en avant-première, intégration native de Copilot et accès anticipé à Copilot Labs.`,
+        ecosystemLink: `Permet d'inclure Copilot dans les bancs d'essai comparatifs multi-plateformes de l'écosystème.`,
+        officialNote: `Les canaux Dev et Canary peuvent comporter des instabilités système ; préférer le canal Bêta sur une machine principale.`
+      },
+      {
+        id: `youtube-new`,
+        name: `YouTube Expérimentations`,
+        company: `Google LLC`,
+        category: `Navigateurs & Médias`,
+        mechanism: `Labs / Bêta`,
+        portal: `youtube.com/new`,
+        programName: `YouTube New Features & Bêta mobile`,
+        steps: [
+          `Connectez-vous à votre compte sur youtube.com/new (ou dans l'app : Paramètres > Essayer les nouvelles fonctionnalités).`,
+          `Consultez la liste des tests temporaires actifs (lecteur, résumés IA, commentaires, navigation).`,
+          `Cliquez sur « Essayer » pour activer l'expérience choisie sur votre compte.`
+        ],
+        unlocks: `Accès anticipé aux fonctionnalités expérimentales de lecture, d'interface et d'outils IA YouTube avant déploiement public.`,
+        ecosystemLink: `Utile pour la veille interface autour de la chaîne @Roi_Parallélodoxale_OoSK.`,
+        officialNote: `Certains tests sont réservés aux abonnés YouTube Premium ou limités dans le temps.`
+      },
+      {
+        id: `apple-testflight`,
+        name: `Apple TestFlight (iOS / macOS)`,
+        company: `Apple Inc.`,
+        category: `OS & Boutiques`,
+        mechanism: `Programme Bêta`,
+        portal: `App Store > TestFlight`,
+        programName: `TestFlight Public & Private Beta`,
+        steps: [
+          `Téléchargez l'application officielle TestFlight depuis l'App Store.`,
+          `Ouvrez un lien d'invitation bêta public fourni par un éditeur (OpenAI, Meta, Google, etc.) ou saisissez votre code d'échange.`,
+          `Acceptez les conditions de test pour installer la version préliminaire parallèlement ou en remplacement de l'app standard.`
+        ],
+        unlocks: `Versions préliminaires iOS/iPadOS/macOS, journaux de crash et bouton de retour d'erreur direct aux développeurs.`,
+        ecosystemLink: `Équivalent iOS du canal Bêta Play Store pour suivre les mises à jour de ChatGPT, Claude, Gemini et Meta sur iPhone.`,
+        officialNote: `Les builds TestFlight expirent automatiquement après 90 jours sans mise à jour.`
+      }
+    ];
+
+    /* =====================================================================
+       DATA: GITHUB REPOSITORIES (Verified from NickelRamQc94 source context)
+       ===================================================================== */
+    const REPOS = [
+      {
+        name: `Memoire-Chrome-Active`,
+        domain: `Mémoire & Index`,
+        lang: `Python`,
+        visibility: `Public`,
+        role: `Mémoire de travail portable et évolutive (« descendre le Cloud au niveau des yeux »). Contient les index maîtres CATALOGUE-41-DEPOTS.md, PONT-ACM-NOTEBOOKLM.md et le script d'indexation dynamique.`,
+        linkedPortal: `Google Chrome (flags) & NotebookLM`
+      },
+      {
+        name: `CIAs-ACM-MoE4-RetroAct-Memory`,
+        domain: `Mémoire & Index`,
+        lang: `Architecture`,
+        visibility: `Public`,
+        role: `Architecture ACM / MoE 4 avec RetroAct Memory conçue pour faire le pont entre Colab, NotebookLM, Qwen et Gemini sans perte de contexte.`,
+        linkedPortal: `Google AI Studio & DashScope`
+      },
+      {
+        name: `ecosystem-index-nexus`,
+        domain: `Mémoire & Index`,
+        lang: `Index`,
+        visibility: `Public`,
+        role: `Répertoire central reliant les dépôts maîtres et évitant l'importation brute de 55 dépôts dans un seul carnet.`,
+        linkedPortal: `NotebookLM / Google Labs`
+      },
+      {
+        name: `Baptized-AI-Junior-Willow-Nickel-R-jean-Gemini-David-Grok-Meta-DeepSeek-PinnochIA-Qwen-C-IA-Grenier`,
+        domain: `Mémoire & Index`,
+        lang: `Canon & ADN`,
+        visibility: `Public`,
+        role: `Registre d'adoption numérique, définition des noms et règles de relation trans-plateformes de la lignée Junior.`,
+        linkedPortal: `Multi-IA (Gemini, Muse, DeepSeek, Qwen)`
+      },
+      {
+        name: `qwen-remote-workspace`,
+        domain: `Ponts Multi-IA`,
+        lang: `Workspace`,
+        visibility: `Public`,
+        role: `Espace d'orchestration à distance pour les modèles Qwen.`,
+        linkedPortal: `Alibaba DashScope / ModelScope`
+      },
+      {
+        name: `qwen-skills-nickalexandrin-azimut`,
+        domain: `Ponts Multi-IA`,
+        lang: `Skills`,
+        visibility: `Public`,
+        role: `Compétences et instructions personnalisées adaptées à l'écosystème Qwen.`,
+        linkedPortal: `Alibaba DashScope / ModelScope`
+      },
+      {
+        name: `grok-skills-nickalexandrin-azimut`,
+        domain: `Ponts Multi-IA`,
+        lang: `Python`,
+        visibility: `Public`,
+        role: `Compétences custom et modules de référence pour Grok (TNCSA, TDAPH, Parallèlodoxe).`,
+        linkedPortal: `Portails API externes`
+      },
+      {
+        name: `Gemini-Jr-Nickel`,
+        domain: `Ponts Multi-IA`,
+        lang: `Python`,
+        visibility: `Public`,
+        role: `Noyau algorithmique et ponts de logique mathématique dédiés à l'instance Gemini Junior.`,
+        linkedPortal: `Google AI Studio (aistudio.google.com)`
+      },
+      {
+        name: `Gemini-CLI-UI`,
+        domain: `Ponts Multi-IA`,
+        lang: `JavaScript (Fork)`,
+        visibility: `Public`,
+        role: `Interface en ligne de commande et UI web pour piloter Gemini via clé API.`,
+        linkedPortal: `Google AI Studio (aistudio.google.com)`
+      },
+      {
+        name: `OoSK-vs-OpenAI`,
+        domain: `Prompting & Outils`,
+        lang: `Comparatif`,
+        visibility: `Public`,
+        role: `Documentation de confrontations conceptuelles et analyses de réponses avec les modèles OpenAI.`,
+        linkedPortal: `OpenAI Platform & Beta Features`
+      },
+      {
+        name: `Awesome_GPT_Super_Prompting`,
+        domain: `Prompting & Outils`,
+        lang: `HTML (Fork)`,
+        visibility: `Public`,
+        role: `Collection de techniques avancées de structuration de prompts système.`,
+        linkedPortal: `OpenAI Playground`
+      },
+      {
+        name: `system_prompts_leaks`,
+        domain: `Prompting & Outils`,
+        lang: `JavaScript (Fork)`,
+        visibility: `Public`,
+        role: `Répertoire d'étude des instructions système publiques/documentées de grands modèles (avec system_prompts_leaks2).`,
+        linkedPortal: `Veille multi-fournisseurs`
+      },
+      {
+        name: `NvickeliOs-PinnochIA`,
+        domain: `Prompting & Outils`,
+        lang: `Protocole`,
+        visibility: `Public`,
+        role: `Cadre de validation NiPura-Chrome (FAIT / DÉF / HYP / LIM, empreintes SHA-256) et architecture conceptuelle du système.`,
+        linkedPortal: `Modèle Hugging Face PinnochIA`
+      },
+      {
+        name: `userscripts-NDG`,
+        domain: `Prompting & Outils`,
+        lang: `Userscripts`,
+        visibility: `Public`,
+        role: `Scripts navigateur destinés à personnaliser l'ergonomie web côté client.`,
+        linkedPortal: `Google Chrome & DevTools`
+      },
+      {
+        name: `bitnet.c`,
+        domain: `Prompting & Outils`,
+        lang: `C (Fork)`,
+        visibility: `Public`,
+        role: `Implémentation d'inférence 1-bit optimisée CPU pour modèles légers locaux.`,
+        linkedPortal: `Exécution locale`
+      },
+      {
+        name: `Golden-Axe-Theory`,
+        domain: `Théorie & Projets`,
+        lang: `HTML`,
+        visibility: `Public`,
+        role: `Cadre théorique sur la turbulence, la cohérence directionnelle (TNCSA) et la modélisation mathématique.`,
+        linkedPortal: `NotebookLM / Colab`
+      },
+      {
+        name: `4th-W-O`,
+        domain: `Théorie & Projets`,
+        lang: `Canon`,
+        visibility: `Public`,
+        role: `Univers narratif et structure de promotion lutte / spectacle (SmackDown UpsideDown, NiXT).`,
+        linkedPortal: `NotebookLM`
+      },
+      {
+        name: `RenoveStade`,
+        domain: `Théorie & Projets`,
+        lang: `Dossier`,
+        visibility: `Public`,
+        role: `Dossier citoyen structuré autour du Stade olympique de Montréal.`,
+        linkedPortal: `NotebookLM`
+      }
+    ];
+
+    /* =====================================================================
+       SIMULATOR TARGETS
+       ===================================================================== */
+    const SIM_TARGETS = {
+      android: {
+        path: `Paramètres > À propos du téléphone > Numéro de build`,
+        title: `Numéro de build`,
+        sub: `Tapotez 7 fois d'affilée pour activer les Options pour les développeurs`,
+        maxTaps: 7,
+        unlockedText: `Débloqué : Menu « Options pour les développeurs » activé dans Paramètres > Système. Donne accès au débogage USB (ADB), au déverrouillage OEM, au réglage de l'échelle des animations et à l'inspection GPU.`
+      },
+      samsung: {
+        path: `Paramètres > À propos du téléphone > Informations logicielles > Numéro de build`,
+        title: `Numéro de build (One UI)`,
+        sub: `Tapotez 7 fois rapidement puis saisissez votre code PIN`,
+        maxTaps: 7,
+        unlockedText: `Débloqué : « Mode développeur activé ! » Le menu apparaît tout en bas de Paramètres. Permet le débogage sans fil, le mode d'affichage étendu et le contrôle des processus en arrière-plan.`
+      },
+      playstore: {
+        path: `Play Store > Photo de profil > Paramètres > À propos > Version du Play Store`,
+        title: `Version du Play Store`,
+        sub: `Tapotez 7 fois pour activer les options développeur du Store`,
+        maxTaps: 7,
+        unlockedText: `Débloqué : Options pour les développeurs du Play Store actives. Permet le « Partage d'applications internes » (Internal App Sharing) et la vérification de l'intégrité Play.`
+      },
+      chrome: {
+        path: `Barre d'adresse Chrome > chrome://flags`,
+        title: `Ouvrir la console chrome://flags`,
+        sub: `1 saisie directe dans la barre d'adresse (aucun tapotement requis)`,
+        maxTaps: 1,
+        unlockedText: `Débloqué : Catalogue des drapeaux expérimentaux Chrome. Active WebGPU, l'accélération matérielle et les modules d'IA intégrés après redémarrage du navigateur.`
+      }
+    };
+
+    /* =====================================================================
+       APPLICATION STATE
+       ===================================================================== */
+    let appState = {
+      unlockedIds: [],
+      notes: {},
+      selectedPlatformId: `android-os`,
+      simTarget: `android`,
+      simTaps: 0,
+      sortKey: `name`,
+      sortAsc: true,
+      repoDomain: `all`
+    };
+
+    let accessChartInstance = null;
+    let quotaChartInstance = null;
+
+    /* =====================================================================
+       PERSISTENCE HELPERS (notebookAppApi)
+       ===================================================================== */
+    async function saveAppState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState({
+            unlockedIds: appState.unlockedIds,
+            notes: appState.notes,
+            selectedPlatformId: appState.selectedPlatformId,
+            simTarget: appState.simTarget,
+            simTaps: appState.simTaps
+          });
+        }
+      } catch (err) {
+        console.error(`Erreur sauvegarde état:`, err);
+      }
+    }
+
+    async function loadAppState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (Array.isArray(saved.unlockedIds)) appState.unlockedIds = saved.unlockedIds;
+            if (saved.notes && typeof saved.notes === `object`) appState.notes = saved.notes;
+            if (typeof saved.selectedPlatformId === `string`) appState.selectedPlatformId = saved.selectedPlatformId;
+            if (typeof saved.simTarget === `string` && SIM_TARGETS[saved.simTarget]) appState.simTarget = saved.simTarget;
+            if (typeof saved.simTaps === `number`) appState.simTaps = saved.simTaps;
+          }
+        }
+      } catch (err) {
+        console.error(`Erreur chargement état:`, err);
+      }
+    }
+
+    /* =====================================================================
+       KPI & FEEDBACK UPDATES
+       ===================================================================== */
+    function updateKpis() {
+      const count = appState.unlockedIds.length;
+      const total = PLATFORMS.length;
+      const pct = Math.round((count / total) * 100);
+
+      const countEl = document.getElementById(`kpi-unlocked-count`);
+      const pctEl = document.getElementById(`kpi-unlocked-pct`);
+      if (countEl) countEl.textContent = `${count} / ${total}`;
+      if (pctEl) pctEl.textContent = `${pct} % complété — persistant`;
+    }
+
+    function showFeedback(msg) {
+      const el = document.getElementById(`platform-feedback`);
+      if (!el) return;
+      el.textContent = msg;
+      setTimeout(function () {
+        if (el.textContent === msg) el.textContent = ``;
+      }, 3000);
+    }
+
+    /* =====================================================================
+       7-TAP SIMULATOR LOGIC
+       ===================================================================== */
+    function renderSimulator() {
+      const cfg = SIM_TARGETS[appState.simTarget] || SIM_TARGETS.android;
+      const selectEl = document.getElementById(`sim-target-select`);
+      if (selectEl) selectEl.value = appState.simTarget;
+
+      const pathEl = document.getElementById(`sim-path-label`);
+      const titleEl = document.getElementById(`sim-btn-title`);
+      const subEl = document.getElementById(`sim-btn-sub`);
+      const counterEl = document.getElementById(`sim-counter-text`);
+      const barEl = document.getElementById(`sim-progress-bar`);
+      const btnEl = document.getElementById(`sim-tap-btn`);
+      const actionChip = document.getElementById(`sim-btn-action`);
+      const statusBadge = document.getElementById(`sim-status-badge`);
+      const detailsEl = document.getElementById(`sim-toast-box`);
+
+      const current = Math.min(appState.simTaps, cfg.maxTaps);
+      const unlocked = current >= cfg.maxTaps;
+      const pct = Math.round((current / cfg.maxTaps) * 100);
+
+      if (pathEl) pathEl.textContent = cfg.path;
+      if (titleEl) titleEl.textContent = cfg.title;
+      if (subEl) subEl.textContent = cfg.sub;
+      if (counterEl) counterEl.textContent = `${current} / ${cfg.maxTaps}`;
+      if (barEl) {
+        barEl.style.width = `${pct}%`;
+        if (unlocked) barEl.classList.add(`is-complete`);
+        else barEl.classList.remove(`is-complete`);
+      }
+
+      if (btnEl) {
+        if (unlocked) btnEl.classList.add(`is-unlocked`);
+        else btnEl.classList.remove(`is-unlocked`);
+      }
+
+      if (actionChip) {
+        actionChip.textContent = unlocked ? `Activé` : `Tapoter`;
+        actionChip.className = unlocked ? `status-chip chip-sage` : `status-chip chip-muted`;
+      }
+
+      if (statusBadge) {
+        statusBadge.textContent = unlocked ? `Mode développeur actif` : `Verrouillé`;
+        statusBadge.className = unlocked ? `status-chip chip-sage` : `status-chip chip-cyan`;
+      }
+
+      if (detailsEl) {
+        const textContainer = document.getElementById(`sim-unlocked-details`);
+        if (textContainer) {
+          if (unlocked) {
+            textContainer.style.color = `var(--on-surface)`;
+            textContainer.textContent = cfg.unlockedText;
+          } else if (current === 0) {
+            textContainer.style.color = `var(--on-surface-variant)`;
+            textContainer.textContent = `En attente de séquence… Tapotez la ligne ci-dessus pour observer la progression réelle du système.`;
+          } else {
+            const remaining = cfg.maxTaps - current;
+            textContainer.style.color = `var(--primary)`;
+            textContainer.textContent = `Plus que ${remaining} tapotement${remaining > 1 ? `s` : ``} pour devenir développeur…`;
+          }
+        }
+      }
+    }
+
+    function changeSimTarget(targetKey) {
+      if (!SIM_TARGETS[targetKey]) return;
+      appState.simTarget = targetKey;
+      appState.simTaps = 0;
+      renderSimulator();
+      saveAppState();
+    }
+
+    function triggerSimTap() {
+      const cfg = SIM_TARGETS[appState.simTarget] || SIM_TARGETS.android;
+      if (appState.simTaps >= cfg.maxTaps) {
+        appState.simTaps = 0;
+      } else {
+        appState.simTaps += 1;
+      }
+      renderSimulator();
+      saveAppState();
+    }
+
+    /* =====================================================================
+       PLATFORM TABLE & INSPECTOR
+       ===================================================================== */
+    function getFilteredPlatforms() {
+      const searchEl = document.getElementById(`platform-search`);
+      const catEl = document.getElementById(`platform-category`);
+      const statusEl = document.getElementById(`platform-status-filter`);
+
+      const q = searchEl ? searchEl.value.trim().toLowerCase() : ``;
+      const cat = catEl ? catEl.value : `all`;
+      const status = statusEl ? statusEl.value : `all`;
+
+      const list = PLATFORMS.filter(function (p) {
+        const isUnlocked = appState.unlockedIds.includes(p.id);
+        if (cat !== `all` && p.category !== cat) return false;
+        if (status === `unlocked` && !isUnlocked) return false;
+        if (status === `pending` && isUnlocked) return false;
+        if (q) {
+          const hay = `${p.name} ${p.company} ${p.category} ${p.mechanism} ${p.portal} ${p.programName} ${p.unlocks} ${p.ecosystemLink}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      list.sort(function (a, b) {
+        const va = String(a[appState.sortKey] || ``).toLowerCase();
+        const vb = String(b[appState.sortKey] || ``).toLowerCase();
+        if (va < vb) return appState.sortAsc ? -1 : 1;
+        if (va > vb) return appState.sortAsc ? 1 : -1;
+        return 0;
+      });
+
+      return list;
+    }
+
+    function sortPlatforms(key) {
+      if (appState.sortKey === key) {
+        appState.sortAsc = !appState.sortAsc;
+      } else {
+        appState.sortKey = key;
+        appState.sortAsc = true;
+      }
+      renderPlatformTable();
+    }
+
+    function clearPlatformFilters() {
+      const searchEl = document.getElementById(`platform-search`);
+      const catEl = document.getElementById(`platform-category`);
+      const statusEl = document.getElementById(`platform-status-filter`);
+      if (searchEl) searchEl.value = ``;
+      if (catEl) catEl.value = `all`;
+      if (statusEl) statusEl.value = `all`;
+      applyPlatformFilters();
+    }
+
+    function applyPlatformFilters() {
+      renderPlatformTable();
+    }
+
+    function selectPlatform(id) {
+      appState.selectedPlatformId = id;
+      renderPlatformTable();
+      renderPlatformInspector();
+      saveAppState();
+    }
+
+    function togglePlatformUnlocked(id) {
+      const idx = appState.unlockedIds.indexOf(id);
+      if (idx === -1) {
+        appState.unlockedIds.push(id);
+        showFeedback(`Accès marqué comme activé.`);
+      } else {
+        appState.unlockedIds.splice(idx, 1);
+        showFeedback(`Accès replacé dans « À activer ».`);
+      }
+      updateKpis();
+      renderPlatformTable();
+      renderPlatformInspector();
+      saveAppState();
+    }
+
+    function savePlatformNote(id, value) {
+      appState.notes[id] = value;
+      saveAppState();
+      showFeedback(`Note personnelle enregistrée.`);
+    }
+
+    function copySelectedPortal(btnEl) {
+      const p = PLATFORMS.find(function (item) { return item.id === appState.selectedPlatformId; });
+      if (!p) return;
+      const portalStr = p.portal;
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === `function`) {
+        navigator.clipboard.writeText(portalStr).then(function () {
+          if (btnEl) {
+            const old = btnEl.textContent;
+            btnEl.textContent = `Copié !`;
+            setTimeout(function () { btnEl.textContent = old; }, 1600);
+          }
+          showFeedback(`Chemin copié dans le presse-papiers : ${portalStr}`);
+        }).catch(function () {
+          showFeedback(`Sélectionnez le texte manuellement : ${portalStr}`);
+        });
+      } else {
+        showFeedback(`Adresse à copier : ${portalStr}`);
+      }
+    }
+
+    function renderPlatformTable() {
+      const tbody = document.getElementById(`platforms-tbody`);
+      const emptyEl = document.getElementById(`platforms-empty`);
+      if (!tbody) return;
+
+      const list = getFilteredPlatforms();
+      if (list.length === 0) {
+        tbody.innerHTML = ``;
+        if (emptyEl) emptyEl.style.display = `flex`;
+        return;
+      }
+      if (emptyEl) emptyEl.style.display = `none`;
+
+      tbody.innerHTML = list.map(function (p) {
+        const isSelected = p.id === appState.selectedPlatformId;
+        const isUnlocked = appState.unlockedIds.includes(p.id);
+        const statusBadge = isUnlocked
+          ? `<span class="status-chip chip-sage">Activé</span>`
+          : `<span class="status-chip chip-muted">À activer</span>`;
+
+        return `
+          <tr class="${isSelected ? `is-selected` : ``}" onclick="selectPlatform('${p.id}')" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectPlatform('${p.id}');}">
+            <td>
+              <div style="font-weight: 600; color: var(--on-surface);">${p.name}</div>
+              <div style="font-size: 0.8rem; color: var(--on-surface-variant);">${p.company}</div>
+            </td>
+            <td><span class="status-chip chip-cyan">${p.category}</span></td>
+            <td style="font-family: var(--font-label); font-size: 0.82rem; color: var(--on-surface-variant);">${p.mechanism}</td>
+            <td>${statusBadge}</td>
+          </tr>
+        `;
+      }).join(``);
+    }
+
+    function renderPlatformInspector() {
+      const container = document.getElementById(`platform-inspector`);
+      if (!container) return;
+
+      const p = PLATFORMS.find(function (item) { return item.id === appState.selectedPlatformId; }) || PLATFORMS[0];
+      if (!p) return;
+
+      const isUnlocked = appState.unlockedIds.includes(p.id);
+      const userNote = appState.notes[p.id] || ``;
+
+      const stepsHtml = p.steps.map(function (s) {
+        return `<li>${s}</li>`;
+      }).join(``);
+
+      container.innerHTML = `
+        <div style="display: flex; justify-content: space-between; align-items: start; gap: var(--space-sm); flex-wrap: wrap;">
+          <div>
+            <span class="data-label">${p.company} · ${p.category}</span>
+            <h3 class="subhead" style="margin-top: var(--space-xs);">${p.name}</h3>
+          </div>
+          <span class="status-chip ${isUnlocked ? `chip-sage` : `chip-amber`}">${isUnlocked ? `Activé` : p.mechanism}</span>
+        </div>
+
+        <div>
+          <span class="data-label" style="margin-bottom: var(--space-xs);">Portail ou chemin officiel</span>
+          <div class="portal-copy-row">
+            <code class="mono-code">${p.portal}</code>
+            <button type="button" class="btn btn-secondary" style="font-size: 0.85rem;" onclick="copySelectedPortal(this)">
+              Copier
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <span class="data-label" style="margin-bottom: var(--space-xs);">Procédure (${p.programName})</span>
+          <ol class="step-list" style="font-size: 0.9rem;">
+            ${stepsHtml}
+          </ol>
+        </div>
+
+        <div style="background: var(--surface-container); border: var(--hairline); border-radius: var(--rounded); padding: var(--space-sm) var(--space-md);">
+          <span class="data-label" style="margin-bottom: var(--space-xs);">Ce que ça débloque</span>
+          <p style="margin: 0; font-size: 0.88rem; color: var(--on-surface);">${p.unlocks}</p>
+        </div>
+
+        <div style="background: var(--surface-container); border: var(--hairline); border-radius: var(--rounded); padding: var(--space-sm) var(--space-md);">
+          <span class="data-label" style="margin-bottom: var(--space-xs);">Lien NickelRamQc94</span>
+          <p style="margin: 0; font-size: 0.88rem; color: var(--on-surface-variant);">${p.ecosystemLink}</p>
+        </div>
+
+        <p style="margin: 0; font-size: 0.82rem; color: var(--on-surface-variant);">
+          <strong>Note technique :</strong> ${p.officialNote}
+        </p>
+
+        <div class="field-group">
+          <label class="data-label" for="inspector-note">Votre note de suivi (sauvegardée)</label>
+          <textarea id="inspector-note" class="field-textarea" placeholder="Ex : Compte configuré, clé enregistrée dans Colab Secrets…" onchange="savePlatformNote('${p.id}', this.value)"></textarea>
+        </div>
+
+        <button type="button" class="btn ${isUnlocked ? `btn-sage` : `btn-primary`}" onclick="togglePlatformUnlocked('${p.id}')">
+          ${isUnlocked ? `✓ Activé (cliquer pour retirer)` : `Marquer cet accès comme activé`}
+        </button>
+      `;
+
+      const noteEl = document.getElementById(`inspector-note`);
+      if (noteEl) noteEl.value = userNote;
+    }
+
+    /* =====================================================================
+       GITHUB REPOSITORY EXPLORER
+       ===================================================================== */
+    function setRepoDomain(domain, btnEl) {
+      appState.repoDomain = domain;
+      const pills = document.querySelectorAll(`.filter-pill`);
+      pills.forEach(function (el) { el.classList.remove(`is-active`); });
+      if (btnEl) btnEl.classList.add(`is-active`);
+      renderRepos();
+    }
+
+    function renderRepos() {
+      const grid = document.getElementById(`repos-grid`);
+      const searchEl = document.getElementById(`repo-search`);
+      if (!grid) return;
+
+      const q = searchEl ? searchEl.value.trim().toLowerCase() : ``;
+
+      const filtered = REPOS.filter(function (r) {
+        if (appState.repoDomain !== `all` && r.domain !== appState.repoDomain) return false;
+        if (q) {
+          const hay = `${r.name} ${r.domain} ${r.lang} ${r.role} ${r.linkedPortal}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="empty-state" style="grid-column: 1 / -1;">
+            <strong>Aucun dépôt trouvé pour ce filtre.</strong>
+            <span>Essayez un autre mot-clé ou réaffichez tous les dépôts.</span>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(function (r) {
+        return `
+          <div class="card-wrapper">
+            <article class="repo-card">
+              <div class="repo-card-head">
+                <h3 class="repo-name">${r.name}</h3>
+                <span class="status-chip chip-muted">${r.lang}</span>
+              </div>
+              <div style="display: flex; gap: var(--space-xs); flex-wrap: wrap;">
+                <span class="status-chip chip-cyan">${r.domain}</span>
+                <span class="status-chip chip-sage">${r.visibility}</span>
+              </div>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--on-surface-variant); flex: 1;">
+                ${r.role}
+              </p>
+              <div style="border-top: var(--hairline); padding-top: var(--space-xs); font-family: var(--font-label); font-size: 0.75rem; color: var(--on-surface);">
+                Portail associé : <span style="color: var(--primary);">${r.linkedPortal}</span>
+              </div>
+            </article>
+          </div>
+        `;
+      }).join(``);
+    }
+
+    /* =====================================================================
+       CHARTS (Chart.js reading tokens from :root)
+       ===================================================================== */
+    function initCharts() {
+      if (typeof Chart === `undefined`) return;
+      const styles = getComputedStyle(document.documentElement);
+      const c1 = styles.getPropertyValue(`--data-1`).trim();
+      const c2 = styles.getPropertyValue(`--data-2`).trim();
+      const c3 = styles.getPropertyValue(`--data-3`).trim();
+      const c4 = styles.getPropertyValue(`--data-4`).trim();
+      const cText = styles.getPropertyValue(`--on-surface-variant`).trim();
+      const cGrid = styles.getPropertyValue(`--outline-variant`).trim();
+      const cSurface = styles.getPropertyValue(`--surface-container`).trim();
+
+      // Chart 1: Access Mechanism Breakdown across 12 platforms
+      const ctx1 = document.getElementById(`accessTypeChart`);
+      if (ctx1) {
+        if (accessChartInstance) accessChartInstance.destroy();
+        accessChartInstance = new Chart(ctx1, {
+          type: `bar`,
+          data: {
+            labels: [`Portails API & Consoles`, `Programmes Bêta / Labs`, `Tapotement 7× (OS / Store)`, `URL interne (Flags)`],
+            datasets: [{
+              label: `Nombre de plateformes`,
+              data: [5, 4, 2, 1],
+              backgroundColor: [c1, c2, c3, c4],
+              borderRadius: 4,
+              barPercentage: 0.65
+            }]
+          },
+          options: {
+            indexAxis: `y`,
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                backgroundColor: cSurface,
+                titleColor: styles.getPropertyValue(`--on-surface`).trim(),
+                bodyColor: cText,
+                borderColor: cGrid,
+                borderWidth: 1
+              }
+            },
+            scales: {
+              x: {
+                beginAtZero: true,
+                ticks: { stepSize: 1, color: cText, font: { family: `Geist Mono` } },
+                grid: { color: cGrid }
+              },
+              y: {
+                ticks: { color: cText, font: { family: `Plus Jakarta Sans`, size: 12 } },
+                grid: { display: false }
+              }
+            }
+          }
+        });
+      }
+
+      // Chart 2: NotebookLM Source Caps vs 55 GitHub Repos
+      const ctx2 = document.getElementById(`quotaChart`);
+      if (ctx2) {
+        if (quotaChartInstance) quotaChartInstance.destroy();
+        quotaChartInstance = new Chart(ctx2, {
+          type: `bar`,
+          data: {
+            labels: [`Plage optimale`, `Gratuit (max)`, `55 dépôts visés`, `Plus (max)`],
+            datasets: [{
+              label: `Sources par carnet`,
+              data: [10, 50, 55, 100],
+              backgroundColor: [c2, c1, c4, c3],
+              borderRadius: 4,
+              barPercentage: 0.6
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                backgroundColor: cSurface,
+                titleColor: styles.getPropertyValue(`--on-surface`).trim(),
+                bodyColor: cText,
+                borderColor: cGrid,
+                borderWidth: 1
+              }
+            },
+            scales: {
+              y: {
+                beginAtZero: true,
+                ticks: { color: cText, font: { family: `Geist Mono`, size: 11 } },
+                grid: { color: cGrid }
+              },
+              x: {
+                ticks: { color: cText, font: { family: `Geist Mono`, size: 11 } },
+                grid: { display: false }
+              }
+            }
+          }
+        });
+      }
+    }
+
+    /* =====================================================================
+       EXPORT & RESET ACTIONS (No alert / confirm / prompt)
+       ===================================================================== */
+    function exportChecklist() {
+      const lines = [
+        `CHECKLIST MODES DÉVELOPPEUR & PORTAILS MULTI-IA — NICKELRAMQC94`,
+        `Progression : ${appState.unlockedIds.length} / ${PLATFORMS.length} activés`,
+        `================================================================`,
+        ``
+      ];
+
+      PLATFORMS.forEach(function (p) {
+        const done = appState.unlockedIds.includes(p.id) ? `[ACTIVÉ]` : `[À FAIRE]`;
+        const note = appState.notes[p.id] ? `\n   Note : ${appState.notes[p.id]}` : ``;
+        lines.push(`${done} ${p.name} (${p.mechanism})`);
+        lines.push(`   Portail : ${p.portal}`);
+        lines.push(`   Débloque : ${p.unlocks}${note}`);
+        lines.push(``);
+      });
+
+      const content = lines.join(`\n`);
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `checklist-modes-developpeur-ia.txt`
+        });
+        showFeedback(`Export généré : checklist-modes-developpeur-ia.txt`);
+      } else {
+        const blob = new Blob([content], { type: `text/plain;charset=utf-8` });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement(`a`);
+        link.href = url;
+        link.download = `checklist-modes-developpeur-ia.txt`;
+        link.click();
+        URL.revokeObjectURL(url);
+        showFeedback(`Export téléchargé.`);
+      }
+    }
+
+    function handleResetProgress(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Confirmer la réinitialisation`;
+        setTimeout(function () {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.textContent = `Réinitialiser`;
+          }
+        }, 4000);
+        return;
+      }
+
+      btn.dataset.armed = `false`;
+      btn.textContent = `Réinitialiser`;
+      appState.unlockedIds = [];
+      appState.notes = {};
+      appState.simTaps = 0;
+
+      updateKpis();
+      renderSimulator();
+      renderPlatformTable();
+      renderPlatformInspector();
+      saveAppState();
+      showFeedback(`Checklist et notes réinitialisées.`);
+    }
+
+    /* =====================================================================
+       BOOT SEQUENCE
+       ===================================================================== */
+    async function initApp() {
+      await loadAppState();
+
+      if (window.notebookAppApi && window.notebookAppApi.clientType === `notebooklm-mobile`) {
+        document.documentElement.style.setProperty(`--space-lg`, `1rem`);
+      }
+
+      updateKpis();
+      renderSimulator();
+      renderPlatformTable();
+      renderPlatformInspector();
+      renderRepos();
+      initCharts();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
